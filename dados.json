@@ -1,8 +1,87 @@
 {
-  "atualizado_em": "2026-12-30T15:41:29.652962+00:00",
-  "total": 51,
+  "atualizado_em": "2026-12-30T16:39:07.783078+00:00",
+  "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "73acefebbd5a",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "resumo": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "data_publicacao": "Wed, 30 Dec 2026 13:25:09 GMT",
+      "coletado_em": "2026-12-30T16:39:06.690705+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "c0451326f036",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "resumo": "Sudan&#039;s foreign minister told Al Jazeera that they have &#039;neutralised&#039; the group that attacked its border with Ethiopia.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 15:25:56 +0000",
+      "coletado_em": "2026-12-30T16:39:05.190166+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3989ff668987",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+      "resumo": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 15:31:35 +0000",
+      "coletado_em": "2026-12-30T16:39:04.078410+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "eed5b76582a2",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "resumo": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 15:56:32 +0000",
+      "coletado_em": "2026-12-30T16:39:03.014578+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "f6bb6e1f9f97",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+      "resumo": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 16:23:27 +0000",
+      "coletado_em": "2026-12-30T16:39:01.959130+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8702ea299b9f",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "resumo": "The latest attacks have drawn condemnation from countries around the world.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 15:35:16 GMT",
+      "coletado_em": "2026-12-30T16:39:00.303302+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2320c347421c",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "resumo": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 16:12:12 GMT",
+      "coletado_em": "2026-12-30T16:38:59.241219+00:00",
+      "tags_macro": []
+    },
     {
       "id": "d271563816fd",
       "categoria": "Geopolítica",
@@ -12,30 +91,6 @@
       "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
       "data_publicacao": "Wed, 30 Dec 2026 14:42:56 GMT",
       "coletado_em": "2026-12-30T15:41:28.952061+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "93dd9797b766",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-      "resumo": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-      "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 14:26:40 +0000",
-      "coletado_em": "2026-12-30T15:41:27.672671+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
-    },
-    {
-      "id": "d5b3ccab49d3",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-      "resumo": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-      "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 15:00:00 +0000",
-      "coletado_em": "2026-12-30T15:41:26.265604+00:00",
       "tags_macro": []
     },
     {
@@ -83,28 +138,6 @@
       "tags_macro": []
     },
     {
-      "id": "7860edae14fe",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Which countries support US aggression towards Cuba, and why?",
-      "resumo": "Latin American support for Trump&#039;s strike on Cuba is down to transactional interests, observers say.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 14:02:56 +0000",
-      "coletado_em": "2026-12-30T14:44:52.809923+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "ab849119f95c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Tourist bypasses security and parachutes from Tower of Pisa",
-      "resumo": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 14:05:55 +0000",
-      "coletado_em": "2026-12-30T14:44:51.721417+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "a8a29dd93ca9",
       "categoria": "Geopolítica",
       "fonte": "NPR World",
@@ -116,17 +149,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "d04d8ba35162",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
-      "resumo": "NRG Energy on Wednesday ⁠signed a 15-year deal to supply about 1 GW of ​power to a ​cloud and ​AI hyperscaler in Texas.",
-      "link": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
-      "data_publicacao": "Wed, 30 Dec 2026 13:15:44 GMT",
-      "coletado_em": "2026-12-30T13:52:51.563807+00:00",
-      "tags_macro": []
     },
     {
       "id": "182391b3423b",
@@ -573,17 +595,6 @@
       "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Tue, 29 Dec 2026 21:34:32 GMT",
       "coletado_em": "2026-12-30T00:31:31.771452+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "998c455c6012",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "resumo": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 20:40:58 GMT",
-      "coletado_em": "2026-12-30T00:31:30.747092+00:00",
       "tags_macro": []
     }
   ]
