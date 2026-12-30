@@ -1,17 +1,85 @@
 {
-  "atualizado_em": "2026-12-30T20:36:53.095423+00:00",
+  "atualizado_em": "2026-12-30T21:31:38.140473+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "f063d887dcb2",
+      "id": "b750d24931ab",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "resumo": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day sessio...",
+      "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "data_publicacao": "Wed, 30 Dec 2026 21:20:02 GMT",
+      "coletado_em": "2026-12-30T21:31:37.509317+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "cb4f2ae0185b",
       "categoria": "Geopolítica",
       "fonte": "The Guardian World",
-      "titulo": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
-      "resumo": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco, Rubio got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washing...",
-      "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-      "data_publicacao": "Wed, 30 Dec 2026 19:58:33 GMT",
-      "coletado_em": "2026-12-30T20:36:52.471717+00:00",
+      "titulo": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "resumo": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer t...",
+      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "data_publicacao": "Wed, 30 Dec 2026 20:52:23 GMT",
+      "coletado_em": "2026-12-30T21:31:36.041353+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e6049bb0e1e7",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Greece to enforce social media ban for under-15s from January 1",
+      "resumo": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 20:35:04 +0000",
+      "coletado_em": "2026-12-30T21:31:33.883695+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c6b4e97114ad",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "resumo": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 20:40:36 +0000",
+      "coletado_em": "2026-12-30T21:31:32.623644+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d6f2e8f01459",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "resumo": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 20:41:40 +0000",
+      "coletado_em": "2026-12-30T21:31:31.113570+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6f68db6bfe22",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "resumo": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 20:55:39 +0000",
+      "coletado_em": "2026-12-30T21:31:30.006776+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "55aab9096a0e",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "resumo": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 21:03:27 GMT",
+      "coletado_em": "2026-12-30T21:31:28.508085+00:00",
       "tags_macro": []
     },
     {
@@ -83,52 +151,6 @@
       "tags_macro": [
         "Energia & Petróleo"
       ]
-    },
-    {
-      "id": "2ab09a37f735",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-      "resumo": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 19:08:05 +0000",
-      "coletado_em": "2026-12-30T19:43:46.039319+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c704dc2d8fbf",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Snap agrees to pay up to $500m over teen safety and usage limits",
-      "resumo": "Snapchat&#039;s parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-      "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 19:21:53 +0000",
-      "coletado_em": "2026-12-30T19:43:44.821300+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
-      "id": "545f5a4f5b33",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-      "resumo": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 19:21:54 +0000",
-      "coletado_em": "2026-12-30T19:43:43.430118+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "7e33b0585b62",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-      "resumo": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 19:32:35 +0000",
-      "coletado_em": "2026-12-30T19:43:42.278194+00:00",
-      "tags_macro": []
     },
     {
       "id": "d7dd80a06b95",
@@ -251,17 +273,6 @@
       "link": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
       "data_publicacao": "Wed, 30 Dec 2026 12:10:13 GMT",
       "coletado_em": "2026-12-30T12:43:22.066539+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "28b1a9ce7c71",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "resumo": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 11:29:11 GMT",
-      "coletado_em": "2026-12-30T12:43:10.903013+00:00",
       "tags_macro": []
     },
     {
@@ -457,17 +468,6 @@
       "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
       "data_publicacao": "Mon, 28 Dec 2026 04:50:07 -0500",
       "coletado_em": "2026-12-30T00:32:29.915854+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "b88fc564c399",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "London has had biggest exodus of residents among global capitals, says OECD",
-      "resumo": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more...",
-      "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-      "data_publicacao": "Tue, 29 Dec 2026 15:24:45 GMT",
-      "coletado_em": "2026-12-30T00:32:15.182675+00:00",
       "tags_macro": []
     },
     {
