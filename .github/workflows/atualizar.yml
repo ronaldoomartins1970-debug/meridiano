@@ -1,0 +1,36 @@
+name: Atualizar Meridiano a cada 30 minutos
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar-noticias:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependências gratuitas
+        run: |
+          pip install --upgrade pip
+          pip install feedparser deep-translator
+
+      - name: Coletar e traduzir notícias
+        run: python coletor.py
+
+      - name: Publicar atualização automática
+        run: |
+          git config --local user.email "bot@meridiano.local"
+          git config --local user.name "Robô Meridiano"
+          git add dados.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualização automática do boletim" && git push)
