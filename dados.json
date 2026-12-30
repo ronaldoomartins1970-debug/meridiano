@@ -1,8 +1,85 @@
 {
-  "atualizado_em": "2026-12-30T08:52:48.903505+00:00",
+  "atualizado_em": "2026-12-30T09:43:35.127331+00:00",
   "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "cb4f2ae0185b",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+      "resumo": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Donald Trump has told an audience of Latin Am...",
+      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "data_publicacao": "Wed, 30 Dec 2026 09:04:28 GMT",
+      "coletado_em": "2026-12-30T09:43:34.310026+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "75e5993b673f",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Two fighter jets collide on airport runway",
+      "resumo": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 08:43:10 +0000",
+      "coletado_em": "2026-12-30T09:43:32.585121+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d9a0bfd5d31b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+      "resumo": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
+      "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 08:56:02 +0000",
+      "coletado_em": "2026-12-30T09:43:31.584757+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e8da7aeaca9b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "From Saddam to Khamenei, the US has learned little about regime change",
+      "resumo": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 09:00:00 +0000",
+      "coletado_em": "2026-12-30T09:43:30.224622+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "1b29029a62be",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+      "resumo": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 09:00:49 +0000",
+      "coletado_em": "2026-12-30T09:43:28.984468+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2cf55f26ec9d",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "resumo": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 09:10:03 +0000",
+      "coletado_em": "2026-12-30T09:43:27.916512+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7072b2fda44d",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+      "resumo": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 09:16:55 +0000",
+      "coletado_em": "2026-12-30T09:43:26.666772+00:00",
+      "tags_macro": []
+    },
     {
       "id": "c905b2718356",
       "categoria": "Economia",
@@ -15,74 +92,6 @@
       "tags_macro": [
         "Energia & Petróleo"
       ]
-    },
-    {
-      "id": "b48d2143c4fc",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Trump’s ‘fever dream’ plans in Cuba will fail, US Latin America expert says",
-      "resumo": "John Feeney says president fails to understand Cuban regime in pursuit of turning island into second Venezuela Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South Am...",
-      "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
-      "data_publicacao": "Wed, 30 Dec 2026 08:00:13 GMT",
-      "coletado_em": "2026-12-30T08:52:47.231982+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
-    },
-    {
-      "id": "7ff9301188ed",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Israel considers 427 new settlement homes in occupied West Bank",
-      "resumo": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 07:59:31 +0000",
-      "coletado_em": "2026-12-30T08:52:45.544410+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "aac57e66fa8b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Turkiye says Russian-made S-400 missile systems leave the country",
-      "resumo": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to purchase F-35 fighter jets from the US.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 08:06:36 +0000",
-      "coletado_em": "2026-12-30T08:52:44.408879+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "f668aeab7ed4",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Dune to show in China after premiere cancelled over Dalai Lama row",
-      "resumo": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 08:07:37 +0000",
-      "coletado_em": "2026-12-30T08:52:43.254377+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "cbeee4be3a10",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "In 2026, everyone could block and no one could build",
-      "resumo": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 08:09:45 +0000",
-      "coletado_em": "2026-12-30T08:52:42.122577+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "71fdbb4b5c40",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
-      "resumo": "Top women&#039;s players talk to Al Jazeera about the pressures and rivalries that will shape the 2027 season",
-      "link": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 08:23:15 +0000",
-      "coletado_em": "2026-12-30T08:52:40.912815+00:00",
-      "tags_macro": []
     },
     {
       "id": "263c90dd81ce",
@@ -120,17 +129,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "cd62b6523b0a",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "US mother arrested for leaving baby alone in car while shopping",
-      "resumo": "A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked car.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 07:40:23 +0000",
-      "coletado_em": "2026-12-30T07:58:55.557154+00:00",
-      "tags_macro": []
     },
     {
       "id": "34718c3b7b28",
