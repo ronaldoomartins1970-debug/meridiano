@@ -1,17 +1,100 @@
 {
-  "atualizado_em": "2026-12-30T18:39:48.617999+00:00",
-  "total": 52,
+  "atualizado_em": "2026-12-30T19:43:50.999231+00:00",
+  "total": 53,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "ca12edb593c7",
+      "id": "4ec6a649aee5",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "resumo": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "data_publicacao": "Wed, 30 Dec 2026 19:43:30 GMT",
+      "coletado_em": "2026-12-30T19:43:49.951410+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "9b7e1f7a40f5",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "resumo": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "data_publicacao": "Wed, 30 Dec 2026 16:35:48 GMT",
+      "coletado_em": "2026-12-30T19:43:48.797592+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
+    {
+      "id": "65e518f02273",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
-      "titulo": "Aston Villa vs Liverpool LIVE: Premier League",
-      "resumo": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 17:15:00 +0000",
-      "coletado_em": "2026-12-30T18:39:47.062603+00:00",
+      "titulo": "Trump says the US made billions in Venezuela. Is Cuba next?",
+      "resumo": "Havana&#039;s state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 18:56:01 +0000",
+      "coletado_em": "2026-12-30T19:43:47.130879+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2ab09a37f735",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "resumo": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 19:08:05 +0000",
+      "coletado_em": "2026-12-30T19:43:46.039319+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c704dc2d8fbf",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "resumo": "Snapchat&#039;s parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 19:21:53 +0000",
+      "coletado_em": "2026-12-30T19:43:44.821300+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "545f5a4f5b33",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+      "resumo": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 19:21:54 +0000",
+      "coletado_em": "2026-12-30T19:43:43.430118+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7e33b0585b62",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+      "resumo": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 19:32:35 +0000",
+      "coletado_em": "2026-12-30T19:43:42.278194+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d7dd80a06b95",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "resumo": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 18:02:06 GMT",
+      "coletado_em": "2026-12-30T19:43:40.630259+00:00",
       "tags_macro": []
     },
     {
@@ -45,63 +128,6 @@
       "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
       "data_publicacao": "Wed, 30 Dec 2026 12:31:40 -0500",
       "coletado_em": "2026-12-30T17:37:17.132665+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c8ab9f685e39",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-      "resumo": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 16:51:37 +0000",
-      "coletado_em": "2026-12-30T17:37:15.284576+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "55bf0a8d546b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-      "resumo": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 16:57:55 +0000",
-      "coletado_em": "2026-12-30T17:37:14.045998+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "8db892282cd2",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Record crises, eroding rules: Is the world becoming more unstable?",
-      "resumo": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 17:00:00 +0000",
-      "coletado_em": "2026-12-30T17:37:12.976316+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "73acefebbd5a",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "resumo": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "data_publicacao": "Wed, 30 Dec 2026 13:25:09 GMT",
-      "coletado_em": "2026-12-30T16:39:06.690705+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
-      "id": "f6bb6e1f9f97",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-      "resumo": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 16:23:27 +0000",
-      "coletado_em": "2026-12-30T16:39:01.959130+00:00",
       "tags_macro": []
     },
     {
@@ -214,17 +240,6 @@
       "link": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
       "data_publicacao": "Wed, 30 Dec 2026 12:10:13 GMT",
       "coletado_em": "2026-12-30T12:43:22.066539+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "2f4bc4f42e1f",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "resumo": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "data_publicacao": "Wed, 30 Dec 2026 12:00:01 GMT",
-      "coletado_em": "2026-12-30T12:43:19.484556+00:00",
       "tags_macro": []
     },
     {
