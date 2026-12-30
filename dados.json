@@ -1,8 +1,63 @@
 {
-  "atualizado_em": "2026-12-30T19:43:50.999231+00:00",
+  "atualizado_em": "2026-12-30T20:36:53.095423+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "f063d887dcb2",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+      "resumo": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco, Rubio got on the phone to Raúl Guillermo Rodríguez Castro, better known in Cuba by his family nickname of El Cangrejo – the Crab. Briefings from Washing...",
+      "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "data_publicacao": "Wed, 30 Dec 2026 19:58:33 GMT",
+      "coletado_em": "2026-12-30T20:36:52.471717+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "9a6fea27ff10",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Prediction market traders are split on rate outlook for 2027",
+      "resumo": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "data_publicacao": "Wed, 30 Dec 2026 19:47:49 GMT",
+      "coletado_em": "2026-12-30T20:36:50.939197+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2559ae9680ae",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Google says the Gemini hack was material. It hasn’t said why",
+      "resumo": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "data_publicacao": "Wed, 30 Dec 2026 18:24:15 GMT",
+      "coletado_em": "2026-12-30T20:36:49.501344+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "01893d923eea",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "In Lebanon’s capital, one crisis bleeds into the next",
+      "resumo": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 19:59:29 +0000",
+      "coletado_em": "2026-12-30T20:36:47.907508+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "dfc9aba04d16",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "New Ukraine peace talks possible in January, Kremlin says",
+      "resumo": "President Vladimir Putin called President Trump to tell him he wants a &#039;comprehensive&#039; settlement, not just a pause.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 20:26:15 +0000",
+      "coletado_em": "2026-12-30T20:36:46.464762+00:00",
+      "tags_macro": []
+    },
     {
       "id": "4ec6a649aee5",
       "categoria": "Geopolítica",
@@ -28,17 +83,6 @@
       "tags_macro": [
         "Energia & Petróleo"
       ]
-    },
-    {
-      "id": "65e518f02273",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump says the US made billions in Venezuela. Is Cuba next?",
-      "resumo": "Havana&#039;s state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 18:56:01 +0000",
-      "coletado_em": "2026-12-30T19:43:47.130879+00:00",
-      "tags_macro": []
     },
     {
       "id": "2ab09a37f735",
@@ -98,17 +142,6 @@
       "tags_macro": []
     },
     {
-      "id": "b2a033ffc949",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-      "resumo": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 17:42:11 +0000",
-      "coletado_em": "2026-12-30T18:39:45.869494+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "80a53c2708cd",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -153,17 +186,6 @@
       "tags_macro": []
     },
     {
-      "id": "d271563816fd",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Restaurant bankruptcies hit record high in 2026",
-      "resumo": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-      "data_publicacao": "Wed, 30 Dec 2026 14:42:56 GMT",
-      "coletado_em": "2026-12-30T15:41:28.952061+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "a03ba5a3dcde",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -172,17 +194,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Wed, 30 Dec 2026 15:32:19 GMT",
       "coletado_em": "2026-12-30T15:41:22.645967+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "cb4f2ae0185b",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
-      "resumo": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come...",
-      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "data_publicacao": "Wed, 30 Dec 2026 14:30:22 GMT",
-      "coletado_em": "2026-12-30T14:44:57.726640+00:00",
       "tags_macro": []
     },
     {
@@ -587,19 +598,6 @@
       "data_publicacao": "Mon, 28 Dec 2026 03:51:54 GMT",
       "coletado_em": "2026-12-30T00:31:59.905988+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "fe2881ea27d0",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-      "resumo": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&amp;P 500 remain in the green for the period.",
-      "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-      "data_publicacao": "Wed, 30 Dec 2026 00:24:26 GMT",
-      "coletado_em": "2026-12-30T00:31:52.799492+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
     },
     {
       "id": "fa5eaba4ea9c",
