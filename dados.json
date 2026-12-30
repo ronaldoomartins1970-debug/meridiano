@@ -1,17 +1,50 @@
 {
-  "atualizado_em": "2026-12-30T02:44:08.995116+00:00",
+  "atualizado_em": "2026-12-30T03:46:27.958978+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "1f59f713dd2d",
+      "id": "33d8f2b445f6",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
-      "titulo": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "resumo": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "data_publicacao": "Tue, 29 Dec 2026 21:53:43 GMT",
-      "coletado_em": "2026-12-30T02:44:07.688391+00:00",
+      "titulo": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "resumo": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "data_publicacao": "Wed, 30 Dec 2026 03:26:36 GMT",
+      "coletado_em": "2026-12-30T03:46:26.806166+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3da50f884730",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+      "resumo": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "data_publicacao": "Wed, 30 Dec 2026 03:07:50 GMT",
+      "coletado_em": "2026-12-30T03:46:25.567995+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b95279ef60bf",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "resumo": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 02:30:36 +0000",
+      "coletado_em": "2026-12-30T03:46:24.237928+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "bceda0c597e2",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump says Rubio holding daily talks with Cuba after US strikes",
+      "resumo": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 02:59:33 +0000",
+      "coletado_em": "2026-12-30T03:46:23.008191+00:00",
       "tags_macro": []
     },
     {
@@ -480,17 +513,6 @@
       "tags_macro": []
     },
     {
-      "id": "c7b892be21b4",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-      "resumo": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-      "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "data_publicacao": "Tue, 29 Dec 2026 21:31:47 GMT",
-      "coletado_em": "2026-12-30T00:31:56.083708+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "ade7f4d8d3dc",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -513,28 +535,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "d87a0d54ef23",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-      "resumo": "US president says Iran is &#039;holding out&#039; because of Democratic threats of once the party takes control of Congress.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 00:00:00 +0000",
-      "coletado_em": "2026-12-30T00:31:46.298112+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "9e69fd26fa4f",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-      "resumo": "Border residents weigh security concerns against family ties and livelihoods.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 00:01:08 +0000",
-      "coletado_em": "2026-12-30T00:31:45.056734+00:00",
-      "tags_macro": []
     },
     {
       "id": "a217e26ef8c3",
