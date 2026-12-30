@@ -1,8 +1,52 @@
 {
-  "atualizado_em": "2026-12-30T09:43:35.127331+00:00",
+  "atualizado_em": "2026-12-30T10:40:28.245931+00:00",
   "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "82d25de8e648",
+      "categoria": "Economia",
+      "fonte": "NPR Economy",
+      "titulo": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+      "resumo": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+      "data_publicacao": "Wed, 30 Dec 2026 05:00:00 -0500",
+      "coletado_em": "2026-12-30T10:40:27.895583+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "feb378a7061c",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Historian shares what Cubans want for the island's future",
+      "resumo": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+      "data_publicacao": "Wed, 30 Dec 2026 04:42:29 -0500",
+      "coletado_em": "2026-12-30T10:40:26.569235+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "bdf7dace2e11",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Amsterdam protesters condemn US military strikes on Cuba",
+      "resumo": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 10:15:46 +0000",
+      "coletado_em": "2026-12-30T10:40:24.512837+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "1b0f7d2c16b7",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "resumo": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
+      "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 10:28:38 GMT",
+      "coletado_em": "2026-12-30T10:40:23.237992+00:00",
+      "tags_macro": []
+    },
     {
       "id": "cb4f2ae0185b",
       "categoria": "Geopolítica",
@@ -12,17 +56,6 @@
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "data_publicacao": "Wed, 30 Dec 2026 09:04:28 GMT",
       "coletado_em": "2026-12-30T09:43:34.310026+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "75e5993b673f",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Two fighter jets collide on airport runway",
-      "resumo": "Two F-16 fighter jets collided while taxiing at Tucson International Airport in Arizona.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/two-fighter-jets-collide-on-airport-runway?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 08:43:10 +0000",
-      "coletado_em": "2026-12-30T09:43:32.585121+00:00",
       "tags_macro": []
     },
     {
@@ -186,17 +219,6 @@
       "tags_macro": []
     },
     {
-      "id": "237f8fabd63a",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Cuba backlash puts distance between US and European allies",
-      "resumo": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 01:33:11 GMT",
-      "coletado_em": "2026-12-30T02:44:02.162382+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "7f7cfea94ffd",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -216,17 +238,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Wed, 30 Dec 2026 01:21:01 GMT",
       "coletado_em": "2026-12-30T01:41:01.497022+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "338ed6ee1833",
-      "categoria": "Economia",
-      "fonte": "NPR Economy",
-      "titulo": "Economist discusses the record spending expected this holiday season",
-      "resumo": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
-      "data_publicacao": "Thu, 24 Dec 2026 04:46:41 -0500",
-      "coletado_em": "2026-12-30T00:32:36.095567+00:00",
       "tags_macro": []
     },
     {
@@ -286,17 +297,6 @@
       "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
       "data_publicacao": "Mon, 28 Dec 2026 04:50:07 -0500",
       "coletado_em": "2026-12-30T00:32:29.915854+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c47b8ceeb3e6",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-      "resumo": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-      "data_publicacao": "Tue, 29 Dec 2026 06:20:54 -0500",
-      "coletado_em": "2026-12-30T00:32:28.472232+00:00",
       "tags_macro": []
     },
     {
