@@ -1,8 +1,74 @@
 {
-  "atualizado_em": "2026-12-30T13:52:55.868004+00:00",
+  "atualizado_em": "2026-12-30T14:44:58.202912+00:00",
   "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "cb4f2ae0185b",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+      "resumo": "Miguel Díaz-Canel claimed many of the drones in images presented by US showed commercial models Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one day to a free country. Now an air conditioning technician in south Florida , the 30-year-old believes that day is closer than ever, and with it, he said, could come...",
+      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "data_publicacao": "Wed, 30 Dec 2026 14:30:22 GMT",
+      "coletado_em": "2026-12-30T14:44:57.726640+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "a3789ce95380",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+      "resumo": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 13:51:50 +0000",
+      "coletado_em": "2026-12-30T14:44:56.192121+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6e793edfec53",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Israel joining UNICEF board despite killing more than 20,000 children",
+      "resumo": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 13:56:46 +0000",
+      "coletado_em": "2026-12-30T14:44:55.121797+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "285a7624e0a6",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+      "resumo": "Yair Fink, a Democrats party lawmaker, says appointment of &#039;convicted terrorist&#039; as head of committee &#039;makes no sense&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 13:59:10 +0000",
+      "coletado_em": "2026-12-30T14:44:54.003516+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7860edae14fe",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Which countries support US aggression towards Cuba, and why?",
+      "resumo": "Latin American support for Trump&#039;s strike on Cuba is down to transactional interests, observers say.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 14:02:56 +0000",
+      "coletado_em": "2026-12-30T14:44:52.809923+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ab849119f95c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Tourist bypasses security and parachutes from Tower of Pisa",
+      "resumo": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 14:05:55 +0000",
+      "coletado_em": "2026-12-30T14:44:51.721417+00:00",
+      "tags_macro": []
+    },
     {
       "id": "a8a29dd93ca9",
       "categoria": "Geopolítica",
@@ -15,17 +81,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "e4845d081a30",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Pope raises concern over welfare of Cuban people after US attack",
-      "resumo": "Leo urges Washington and Havana to peacefully resolve confrontation in first public response to strike on naval shipyard US attack on Cuba – latest updates Pope Leo has expressed concern at the welfare of Cuban people in the aftermath of the US attack on the island and called for urgent diplomacy between the two countries. Leo urged Washington and Havana to peacefully resolve the confrontation and to prioritise the w...",
-      "link": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
-      "data_publicacao": "Wed, 30 Dec 2026 13:02:45 GMT",
-      "coletado_em": "2026-12-30T13:52:54.189357+00:00",
-      "tags_macro": []
     },
     {
       "id": "73acefebbd5a",
@@ -49,52 +104,6 @@
       "link": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
       "data_publicacao": "Wed, 30 Dec 2026 13:15:44 GMT",
       "coletado_em": "2026-12-30T13:52:51.563807+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "62e76d8f7ade",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-      "resumo": "Israel joins executive board of UN children&#039;s division, sparking outrage over grave violations against children in Gaza.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 12:23:20 +0000",
-      "coletado_em": "2026-12-30T13:52:50.183445+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "8f08ea59dd93",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "German police suspect Leverkusen explosion that killed eight was deliberate",
-      "resumo": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 12:49:36 +0000",
-      "coletado_em": "2026-12-30T13:52:49.040326+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "b501c470b376",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-      "resumo": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 12:53:38 +0000",
-      "coletado_em": "2026-12-30T13:52:48.032971+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
-      "id": "afff2f68d7e3",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
-      "resumo": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
-      "link": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 13:10:22 +0000",
-      "coletado_em": "2026-12-30T13:52:46.887611+00:00",
       "tags_macro": []
     },
     {
@@ -172,17 +181,6 @@
       "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
       "data_publicacao": "Wed, 30 Dec 2026 12:00:01 GMT",
       "coletado_em": "2026-12-30T12:43:19.484556+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "00280111765c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-      "resumo": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 12:18:53 +0000",
-      "coletado_em": "2026-12-30T12:43:13.229207+00:00",
       "tags_macro": []
     },
     {
