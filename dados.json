@@ -1,8 +1,41 @@
 {
-  "atualizado_em": "2026-12-30T17:37:17.510012+00:00",
+  "atualizado_em": "2026-12-30T18:39:48.617999+00:00",
   "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "ca12edb593c7",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Aston Villa vs Liverpool LIVE: Premier League",
+      "resumo": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 17:15:00 +0000",
+      "coletado_em": "2026-12-30T18:39:47.062603+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b2a033ffc949",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+      "resumo": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party&#039;s candidate.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 17:42:11 +0000",
+      "coletado_em": "2026-12-30T18:39:45.869494+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "80a53c2708cd",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "resumo": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 17:35:51 GMT",
+      "coletado_em": "2026-12-30T18:39:44.460320+00:00",
+      "tags_macro": []
+    },
     {
       "id": "fb362ec32a84",
       "categoria": "Geopolítica",
@@ -59,28 +92,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "3989ff668987",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "resumo": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 15:31:35 +0000",
-      "coletado_em": "2026-12-30T16:39:04.078410+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "eed5b76582a2",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "resumo": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 15:56:32 +0000",
-      "coletado_em": "2026-12-30T16:39:03.014578+00:00",
-      "tags_macro": []
     },
     {
       "id": "f6bb6e1f9f97",
@@ -584,17 +595,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Tue, 29 Dec 2026 16:18:28 GMT",
       "coletado_em": "2026-12-30T00:31:37.647869+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "f8b2e839524d",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "resumo": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 21:34:32 GMT",
-      "coletado_em": "2026-12-30T00:31:31.771452+00:00",
       "tags_macro": []
     }
   ]
