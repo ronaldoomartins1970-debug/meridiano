@@ -1,17 +1,83 @@
 {
-  "atualizado_em": "2026-12-30T05:45:36.761918+00:00",
+  "atualizado_em": "2026-12-30T06:54:08.129437+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "00af2e9cd9b5",
+      "id": "34718c3b7b28",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "resumo": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli war on Iran triggering the biggest energy price shock of the modern age , an AI-driven investment boom and resilience in consumer spending eased the impact. Continue reading...",
+      "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+      "data_publicacao": "Wed, 30 Dec 2026 06:00:13 GMT",
+      "coletado_em": "2026-12-30T06:54:07.510316+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e6b72a731855",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "resumo": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "data_publicacao": "Wed, 30 Dec 2026 06:23:11 GMT",
+      "coletado_em": "2026-12-30T06:54:05.949935+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "43fce01f3d2e",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "resumo": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "data_publicacao": "Wed, 30 Dec 2026 06:44:35 GMT",
+      "coletado_em": "2026-12-30T06:54:04.571376+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "4294adb7641e",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
-      "titulo": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-      "resumo": "The record haul includes October’s Binance heist, as South Korea&#039;s spy agency warns of AI-driven attacks next year.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 04:59:25 +0000",
-      "coletado_em": "2026-12-30T05:45:35.321141+00:00",
+      "titulo": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "resumo": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 05:46:39 +0000",
+      "coletado_em": "2026-12-30T06:54:03.120491+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "97650ff8da2c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Google says hackers stole code from Gemini AI models",
+      "resumo": "Tech giant&#039;s announcement prompts calls for greater clarity about nature of the breach.",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 06:03:52 +0000",
+      "coletado_em": "2026-12-30T06:54:02.022670+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "35174e3325ab",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+      "resumo": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 06:05:55 +0000",
+      "coletado_em": "2026-12-30T06:54:00.907465+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "a975239fdf92",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+      "resumo": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+      "link": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 06:28:42 +0000",
+      "coletado_em": "2026-12-30T06:53:59.764055+00:00",
       "tags_macro": []
     },
     {
@@ -37,28 +103,6 @@
       "tags_macro": []
     },
     {
-      "id": "af18211e2e5f",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-      "resumo": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 04:01:48 +0000",
-      "coletado_em": "2026-12-30T04:48:48.073912+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "69ff74708dad",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "At least 41 killed in truck crash in central Nigeria",
-      "resumo": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 04:05:12 +0000",
-      "coletado_em": "2026-12-30T04:48:46.824483+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "33d8f2b445f6",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -78,28 +122,6 @@
       "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "data_publicacao": "Wed, 30 Dec 2026 03:07:50 GMT",
       "coletado_em": "2026-12-30T03:46:25.567995+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "bceda0c597e2",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump says Rubio holding daily talks with Cuba after US strikes",
-      "resumo": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 02:59:33 +0000",
-      "coletado_em": "2026-12-30T03:46:23.008191+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "ad17b4afcb2b",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-      "resumo": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "data_publicacao": "Wed, 30 Dec 2026 01:46:12 GMT",
-      "coletado_em": "2026-12-30T02:44:06.640265+00:00",
       "tags_macro": []
     },
     {
@@ -291,17 +313,6 @@
       "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
       "data_publicacao": "Tue, 29 Dec 2026 17:11:00 -0500",
       "coletado_em": "2026-12-30T00:32:22.421001+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "2ce7e99b14fc",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
-      "resumo": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and – in a festive spirit – here are a few reasons to be (cautiously) cheerful. Continue reading...",
-      "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
-      "data_publicacao": "Sun, 27 Dec 2026 12:00:52 GMT",
-      "coletado_em": "2026-12-30T00:32:21.018735+00:00",
       "tags_macro": []
     },
     {
@@ -510,17 +521,6 @@
       "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
       "data_publicacao": "Tue, 29 Dec 2026 21:08:46 GMT",
       "coletado_em": "2026-12-30T00:31:57.176043+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "ade7f4d8d3dc",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "resumo": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "data_publicacao": "Tue, 29 Dec 2026 23:59:49 GMT",
-      "coletado_em": "2026-12-30T00:31:55.135161+00:00",
       "tags_macro": []
     },
     {
