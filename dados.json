@@ -1,8 +1,100 @@
 {
-  "atualizado_em": "2026-12-30T07:59:05.017331+00:00",
+  "atualizado_em": "2026-12-30T08:52:48.903505+00:00",
   "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "c905b2718356",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+      "resumo": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worrie...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+      "data_publicacao": "Wed, 30 Dec 2026 08:00:15 GMT",
+      "coletado_em": "2026-12-30T08:52:48.443861+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
+    {
+      "id": "b48d2143c4fc",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Trump’s ‘fever dream’ plans in Cuba will fail, US Latin America expert says",
+      "resumo": "John Feeney says president fails to understand Cuban regime in pursuit of turning island into second Venezuela Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South Am...",
+      "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+      "data_publicacao": "Wed, 30 Dec 2026 08:00:13 GMT",
+      "coletado_em": "2026-12-30T08:52:47.231982+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
+    {
+      "id": "7ff9301188ed",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Israel considers 427 new settlement homes in occupied West Bank",
+      "resumo": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 07:59:31 +0000",
+      "coletado_em": "2026-12-30T08:52:45.544410+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "aac57e66fa8b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Turkiye says Russian-made S-400 missile systems leave the country",
+      "resumo": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to purchase F-35 fighter jets from the US.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 08:06:36 +0000",
+      "coletado_em": "2026-12-30T08:52:44.408879+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "f668aeab7ed4",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Dune to show in China after premiere cancelled over Dalai Lama row",
+      "resumo": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 08:07:37 +0000",
+      "coletado_em": "2026-12-30T08:52:43.254377+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "cbeee4be3a10",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "In 2026, everyone could block and no one could build",
+      "resumo": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 08:09:45 +0000",
+      "coletado_em": "2026-12-30T08:52:42.122577+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "71fdbb4b5c40",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
+      "resumo": "Top women&#039;s players talk to Al Jazeera about the pressures and rivalries that will shape the 2027 season",
+      "link": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 08:23:15 +0000",
+      "coletado_em": "2026-12-30T08:52:40.912815+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "263c90dd81ce",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "resumo": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 08:25:19 GMT",
+      "coletado_em": "2026-12-30T08:52:39.466126+00:00",
+      "tags_macro": []
+    },
     {
       "id": "607f381ed88d",
       "categoria": "Economia",
@@ -28,61 +120,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "3be2f7d73fc9",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "New Zealand denied historic Test series win over Australia by rain",
-      "resumo": "The Kiwis, leading the four-Test clash 1-0 after a win in Adelaide, have not won a series in Australia since 1985-86.",
-      "link": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 06:56:51 +0000",
-      "coletado_em": "2026-12-30T07:59:01.421588+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "bed4d72529df",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Vikings lead traditional torchlight procession in Scotland",
-      "resumo": "Thousands gathered in Edinburgh to watch some 15,000 torchbearers march through the city’s streets.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/vikings-lead-traditional-torchlight-procession-in-scotland?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 07:19:56 +0000",
-      "coletado_em": "2026-12-30T07:59:00.276507+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "5c8a191eaae2",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Peru deploys helicopters to rescue people amid record El Nino rains",
-      "resumo": "Peru has deployed helicopters to rescue people stranded by weeks of heavy rain and flooding linked to El Nino.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/peru-deploys-helicopters-to-rescue-people-amid-record-el-nino-rains?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 07:20:31 +0000",
-      "coletado_em": "2026-12-30T07:58:59.228405+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "64702f8cb85b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-      "resumo": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-      "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 07:24:08 +0000",
-      "coletado_em": "2026-12-30T07:58:58.015306+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "78ae41cfc6d2",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "As a crypto millionaire eyes its coast, Nevis debates its future",
-      "resumo": "Plans for a tax-free luxury enclave with its own civil code have prompted fierce opposition from some islanders.",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/30/as-a-crypto-millionaire-eyes-its-coast-nevis-debates-its-future?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 07:29:05 +0000",
-      "coletado_em": "2026-12-30T07:58:56.646054+00:00",
-      "tags_macro": []
     },
     {
       "id": "cd62b6523b0a",
@@ -170,17 +207,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Wed, 30 Dec 2026 01:03:49 GMT",
       "coletado_em": "2026-12-30T01:41:04.046139+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "82f939a03519",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Adoption rights campaigner Philomena Lee dies aged 93",
-      "resumo": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 00:47:02 GMT",
-      "coletado_em": "2026-12-30T01:41:02.775530+00:00",
       "tags_macro": []
     },
     {
@@ -331,17 +357,6 @@
       "tags_macro": []
     },
     {
-      "id": "747c15a3f73c",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
-      "resumo": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop i...",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "data_publicacao": "Tue, 29 Dec 2026 10:09:46 GMT",
-      "coletado_em": "2026-12-30T00:32:18.719274+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "3f8a84b4c8b0",
       "categoria": "Economia",
       "fonte": "The Guardian Economics",
@@ -374,17 +389,6 @@
       "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
       "data_publicacao": "Tue, 29 Dec 2026 15:24:45 GMT",
       "coletado_em": "2026-12-30T00:32:15.182675+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "a70aaf0ef995",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "US isolated as UN security council members condemn attack on Cuba",
-      "resumo": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a ser...",
-      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "data_publicacao": "Tue, 29 Dec 2026 21:44:29 GMT",
-      "coletado_em": "2026-12-30T00:32:13.620669+00:00",
       "tags_macro": []
     },
     {
