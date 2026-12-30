@@ -1,8 +1,76 @@
 {
-  "atualizado_em": "2026-12-30T14:44:58.202912+00:00",
-  "total": 52,
+  "atualizado_em": "2026-12-30T15:41:29.652962+00:00",
+  "total": 51,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "d271563816fd",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Restaurant bankruptcies hit record high in 2026",
+      "resumo": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "data_publicacao": "Wed, 30 Dec 2026 14:42:56 GMT",
+      "coletado_em": "2026-12-30T15:41:28.952061+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "93dd9797b766",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+      "resumo": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
+      "link": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 14:26:40 +0000",
+      "coletado_em": "2026-12-30T15:41:27.672671+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "d5b3ccab49d3",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+      "resumo": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
+      "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 15:00:00 +0000",
+      "coletado_em": "2026-12-30T15:41:26.265604+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "80fd4d4cc795",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Germany questions legality of US strikes on Cuba",
+      "resumo": "Germany has said the US strikes on Cuba have no basis in international law.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 15:02:12 +0000",
+      "coletado_em": "2026-12-30T15:41:25.121476+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8f7b87a7f0ff",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+      "resumo": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 15:08:04 +0000",
+      "coletado_em": "2026-12-30T15:41:23.996300+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "a03ba5a3dcde",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "resumo": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 15:32:19 GMT",
+      "coletado_em": "2026-12-30T15:41:22.645967+00:00",
+      "tags_macro": []
+    },
     {
       "id": "cb4f2ae0185b",
       "categoria": "Geopolítica",
@@ -12,39 +80,6 @@
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "data_publicacao": "Wed, 30 Dec 2026 14:30:22 GMT",
       "coletado_em": "2026-12-30T14:44:57.726640+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "a3789ce95380",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-      "resumo": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 13:51:50 +0000",
-      "coletado_em": "2026-12-30T14:44:56.192121+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6e793edfec53",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Israel joining UNICEF board despite killing more than 20,000 children",
-      "resumo": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 13:56:46 +0000",
-      "coletado_em": "2026-12-30T14:44:55.121797+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "285a7624e0a6",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
-      "resumo": "Yair Fink, a Democrats party lawmaker, says appointment of &#039;convicted terrorist&#039; as head of committee &#039;makes no sense&#039;.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 13:59:10 +0000",
-      "coletado_em": "2026-12-30T14:44:54.003516+00:00",
       "tags_macro": []
     },
     {
@@ -83,19 +118,6 @@
       ]
     },
     {
-      "id": "73acefebbd5a",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "resumo": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "data_publicacao": "Wed, 30 Dec 2026 13:25:09 GMT",
-      "coletado_em": "2026-12-30T13:52:52.874755+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
       "id": "d04d8ba35162",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -104,28 +126,6 @@
       "link": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
       "data_publicacao": "Wed, 30 Dec 2026 13:15:44 GMT",
       "coletado_em": "2026-12-30T13:52:51.563807+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e5da161a5cd1",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Train crashes into SUV stuck on railway tracks in New York",
-      "resumo": "Footage captures the moment a train slams into an SUV stuck on a railway track in New York.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 13:13:07 +0000",
-      "coletado_em": "2026-12-30T13:52:45.761387+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "940286152de5",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "New Dune film to be released in China despite cancellation of premiere",
-      "resumo": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 12:51:21 GMT",
-      "coletado_em": "2026-12-30T13:52:44.457472+00:00",
       "tags_macro": []
     },
     {
@@ -552,17 +552,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "ad98f60f3092",
-      "categoria": "Economia",
-      "fonte": "BBC Business",
-      "titulo": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "resumo": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Mon, 28 Dec 2026 09:25:52 GMT",
-      "coletado_em": "2026-12-30T00:31:39.053500+00:00",
-      "tags_macro": []
     },
     {
       "id": "fa5eaba4ea9c",
