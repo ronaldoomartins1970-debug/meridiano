@@ -1,35 +1,617 @@
 {
-  "atualizado_em": "2026-12-30T00:16:55.859487+00:00",
-  "total": 2,
+  "atualizado_em": "2026-12-30T00:32:36.445758+00:00",
+  "total": 54,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "init001",
+      "id": "338ed6ee1833",
       "categoria": "Economia",
-      "fonte": "BBC Business",
-      "titulo": "Mercados globais acompanham decisões de juros dos bancos centrais e preços da energia",
-      "resumo": "Investidores avaliam o ritmo de desaceleração da inflação nas principais economias e os reflexos das cotações do petróleo sobre cadeias produtivas e câmbio.",
-      "link": "https://www.bbc.com/news/business",
-      "data_publicacao": "2026-12-30T00:16:55.859487+00:00",
-      "coletado_em": "2026-12-30T00:16:55.859487+00:00",
+      "fonte": "NPR Economy",
+      "titulo": "Economist discusses the record spending expected this holiday season",
+      "resumo": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+      "data_publicacao": "Thu, 24 Dec 2026 04:46:41 -0500",
+      "coletado_em": "2026-12-30T00:32:36.095567+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8ae6fc4a2418",
+      "categoria": "Economia",
+      "fonte": "NPR Economy",
+      "titulo": "How this year's spending compares to previous years and predictions for the future",
+      "resumo": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+      "data_publicacao": "Thu, 24 Dec 2026 04:46:52 -0500",
+      "coletado_em": "2026-12-30T00:32:34.956241+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "5a2d2e12113e",
+      "categoria": "Economia",
+      "fonte": "NPR Economy",
+      "titulo": "How AI companies can avoid paying their fair share",
+      "resumo": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "data_publicacao": "Fri, 25 Dec 2026 07:00:00 -0500",
+      "coletado_em": "2026-12-30T00:32:33.764492+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "5f9e4b0e0871",
+      "categoria": "Economia",
+      "fonte": "NPR Economy",
+      "titulo": "The price of oil and gas saw wild fluctuations in 2026",
+      "resumo": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+      "data_publicacao": "Sun, 27 Dec 2026 08:09:44 -0500",
+      "coletado_em": "2026-12-30T00:32:32.501502+00:00",
       "tags_macro": [
-        "Juros & Câmbio",
         "Energia & Petróleo"
       ]
     },
     {
-      "id": "init002",
+      "id": "0eab4d665e06",
+      "categoria": "Economia",
+      "fonte": "NPR Economy",
+      "titulo": "A look at the U.S. economy in 2026",
+      "resumo": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+      "data_publicacao": "Mon, 28 Dec 2026 04:49:46 -0500",
+      "coletado_em": "2026-12-30T00:32:31.263554+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "75c3c3573625",
+      "categoria": "Economia",
+      "fonte": "NPR Economy",
+      "titulo": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+      "resumo": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+      "data_publicacao": "Mon, 28 Dec 2026 04:50:07 -0500",
+      "coletado_em": "2026-12-30T00:32:29.915854+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c47b8ceeb3e6",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+      "resumo": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "data_publicacao": "Tue, 29 Dec 2026 06:20:54 -0500",
+      "coletado_em": "2026-12-30T00:32:28.472232+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "84c222fe3aac",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "resumo": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+      "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "data_publicacao": "Tue, 29 Dec 2026 07:28:58 -0500",
+      "coletado_em": "2026-12-30T00:32:27.235017+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "263359cd4f7a",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "resumo": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "data_publicacao": "Tue, 29 Dec 2026 12:36:55 -0500",
+      "coletado_em": "2026-12-30T00:32:26.144517+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ea5737552905",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "resumo": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+      "data_publicacao": "Tue, 29 Dec 2026 15:01:21 -0500",
+      "coletado_em": "2026-12-30T00:32:24.917230+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "964396d24b25",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Life goes on in Havana the day after",
+      "resumo": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+      "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+      "data_publicacao": "Tue, 29 Dec 2026 16:41:24 -0500",
+      "coletado_em": "2026-12-30T00:32:23.697426+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "cc6d20a628d3",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "UN Condemns U.S. Strikes while Miami cheers",
+      "resumo": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "data_publicacao": "Tue, 29 Dec 2026 17:11:00 -0500",
+      "coletado_em": "2026-12-30T00:32:22.421001+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2ce7e99b14fc",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+      "resumo": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war against Iran to yo-yoing bond markets. But it has continued to defy the pessimists and – in a festive spirit – here are a few reasons to be (cautiously) cheerful. Continue reading...",
+      "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+      "data_publicacao": "Sun, 27 Dec 2026 12:00:52 GMT",
+      "coletado_em": "2026-12-30T00:32:21.018735+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e87f282f9cfe",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+      "resumo": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that the annual pay of the average worker is just £844 higher in real terms than it was before the globa...",
+      "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+      "data_publicacao": "Mon, 28 Dec 2026 00:01:05 GMT",
+      "coletado_em": "2026-12-30T00:32:19.838459+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "747c15a3f73c",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "resumo": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed , the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company reported a near 80% drop i...",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "data_publicacao": "Tue, 29 Dec 2026 10:09:46 GMT",
+      "coletado_em": "2026-12-30T00:32:18.719274+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3f8a84b4c8b0",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+      "resumo": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history riding off a boom in AI spending and a sweeping midterm election. Investors on Wall Street have experienced ecstatic highs and anxious lows , while everyday Americans have faced hig...",
+      "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+      "data_publicacao": "Tue, 29 Dec 2026 11:00:50 GMT",
+      "coletado_em": "2026-12-30T00:32:17.474036+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "022468c0fe0a",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+      "resumo": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right into local or national government in Germany, France and most recently Spain. Research has identified links between che...",
+      "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+      "data_publicacao": "Tue, 29 Dec 2026 15:00:02 GMT",
+      "coletado_em": "2026-12-30T00:32:16.329457+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b88fc564c399",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "London has had biggest exodus of residents among global capitals, says OECD",
+      "resumo": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more...",
+      "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "data_publicacao": "Tue, 29 Dec 2026 15:24:45 GMT",
+      "coletado_em": "2026-12-30T00:32:15.182675+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "a70aaf0ef995",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "US isolated as UN security council members condemn attack on Cuba",
+      "resumo": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a ser...",
+      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "data_publicacao": "Tue, 29 Dec 2026 21:44:29 GMT",
+      "coletado_em": "2026-12-30T00:32:13.620669+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8cb010803abc",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "resumo": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad...",
+      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "data_publicacao": "Sat, 26 Dec 2026 07:15:27 GMT",
+      "coletado_em": "2026-12-30T00:32:12.393782+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "47104b1127e9",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "resumo": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only...",
+      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "data_publicacao": "Sun, 27 Dec 2026 11:27:19 GMT",
+      "coletado_em": "2026-12-30T00:32:11.271951+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "dd8fa40e2263",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "resumo": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturd...",
+      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "data_publicacao": "Sun, 27 Dec 2026 16:48:23 GMT",
+      "coletado_em": "2026-12-30T00:32:10.086185+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "bce9c70ef9a9",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "resumo": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors. Sp...",
+      "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "data_publicacao": "Mon, 28 Dec 2026 05:00:10 GMT",
+      "coletado_em": "2026-12-30T00:32:08.837921+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b0cf3e59fee7",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "resumo": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book. In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between tod...",
+      "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "data_publicacao": "Mon, 28 Dec 2026 13:00:20 GMT",
+      "coletado_em": "2026-12-30T00:32:07.537448+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "62bb364de942",
+      "categoria": "Economia",
+      "fonte": "CNBC Economy",
+      "titulo": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "resumo": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "data_publicacao": "Thu, 17 Dec 2026 15:09:51 GMT",
+      "coletado_em": "2026-12-30T00:32:06.095464+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "a8de8fa462c1",
+      "categoria": "Economia",
+      "fonte": "CNBC Economy",
+      "titulo": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "resumo": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "data_publicacao": "Fri, 18 Dec 2026 03:58:03 GMT",
+      "coletado_em": "2026-12-30T00:32:04.699857+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "ad66643ac2bc",
+      "categoria": "Economia",
+      "fonte": "CNBC Economy",
+      "titulo": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "resumo": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "data_publicacao": "Tue, 22 Dec 2026 02:48:32 GMT",
+      "coletado_em": "2026-12-30T00:32:03.540100+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7bd64adea5cc",
+      "categoria": "Economia",
+      "fonte": "CNBC Economy",
+      "titulo": "Japan’s megabanks are betting billions on India’s credit boom",
+      "resumo": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "data_publicacao": "Mon, 28 Dec 2026 02:01:54 GMT",
+      "coletado_em": "2026-12-30T00:32:02.237855+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "6a9ded06de65",
+      "categoria": "Economia",
+      "fonte": "CNBC Economy",
+      "titulo": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "resumo": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "data_publicacao": "Wed, 23 Dec 2026 15:16:06 GMT",
+      "coletado_em": "2026-12-30T00:32:01.179296+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "667ab2af9ee6",
+      "categoria": "Economia",
+      "fonte": "CNBC Economy",
+      "titulo": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "resumo": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "data_publicacao": "Mon, 28 Dec 2026 03:51:54 GMT",
+      "coletado_em": "2026-12-30T00:31:59.905988+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "92114d482c87",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+      "resumo": "The major averages fell for a second consecutive session on Tuesday as the 10-year Treasury yield ticked higher.",
+      "link": "https://www.cnbc.com/2026/12/29/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "data_publicacao": "Tue, 29 Dec 2026 23:03:21 GMT",
+      "coletado_em": "2026-12-30T00:31:58.248545+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "90cba5052731",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "resumo": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "data_publicacao": "Tue, 29 Dec 2026 21:08:46 GMT",
+      "coletado_em": "2026-12-30T00:31:57.176043+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c7b892be21b4",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "resumo": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "data_publicacao": "Tue, 29 Dec 2026 21:31:47 GMT",
+      "coletado_em": "2026-12-30T00:31:56.083708+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ade7f4d8d3dc",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "resumo": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "data_publicacao": "Tue, 29 Dec 2026 23:59:49 GMT",
+      "coletado_em": "2026-12-30T00:31:55.135161+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6e03144ceb65",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "resumo": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "data_publicacao": "Tue, 29 Dec 2026 13:00:11 GMT",
+      "coletado_em": "2026-12-30T00:31:54.044451+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "fe2881ea27d0",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "resumo": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&amp;P 500 remain in the green for the period.",
+      "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "data_publicacao": "Wed, 30 Dec 2026 00:24:26 GMT",
+      "coletado_em": "2026-12-30T00:31:52.799492+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "e0517149dbbd",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "resumo": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
+      "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 23:42:03 +0000",
+      "coletado_em": "2026-12-30T00:31:51.220324+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "a0a29aaaec66",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "resumo": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+      "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 23:44:52 +0000",
+      "coletado_em": "2026-12-30T00:31:49.867166+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b6edafa270e6",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Manchester City draw at Everton to stumble in Premier League title race",
+      "resumo": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+      "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 23:52:07 +0000",
+      "coletado_em": "2026-12-30T00:31:48.629506+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ae98c24c9c4b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Astronauts complete spacewalk to repair ISS cooling system",
+      "resumo": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 23:58:34 +0000",
+      "coletado_em": "2026-12-30T00:31:47.413486+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d87a0d54ef23",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+      "resumo": "US president says Iran is &#039;holding out&#039; because of Democratic threats of once the party takes control of Congress.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 00:00:00 +0000",
+      "coletado_em": "2026-12-30T00:31:46.298112+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "9e69fd26fa4f",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "resumo": "Border residents weigh security concerns against family ties and livelihoods.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 00:01:08 +0000",
+      "coletado_em": "2026-12-30T00:31:45.056734+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d33d86a8a8ba",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Boxing Day sales footfall down 11% year on year",
+      "resumo": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Sat, 26 Dec 2026 18:08:04 GMT",
+      "coletado_em": "2026-12-30T00:31:43.921810+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "9baaeb0a7872",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "resumo": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Sun, 27 Dec 2026 19:16:26 GMT",
+      "coletado_em": "2026-12-30T00:31:42.709145+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "a217e26ef8c3",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "resumo": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Mon, 28 Dec 2026 03:37:58 GMT",
+      "coletado_em": "2026-12-30T00:31:41.338116+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "9e6c0f3e88ab",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "resumo": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Mon, 28 Dec 2026 08:29:23 GMT",
+      "coletado_em": "2026-12-30T00:31:40.067314+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ad98f60f3092",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "resumo": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Mon, 28 Dec 2026 09:25:52 GMT",
+      "coletado_em": "2026-12-30T00:31:39.053500+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "fa5eaba4ea9c",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Discount retailer Poundstretcher on brink of administration",
+      "resumo": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 16:18:28 GMT",
+      "coletado_em": "2026-12-30T00:31:37.647869+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "1a8a6ea08707",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
-      "titulo": "Negociações diplomáticas e rotas comerciais seguem no centro da agenda internacional",
-      "resumo": "Líderes globais discutem acordos bilaterais, segurança marítima e cadeias de suprimentos em meio a tensões regionais.",
-      "link": "https://www.bbc.com/news/world",
-      "data_publicacao": "2026-12-30T00:16:55.859487+00:00",
-      "coletado_em": "2026-12-30T00:16:55.859487+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas",
-        "Risco Geopolítico"
-      ]
+      "titulo": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "resumo": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 11:19:52 GMT",
+      "coletado_em": "2026-12-30T00:31:36.358662+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "709868760749",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "resumo": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 17:54:00 GMT",
+      "coletado_em": "2026-12-30T00:31:35.109794+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "bca8f883867f",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "One dead and five injured after California Sikh temple shooting",
+      "resumo": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 14:27:41 GMT",
+      "coletado_em": "2026-12-30T00:31:33.775329+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "aae8e0008ef9",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "resumo": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 01:41:10 GMT",
+      "coletado_em": "2026-12-30T00:31:32.756119+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "f8b2e839524d",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "resumo": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 21:34:32 GMT",
+      "coletado_em": "2026-12-30T00:31:31.771452+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "998c455c6012",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "resumo": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Tue, 29 Dec 2026 20:40:58 GMT",
+      "coletado_em": "2026-12-30T00:31:30.747092+00:00",
+      "tags_macro": []
     }
   ]
 }
