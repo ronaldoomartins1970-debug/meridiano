@@ -1,8 +1,52 @@
 {
-  "atualizado_em": "2026-12-30T10:40:28.245931+00:00",
+  "atualizado_em": "2026-12-30T11:36:27.321884+00:00",
   "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "a70fbfde498e",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Five moments that defined the U.S.-Cuba relationship",
+      "resumo": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "data_publicacao": "Wed, 30 Dec 2026 05:45:00 -0500",
+      "coletado_em": "2026-12-30T11:36:26.924279+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "216ae4709dcc",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "Forget the corporate ladder: gen Zers are building careers through content creation",
+      "resumo": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path When Anushka Tyagi, 21, took a gap year after high school, she never got around to sending in her university applications. Instead, she started freelancing as a digital marketer, helping clients build a social media presence. After posting videos documenting her own caree...",
+      "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+      "data_publicacao": "Wed, 30 Dec 2026 11:00:18 GMT",
+      "coletado_em": "2026-12-30T11:36:25.575170+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "1c956eb25987",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Why Iran has warned South Korea over naval operations near Hormuz",
+      "resumo": "Iran warns that South Korea will face &#039;consequences&#039; for expanding naval operations to areas nearer its shores.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 10:49:17 +0000",
+      "coletado_em": "2026-12-30T11:36:23.328350+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "01a57162e29e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+      "resumo": "Authorities say the operation is aimed at eliminating &#039;terrorism&#039; after former PM&#039;s attempted return triggered violence.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 10:53:25 +0000",
+      "coletado_em": "2026-12-30T11:36:22.024917+00:00",
+      "tags_macro": []
+    },
     {
       "id": "82d25de8e648",
       "categoria": "Economia",
@@ -56,28 +100,6 @@
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "data_publicacao": "Wed, 30 Dec 2026 09:04:28 GMT",
       "coletado_em": "2026-12-30T09:43:34.310026+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d9a0bfd5d31b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-      "resumo": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
-      "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 08:56:02 +0000",
-      "coletado_em": "2026-12-30T09:43:31.584757+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e8da7aeaca9b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "From Saddam to Khamenei, the US has learned little about regime change",
-      "resumo": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 09:00:00 +0000",
-      "coletado_em": "2026-12-30T09:43:30.224622+00:00",
       "tags_macro": []
     },
     {
@@ -300,17 +322,6 @@
       "tags_macro": []
     },
     {
-      "id": "84c222fe3aac",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-      "resumo": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-      "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-      "data_publicacao": "Tue, 29 Dec 2026 07:28:58 -0500",
-      "coletado_em": "2026-12-30T00:32:27.235017+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "263359cd4f7a",
       "categoria": "Geopolítica",
       "fonte": "NPR World",
@@ -353,19 +364,6 @@
       "data_publicacao": "Tue, 29 Dec 2026 17:11:00 -0500",
       "coletado_em": "2026-12-30T00:32:22.421001+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "3f8a84b4c8b0",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-      "resumo": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest share sales in history riding off a boom in AI spending and a sweeping midterm election. Investors on Wall Street have experienced ecstatic highs and anxious lows , while everyday Americans have faced hig...",
-      "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
-      "data_publicacao": "Tue, 29 Dec 2026 11:00:50 GMT",
-      "coletado_em": "2026-12-30T00:32:17.474036+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
     },
     {
       "id": "022468c0fe0a",
