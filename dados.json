@@ -1,8 +1,74 @@
 {
-  "atualizado_em": "2026-12-30T00:32:36.445758+00:00",
-  "total": 54,
+  "atualizado_em": "2026-12-30T01:41:09.044548+00:00",
+  "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "5afdd784a524",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "resumo": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 00:45:12 +0000",
+      "coletado_em": "2026-12-30T01:41:07.784114+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3d210e2a4222",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Muslims in German town to lose prayer space after AfD resolution",
+      "resumo": "Velten&#039;s Muslim and Christian leaders criticise the town council&#039;s decision to drop the group&#039;s prayer lease.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 00:56:56 +0000",
+      "coletado_em": "2026-12-30T01:41:06.669226+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "0c5de5676db1",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "resumo": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro&#039;s tenure.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 01:13:25 +0000",
+      "coletado_em": "2026-12-30T01:41:05.546132+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7f7cfea94ffd",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "The end of the world? Why some experts are worried - and others aren't",
+      "resumo": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 01:03:49 GMT",
+      "coletado_em": "2026-12-30T01:41:04.046139+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "82f939a03519",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "resumo": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 00:47:02 GMT",
+      "coletado_em": "2026-12-30T01:41:02.775530+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8c9e3d371096",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Google says cutting-edge AI code stolen in Christmas hack",
+      "resumo": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 01:21:01 GMT",
+      "coletado_em": "2026-12-30T01:41:01.497022+00:00",
+      "tags_macro": []
+    },
     {
       "id": "338ed6ee1833",
       "categoria": "Economia",
@@ -416,39 +482,6 @@
       ]
     },
     {
-      "id": "e0517149dbbd",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "resumo": "South Korea&#039;s parliament voted to extend its naval unit&#039;s mandate to waters south of Oman to aid ship transits.",
-      "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 23:42:03 +0000",
-      "coletado_em": "2026-12-30T00:31:51.220324+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "a0a29aaaec66",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-      "resumo": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
-      "link": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 23:44:52 +0000",
-      "coletado_em": "2026-12-30T00:31:49.867166+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "b6edafa270e6",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Manchester City draw at Everton to stumble in Premier League title race",
-      "resumo": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
-      "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 23:52:07 +0000",
-      "coletado_em": "2026-12-30T00:31:48.629506+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "ae98c24c9c4b",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
@@ -479,17 +512,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
       "data_publicacao": "Wed, 30 Dec 2026 00:01:08 +0000",
       "coletado_em": "2026-12-30T00:31:45.056734+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d33d86a8a8ba",
-      "categoria": "Economia",
-      "fonte": "BBC Business",
-      "titulo": "Boxing Day sales footfall down 11% year on year",
-      "resumo": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Sat, 26 Dec 2026 18:08:04 GMT",
-      "coletado_em": "2026-12-30T00:31:43.921810+00:00",
       "tags_macro": []
     },
     {
@@ -545,39 +567,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Tue, 29 Dec 2026 16:18:28 GMT",
       "coletado_em": "2026-12-30T00:31:37.647869+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "1a8a6ea08707",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "resumo": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 11:19:52 GMT",
-      "coletado_em": "2026-12-30T00:31:36.358662+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "709868760749",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "resumo": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 17:54:00 GMT",
-      "coletado_em": "2026-12-30T00:31:35.109794+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "bca8f883867f",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "One dead and five injured after California Sikh temple shooting",
-      "resumo": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 14:27:41 GMT",
-      "coletado_em": "2026-12-30T00:31:33.775329+00:00",
       "tags_macro": []
     },
     {
