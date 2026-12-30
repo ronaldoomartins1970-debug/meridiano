@@ -1,8 +1,30 @@
 {
-  "atualizado_em": "2026-12-30T03:46:27.958978+00:00",
+  "atualizado_em": "2026-12-30T04:48:49.602476+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "af18211e2e5f",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+      "resumo": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 04:01:48 +0000",
+      "coletado_em": "2026-12-30T04:48:48.073912+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "69ff74708dad",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "At least 41 killed in truck crash in central Nigeria",
+      "resumo": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 04:05:12 +0000",
+      "coletado_em": "2026-12-30T04:48:46.824483+00:00",
+      "tags_macro": []
+    },
     {
       "id": "33d8f2b445f6",
       "categoria": "Geopolítica",
@@ -89,28 +111,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Wed, 30 Dec 2026 01:33:11 GMT",
       "coletado_em": "2026-12-30T02:44:02.162382+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "5afdd784a524",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-      "resumo": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 00:45:12 +0000",
-      "coletado_em": "2026-12-30T01:41:07.784114+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "3d210e2a4222",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Muslims in German town to lose prayer space after AfD resolution",
-      "resumo": "Velten&#039;s Muslim and Christian leaders criticise the town council&#039;s decision to drop the group&#039;s prayer lease.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 00:56:56 +0000",
-      "coletado_em": "2026-12-30T01:41:06.669226+00:00",
       "tags_macro": []
     },
     {
