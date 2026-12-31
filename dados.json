@@ -1,8 +1,52 @@
 {
-  "atualizado_em": "2026-12-31T01:32:14.994846+00:00",
-  "total": 53,
+  "atualizado_em": "2026-12-31T02:43:41.141542+00:00",
+  "total": 51,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "b2ee60e9fe55",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "China's factory activity contracts for a third straight month",
+      "resumo": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "data_publicacao": "Thu, 31 Dec 2026 02:42:53 GMT",
+      "coletado_em": "2026-12-31T02:43:40.008873+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7c996fcdcfac",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "California hit with record breaking storm, impacting millions",
+      "resumo": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 00:30:02 +0000",
+      "coletado_em": "2026-12-31T02:43:38.582523+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c771bd26e272",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+      "resumo": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 01:25:51 +0000",
+      "coletado_em": "2026-12-31T02:43:37.245257+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "372dd1287151",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "resumo": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 01:52:39 GMT",
+      "coletado_em": "2026-12-31T02:43:35.783791+00:00",
+      "tags_macro": []
+    },
     {
       "id": "feb378a7061c",
       "categoria": "Geopolítica",
@@ -15,19 +59,6 @@
       "tags_macro": []
     },
     {
-      "id": "f10a2bd8dffa",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-      "resumo": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.",
-      "link": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
-      "data_publicacao": "Thu, 31 Dec 2026 00:40:17 GMT",
-      "coletado_em": "2026-12-31T01:32:13.250034+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
       "id": "31e357059162",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -36,17 +67,6 @@
       "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
       "data_publicacao": "Thu, 31 Dec 2026 00:24:13 GMT",
       "coletado_em": "2026-12-31T01:32:12.026010+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "eac5a7fcaf83",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-      "resumo": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 00:00:00 +0000",
-      "coletado_em": "2026-12-31T01:32:10.612809+00:00",
       "tags_macro": []
     },
     {
@@ -113,17 +133,6 @@
       "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
       "data_publicacao": "Thu, 31 Dec 2026 00:01:34 GMT",
       "coletado_em": "2026-12-31T00:03:27.918019+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6e4242c4e2d4",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Israeli president condemns racism after attacks on Palestinian citizens",
-      "resumo": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 23:29:19 +0000",
-      "coletado_em": "2026-12-31T00:03:24.254317+00:00",
       "tags_macro": []
     },
     {
@@ -240,17 +249,6 @@
       "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
       "data_publicacao": "Wed, 30 Dec 2026 12:31:40 -0500",
       "coletado_em": "2026-12-30T17:37:17.132665+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "8702ea299b9f",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "resumo": "The latest attacks have drawn condemnation from countries around the world.",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 15:35:16 GMT",
-      "coletado_em": "2026-12-30T16:39:00.303302+00:00",
       "tags_macro": []
     },
     {
@@ -526,19 +524,6 @@
       "tags_macro": []
     },
     {
-      "id": "62bb364de942",
-      "categoria": "Economia",
-      "fonte": "CNBC Economy",
-      "titulo": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "resumo": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
-      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "data_publicacao": "Thu, 17 Dec 2026 15:09:51 GMT",
-      "coletado_em": "2026-12-30T00:32:06.095464+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
       "id": "a8de8fa462c1",
       "categoria": "Economia",
       "fonte": "CNBC Economy",
@@ -597,17 +582,6 @@
       "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "data_publicacao": "Mon, 28 Dec 2026 03:51:54 GMT",
       "coletado_em": "2026-12-30T00:31:59.905988+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "fa5eaba4ea9c",
-      "categoria": "Economia",
-      "fonte": "BBC Business",
-      "titulo": "Discount retailer Poundstretcher on brink of administration",
-      "resumo": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Tue, 29 Dec 2026 16:18:28 GMT",
-      "coletado_em": "2026-12-30T00:31:37.647869+00:00",
       "tags_macro": []
     }
   ]
