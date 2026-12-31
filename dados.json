@@ -1,17 +1,85 @@
 {
-  "atualizado_em": "2026-12-31T06:55:10.173117+00:00",
+  "atualizado_em": "2026-12-31T08:02:23.831054+00:00",
   "total": 51,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "c905b2718356",
+      "id": "585558f3428b",
       "categoria": "Economia",
       "fonte": "The Guardian Economics",
-      "titulo": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-      "resumo": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequenc...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-      "data_publicacao": "Wed, 30 Dec 2026 08:00:15 GMT",
-      "coletado_em": "2026-12-31T06:55:09.735583+00:00",
+      "titulo": "FTSE 100 heads for 10% gain in 2026 after positive year for global markets – business live",
+      "resumo": "London stock market on track for a record-equalling sixth annual gain in a row President Donald Trump has imposed a tariff of 15% on refined copper imports starting on January 1, 2027, ⁠and rising to 30% a ⁠year later. The move, announced overnight, ends speculation ​over whether he would follow through with the threatened duties. “I determine that it is necessary and appropriate to impose an import duty on refined c...",
+      "link": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+      "data_publicacao": "Thu, 31 Dec 2026 08:00:31 GMT",
+      "coletado_em": "2026-12-31T08:02:23.144591+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "46bb56da338f",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
+      "resumo": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
+      "link": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 06:56:22 +0000",
+      "coletado_em": "2026-12-31T08:02:21.109682+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c67c6dd78704",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+      "resumo": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 07:07:48 +0000",
+      "coletado_em": "2026-12-31T08:02:19.839399+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "f001fb3d95da",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Man United end year on a high as confidence returns with back-to-back wins",
+      "resumo": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
+      "link": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 07:10:20 +0000",
+      "coletado_em": "2026-12-31T08:02:18.661991+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "0a41c69df7c5",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+      "resumo": "Sudanese families want to return home, reopen businesses, and get their children back to school.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 07:14:10 +0000",
+      "coletado_em": "2026-12-31T08:02:17.387903+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2f0a6cf795db",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+      "resumo": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 07:17:31 +0000",
+      "coletado_em": "2026-12-31T08:02:16.019897+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d38579b19045",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Who can hold the US accountable for the Havana strike?",
+      "resumo": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 07:24:23 +0000",
+      "coletado_em": "2026-12-31T08:02:14.968531+00:00",
       "tags_macro": []
     },
     {
@@ -34,72 +102,6 @@
       "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
       "data_publicacao": "Thu, 31 Dec 2026 06:00:01 GMT",
       "coletado_em": "2026-12-31T06:55:06.883325+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "8ed7a43474f4",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
-      "resumo": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
-      "link": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 06:01:34 +0000",
-      "coletado_em": "2026-12-31T06:55:05.620419+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "3892f21651fd",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-      "resumo": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 06:24:18 +0000",
-      "coletado_em": "2026-12-31T06:55:04.341480+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "15dac5958105",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Cuba is no Venezuela",
-      "resumo": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 06:28:33 +0000",
-      "coletado_em": "2026-12-31T06:55:02.983242+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "56e3354db7d4",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "I study war for a living. Here’s why I’m hopeful about 2027",
-      "resumo": "The world is at war. But that’s not the whole story.",
-      "link": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 06:35:08 +0000",
-      "coletado_em": "2026-12-31T06:55:01.960104+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "a0e309349923",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Why is Palestine uniting football’s fiercest rivals?",
-      "resumo": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 06:44:51 +0000",
-      "coletado_em": "2026-12-31T06:55:00.693189+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "97432c7af53c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-      "resumo": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 06:48:30 +0000",
-      "coletado_em": "2026-12-31T06:54:59.467691+00:00",
       "tags_macro": []
     },
     {
