@@ -1,20 +1,40 @@
 {
-  "atualizado_em": "2026-12-31T17:15:26.768910+00:00",
+  "atualizado_em": "2026-12-31T18:06:09.166899+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "18ec1838910e",
+      "id": "85055fb1aa5f",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "resumo": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "data_publicacao": "Thu, 31 Dec 2026 12:24:51 -0500",
+      "coletado_em": "2026-12-31T18:06:08.771722+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3979c0a2a974",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
-      "titulo": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-      "resumo": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-      "data_publicacao": "Thu, 31 Dec 2026 16:41:58 GMT",
-      "coletado_em": "2026-12-31T17:15:26.073594+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
+      "titulo": "Energy investing outlook for 2027: Four themes to watch",
+      "resumo": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "data_publicacao": "Thu, 31 Dec 2026 17:02:05 GMT",
+      "coletado_em": "2026-12-31T18:06:07.117469+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "13f3dd47cd55",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+      "resumo": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
+      "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+      "data_publicacao": "Thu, 31 Dec 2026 18:04:39 GMT",
+      "coletado_em": "2026-12-31T18:06:05.656620+00:00",
+      "tags_macro": []
     },
     {
       "id": "2c0c168fdee3",
@@ -127,19 +147,6 @@
       "data_publicacao": "Thu, 31 Dec 2026 11:00:49 GMT",
       "coletado_em": "2026-12-31T13:29:24.088120+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "b7bf623b2b66",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "resumo": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "data_publicacao": "Thu, 31 Dec 2026 13:11:15 GMT",
-      "coletado_em": "2026-12-31T13:29:22.692269+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
     },
     {
       "id": "0c493d56929c",
@@ -427,17 +434,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "d4aa35317203",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-      "resumo": "Acesse a matéria original para leitura completa.",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-      "data_publicacao": "Wed, 30 Dec 2026 07:19:32 -0500",
-      "coletado_em": "2026-12-30T12:43:22.865868+00:00",
-      "tags_macro": []
     },
     {
       "id": "82d25de8e648",
