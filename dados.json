@@ -1,8 +1,100 @@
 {
-  "atualizado_em": "2026-12-31T11:12:08.808408+00:00",
-  "total": 52,
+  "atualizado_em": "2026-12-31T12:05:48.823062+00:00",
+  "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "d0702f3ae8b7",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "resumo": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "data_publicacao": "Thu, 31 Dec 2026 06:13:35 -0500",
+      "coletado_em": "2026-12-31T12:05:48.292416+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "528ee3b4eefd",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "resumo": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any t...",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "data_publicacao": "Thu, 31 Dec 2026 11:43:09 GMT",
+      "coletado_em": "2026-12-31T12:05:47.134259+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "344915eeafb3",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Wall Street's last test of 2026",
+      "resumo": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
+      "link": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+      "data_publicacao": "Thu, 31 Dec 2026 11:22:00 GMT",
+      "coletado_em": "2026-12-31T12:05:45.482466+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "8528e928cbad",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+      "resumo": "The Trump administration claims to be in talks with Cuba&#039;s leaders, but won&#039;t be drawn on who.",
+      "link": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 11:18:21 +0000",
+      "coletado_em": "2026-12-31T12:05:43.920842+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7c083ae10769",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "resumo": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 11:28:13 +0000",
+      "coletado_em": "2026-12-31T12:05:42.572906+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c3be6aa69613",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "resumo": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 11:29:04 +0000",
+      "coletado_em": "2026-12-31T12:05:41.407841+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "7411b211561f",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+      "resumo": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+      "link": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 11:31:33 +0000",
+      "coletado_em": "2026-12-31T12:05:40.354629+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "64bd2fde525a",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "resumo": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 11:08:35 GMT",
+      "coletado_em": "2026-12-31T12:05:38.756989+00:00",
+      "tags_macro": []
+    },
     {
       "id": "d826204a4632",
       "categoria": "Economia",
@@ -12,17 +104,6 @@
       "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
       "data_publicacao": "Thu, 31 Dec 2026 11:00:48 GMT",
       "coletado_em": "2026-12-31T11:12:08.249059+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e108533b59e2",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-      "resumo": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 10:37:01 +0000",
-      "coletado_em": "2026-12-31T11:12:06.757798+00:00",
       "tags_macro": []
     },
     {
@@ -68,55 +149,6 @@
       "data_publicacao": "Thu, 31 Dec 2026 04:56:52 -0500",
       "coletado_em": "2026-12-31T10:15:22.239144+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "8d04710bb291",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-      "resumo": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 09:51:41 +0000",
-      "coletado_em": "2026-12-31T10:15:16.500749+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e322863cbd19",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "What’s next for the global economy in 2027?",
-      "resumo": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 09:56:11 +0000",
-      "coletado_em": "2026-12-31T10:15:15.320310+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
-    },
-    {
-      "id": "3ec046bec7ce",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
-      "resumo": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 09:56:24 +0000",
-      "coletado_em": "2026-12-31T10:15:13.970186+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "61f4f4b48eab",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "resumo": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-      "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-      "data_publicacao": "Thu, 31 Dec 2026 08:59:05 GMT",
-      "coletado_em": "2026-12-31T09:15:07.201366+00:00",
-      "tags_macro": [
-        "Energia & Petróleo",
-        "Juros & Câmbio"
-      ]
     },
     {
       "id": "246c16624d43",
@@ -208,17 +240,6 @@
       "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
       "data_publicacao": "Thu, 31 Dec 2026 06:00:01 GMT",
       "coletado_em": "2026-12-31T06:55:06.883325+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "11bc835e233d",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-      "resumo": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have vowed never to “kneel before the empire” and poured scorn on the Trump administration’s airstrikes as the US embassy in Cuba advised its citizens to consider leaving the island nation. The country’s president said on Wednesday that Cuba wo...",
-      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "data_publicacao": "Thu, 31 Dec 2026 04:49:39 GMT",
-      "coletado_em": "2026-12-31T05:46:09.911917+00:00",
       "tags_macro": []
     },
     {
@@ -410,17 +431,6 @@
       "link": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
       "data_publicacao": "Wed, 30 Dec 2026 12:10:13 GMT",
       "coletado_em": "2026-12-30T12:43:22.066539+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "a70fbfde498e",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Five moments that defined the U.S.-Cuba relationship",
-      "resumo": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-      "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-      "data_publicacao": "Wed, 30 Dec 2026 05:45:00 -0500",
-      "coletado_em": "2026-12-30T11:36:26.924279+00:00",
       "tags_macro": []
     },
     {
