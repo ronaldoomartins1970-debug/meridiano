@@ -1,18 +1,57 @@
 {
-  "atualizado_em": "2026-12-31T22:03:23.564897+00:00",
-  "total": 53,
+  "atualizado_em": "2026-12-31T23:03:25.770340+00:00",
+  "total": 54,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "ea084c09ac22",
+      "id": "e7e47ed8e7c7",
+      "categoria": "Economia",
+      "fonte": "NPR Economy",
+      "titulo": "Stocks had a volatile ride in 2026. Will things change in the new year?",
+      "resumo": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
+      "data_publicacao": "Thu, 31 Dec 2026 17:17:39 -0500",
+      "coletado_em": "2026-12-31T23:03:25.420145+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "4778186bf649",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
-      "titulo": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "resumo": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "data_publicacao": "Thu, 31 Dec 2026 21:18:13 GMT",
-      "coletado_em": "2026-12-31T22:03:22.831661+00:00",
+      "titulo": "Trump hikes Canada auto tariffs to 35%",
+      "resumo": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "data_publicacao": "Thu, 31 Dec 2026 22:42:42 GMT",
+      "coletado_em": "2026-12-31T23:03:23.918657+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "0dbd275f7892",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "resumo": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 22:27:48 +0000",
+      "coletado_em": "2026-12-31T23:03:22.715450+00:00",
       "tags_macro": []
+    },
+    {
+      "id": "56e08c773ae5",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Trump says US working to get stranded Americans out of Cuba",
+      "resumo": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 21:46:27 GMT",
+      "coletado_em": "2026-12-31T23:03:20.824376+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
     },
     {
       "id": "fa7bb7ad7774",
@@ -67,17 +106,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
       "data_publicacao": "Thu, 31 Dec 2026 20:27:00 GMT",
       "coletado_em": "2026-12-31T21:06:49.489647+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d4fa9719aea3",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Cities across the world are welcoming 2027",
-      "resumo": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 20:14:31 +0000",
-      "coletado_em": "2026-12-31T21:06:44.177942+00:00",
       "tags_macro": []
     },
     {
@@ -454,17 +482,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "8ae6fc4a2418",
-      "categoria": "Economia",
-      "fonte": "NPR Economy",
-      "titulo": "How this year's spending compares to previous years and predictions for the future",
-      "resumo": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
-      "data_publicacao": "Thu, 24 Dec 2026 04:46:52 -0500",
-      "coletado_em": "2026-12-30T00:32:34.956241+00:00",
-      "tags_macro": []
     },
     {
       "id": "5a2d2e12113e",
