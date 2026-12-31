@@ -1,8 +1,30 @@
 {
-  "atualizado_em": "2026-12-30T23:28:32.177127+00:00",
+  "atualizado_em": "2026-12-31T00:03:28.477504+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "9858242a2611",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+      "resumo": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers will have the right to claim unfair dismissal after six months instead of needing to wait two years. Continue reading...",
+      "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+      "data_publicacao": "Thu, 31 Dec 2026 00:01:34 GMT",
+      "coletado_em": "2026-12-31T00:03:27.918019+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6e4242c4e2d4",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "resumo": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "data_publicacao": "Wed, 30 Dec 2026 23:29:19 +0000",
+      "coletado_em": "2026-12-31T00:03:24.254317+00:00",
+      "tags_macro": []
+    },
     {
       "id": "02056001edd9",
       "categoria": "Geopolítica",
@@ -113,17 +135,6 @@
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "data_publicacao": "Wed, 30 Dec 2026 20:52:23 GMT",
       "coletado_em": "2026-12-30T21:31:36.041353+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6f68db6bfe22",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-      "resumo": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 20:55:39 +0000",
-      "coletado_em": "2026-12-30T21:31:30.006776+00:00",
       "tags_macro": []
     },
     {
@@ -329,19 +340,6 @@
       "data_publicacao": "Wed, 30 Dec 2026 05:00:00 -0500",
       "coletado_em": "2026-12-30T10:40:27.895583+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "c905b2718356",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-      "resumo": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worrie...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-      "data_publicacao": "Wed, 30 Dec 2026 08:00:15 GMT",
-      "coletado_em": "2026-12-30T08:52:48.443861+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
     },
     {
       "id": "607f381ed88d",
