@@ -1,8 +1,109 @@
 {
-  "atualizado_em": "2026-12-31T00:03:28.477504+00:00",
+  "atualizado_em": "2026-12-31T01:32:14.994846+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "feb378a7061c",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Historian shares what Cubans want for the island's future",
+      "resumo": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+      "data_publicacao": "Wed, 30 Dec 2026 04:42:29 -0500",
+      "coletado_em": "2026-12-31T01:32:14.611156+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "f10a2bd8dffa",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "resumo": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.",
+      "link": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+      "data_publicacao": "Thu, 31 Dec 2026 00:40:17 GMT",
+      "coletado_em": "2026-12-31T01:32:13.250034+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "31e357059162",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "resumo": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+      "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "data_publicacao": "Thu, 31 Dec 2026 00:24:13 GMT",
+      "coletado_em": "2026-12-31T01:32:12.026010+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "eac5a7fcaf83",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "resumo": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 00:00:00 +0000",
+      "coletado_em": "2026-12-31T01:32:10.612809+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "544e5ed98a39",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Hong Kong lights up skies with its largest-ever drone show",
+      "resumo": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 00:00:45 +0000",
+      "coletado_em": "2026-12-31T01:32:09.451275+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "0be86daf3431",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Why does Gadarif matter in Sudan’s war?",
+      "resumo": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 00:06:23 +0000",
+      "coletado_em": "2026-12-31T01:32:08.259447+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "9567d1df058c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+      "resumo": "This is a breaking news story.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 00:40:46 +0000",
+      "coletado_em": "2026-12-31T01:32:06.893948+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "4e7ac7675573",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "resumo": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 00:45:45 +0000",
+      "coletado_em": "2026-12-31T01:32:05.618834+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "5c0e1ff8ecf1",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "resumo": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 00:07:05 GMT",
+      "coletado_em": "2026-12-31T01:32:04.144162+00:00",
+      "tags_macro": []
+    },
     {
       "id": "9858242a2611",
       "categoria": "Economia",
@@ -26,17 +127,6 @@
       "tags_macro": []
     },
     {
-      "id": "02056001edd9",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Cuban dissidents and human rights groups say government is cracking down",
-      "resumo": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
-      "data_publicacao": "Wed, 30 Dec 2026 18:11:23 -0500",
-      "coletado_em": "2026-12-30T23:28:31.763554+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "5e816c597938",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -56,61 +146,6 @@
       "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "data_publicacao": "Wed, 30 Dec 2026 23:10:04 GMT",
       "coletado_em": "2026-12-30T23:28:28.389771+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "91bb92bab224",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "How are Cubans reacting to the US attack on Havana?",
-      "resumo": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 22:42:02 +0000",
-      "coletado_em": "2026-12-30T23:28:26.798005+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "064eac6c6fca",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-      "resumo": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#039; dismissal late in the first half.",
-      "link": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 22:46:57 +0000",
-      "coletado_em": "2026-12-30T23:28:25.760707+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "f312ddbe9d36",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-      "resumo": "Trump seems to have thrown his weight behind Beijing on the issue.",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 21:00:10 +0000",
-      "coletado_em": "2026-12-30T22:32:38.300570+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "effca5eb3af4",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "resumo": "The Democrat&#039;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
-      "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 21:02:50 +0000",
-      "coletado_em": "2026-12-30T22:32:37.150176+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "95e116c8a36b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-      "resumo": "Sudan&#039;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 21:48:32 +0000",
-      "coletado_em": "2026-12-30T22:32:36.055916+00:00",
       "tags_macro": []
     },
     {
@@ -146,17 +181,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Wed, 30 Dec 2026 21:03:27 GMT",
       "coletado_em": "2026-12-30T21:31:28.508085+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "2559ae9680ae",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Google says the Gemini hack was material. It hasn’t said why",
-      "resumo": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "data_publicacao": "Wed, 30 Dec 2026 18:24:15 GMT",
-      "coletado_em": "2026-12-30T20:36:49.501344+00:00",
       "tags_macro": []
     },
     {
@@ -363,28 +387,6 @@
       "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
       "data_publicacao": "Wed, 30 Dec 2026 06:00:13 GMT",
       "coletado_em": "2026-12-30T06:54:07.510316+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "33d8f2b445f6",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "resumo": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "data_publicacao": "Wed, 30 Dec 2026 03:26:36 GMT",
-      "coletado_em": "2026-12-30T03:46:26.806166+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "39a49340e53c",
-      "categoria": "Economia",
-      "fonte": "BBC Business",
-      "titulo": "India's biggest corporate feuds that went public in 2026",
-      "resumo": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 01:40:10 GMT",
-      "coletado_em": "2026-12-30T02:44:03.511234+00:00",
       "tags_macro": []
     },
     {
