@@ -1,8 +1,98 @@
 {
-  "atualizado_em": "2026-12-31T02:43:41.141542+00:00",
+  "atualizado_em": "2026-12-31T03:44:24.118173+00:00",
   "total": 51,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "f10a2bd8dffa",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "resumo": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.",
+      "link": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+      "data_publicacao": "Thu, 31 Dec 2026 00:40:17 GMT",
+      "coletado_em": "2026-12-31T03:44:22.835223+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "2f6d8490d2d5",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "resumo": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "data_publicacao": "Thu, 31 Dec 2026 03:26:20 GMT",
+      "coletado_em": "2026-12-31T03:44:21.554388+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "51d5be77c5d6",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "resumo": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 02:25:41 +0000",
+      "coletado_em": "2026-12-31T03:44:19.851416+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "73a90fd0c7c3",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+      "resumo": "The New Mexico Survivors Truth Commission denounces law enforcement failures that helped Epstein evade scrutiny.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 02:26:07 +0000",
+      "coletado_em": "2026-12-31T03:44:18.807698+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "58e3cd0d5e35",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "resumo": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 02:27:02 +0000",
+      "coletado_em": "2026-12-31T03:44:17.693216+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b537865664c8",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+      "resumo": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 02:33:12 +0000",
+      "coletado_em": "2026-12-31T03:44:16.353288+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "15cff83e146d",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "resumo": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 03:03:33 +0000",
+      "coletado_em": "2026-12-31T03:44:14.968126+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e90eb1e413f5",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Israeli president condemns racist attacks against Arab minority",
+      "resumo": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 03:05:58 +0000",
+      "coletado_em": "2026-12-31T03:44:13.556443+00:00",
+      "tags_macro": []
+    },
     {
       "id": "b2ee60e9fe55",
       "categoria": "Geopolítica",
@@ -12,28 +102,6 @@
       "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
       "data_publicacao": "Thu, 31 Dec 2026 02:42:53 GMT",
       "coletado_em": "2026-12-31T02:43:40.008873+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "7c996fcdcfac",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "California hit with record breaking storm, impacting millions",
-      "resumo": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 00:30:02 +0000",
-      "coletado_em": "2026-12-31T02:43:38.582523+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c771bd26e272",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-      "resumo": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 01:25:51 +0000",
-      "coletado_em": "2026-12-31T02:43:37.245257+00:00",
       "tags_macro": []
     },
     {
@@ -67,50 +135,6 @@
       "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
       "data_publicacao": "Thu, 31 Dec 2026 00:24:13 GMT",
       "coletado_em": "2026-12-31T01:32:12.026010+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "544e5ed98a39",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Hong Kong lights up skies with its largest-ever drone show",
-      "resumo": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 00:00:45 +0000",
-      "coletado_em": "2026-12-31T01:32:09.451275+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "0be86daf3431",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Why does Gadarif matter in Sudan’s war?",
-      "resumo": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 00:06:23 +0000",
-      "coletado_em": "2026-12-31T01:32:08.259447+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "9567d1df058c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "resumo": "This is a breaking news story.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 00:40:46 +0000",
-      "coletado_em": "2026-12-31T01:32:06.893948+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "4e7ac7675573",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-      "resumo": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 00:45:45 +0000",
-      "coletado_em": "2026-12-31T01:32:05.618834+00:00",
       "tags_macro": []
     },
     {
@@ -191,32 +215,6 @@
       "data_publicacao": "Wed, 30 Dec 2026 21:03:27 GMT",
       "coletado_em": "2026-12-30T21:31:28.508085+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "4ec6a649aee5",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "resumo": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "data_publicacao": "Wed, 30 Dec 2026 19:43:30 GMT",
-      "coletado_em": "2026-12-30T19:43:49.951410+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
-      "id": "9b7e1f7a40f5",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-      "resumo": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
-      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-      "data_publicacao": "Wed, 30 Dec 2026 16:35:48 GMT",
-      "coletado_em": "2026-12-30T19:43:48.797592+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
     },
     {
       "id": "d7dd80a06b95",
