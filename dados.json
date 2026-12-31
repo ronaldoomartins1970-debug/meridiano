@@ -1,8 +1,87 @@
 {
-  "atualizado_em": "2026-12-31T09:15:08.014602+00:00",
+  "atualizado_em": "2026-12-31T10:15:22.754329+00:00",
   "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "dedf0c28dba7",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "resumo": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "data_publicacao": "Thu, 31 Dec 2026 04:56:52 -0500",
+      "coletado_em": "2026-12-31T10:15:22.239144+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d649d33f188a",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+      "resumo": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 09:03:59 +0000",
+      "coletado_em": "2026-12-31T10:15:20.072518+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6ca7e2e0f05e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Guatemala receives final US deportees as 73,000 return in 2026",
+      "resumo": "Guatemala receives final US deportees as 73,000 return in 2026",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 09:14:17 +0000",
+      "coletado_em": "2026-12-31T10:15:18.870528+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "457e8abdf00e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+      "resumo": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 09:50:37 +0000",
+      "coletado_em": "2026-12-31T10:15:17.549945+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8d04710bb291",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
+      "resumo": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 09:51:41 +0000",
+      "coletado_em": "2026-12-31T10:15:16.500749+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e322863cbd19",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "What’s next for the global economy in 2027?",
+      "resumo": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 09:56:11 +0000",
+      "coletado_em": "2026-12-31T10:15:15.320310+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
+    {
+      "id": "3ec046bec7ce",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+      "resumo": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 09:56:24 +0000",
+      "coletado_em": "2026-12-31T10:15:13.970186+00:00",
+      "tags_macro": []
+    },
     {
       "id": "61f4f4b48eab",
       "categoria": "Geopolítica",
@@ -26,74 +105,6 @@
       "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
       "data_publicacao": "Thu, 31 Dec 2026 08:40:01 GMT",
       "coletado_em": "2026-12-31T09:15:06.018547+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
-    },
-    {
-      "id": "866ab6911b7b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-      "resumo": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 07:46:48 +0000",
-      "coletado_em": "2026-12-31T09:15:04.586334+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6bd3860e0182",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-      "resumo": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 07:55:36 +0000",
-      "coletado_em": "2026-12-31T09:15:03.590346+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d42b05dc6c4d",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-      "resumo": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 08:06:57 +0000",
-      "coletado_em": "2026-12-31T09:15:02.285452+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "7d34c918cd22",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Dozens killed after tour bus plunges down slope in Turkiye",
-      "resumo": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 08:30:17 +0000",
-      "coletado_em": "2026-12-31T09:15:01.090100+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "24f3ca1c723b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Hezbollah protesters block roads near Lebanon’s central bank",
-      "resumo": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 08:36:54 +0000",
-      "coletado_em": "2026-12-31T09:15:00.004380+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "1f8b198ea492",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "resumo": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 08:39:21 +0000",
-      "coletado_em": "2026-12-31T09:14:58.889657+00:00",
       "tags_macro": [
         "Energia & Petróleo"
       ]
@@ -274,17 +285,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Thu, 31 Dec 2026 01:52:39 GMT",
       "coletado_em": "2026-12-31T02:43:35.783791+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "feb378a7061c",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Historian shares what Cubans want for the island's future",
-      "resumo": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
-      "data_publicacao": "Wed, 30 Dec 2026 04:42:29 -0500",
-      "coletado_em": "2026-12-31T01:32:14.611156+00:00",
       "tags_macro": []
     },
     {
