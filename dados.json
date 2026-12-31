@@ -1,8 +1,107 @@
 {
-  "atualizado_em": "2026-12-31T05:46:10.541306+00:00",
+  "atualizado_em": "2026-12-31T06:55:10.173117+00:00",
   "total": 51,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "c905b2718356",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+      "resumo": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027 Recession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequenc...",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+      "data_publicacao": "Wed, 30 Dec 2026 08:00:15 GMT",
+      "coletado_em": "2026-12-31T06:55:09.735583+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ed5bd59f96dd",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "resumo": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new leader next year, the former liberation movement has so far been unable to make the changes needed to turn its fortunes arou...",
+      "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "data_publicacao": "Thu, 31 Dec 2026 06:00:44 GMT",
+      "coletado_em": "2026-12-31T06:55:08.420051+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "666998de9e39",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "resumo": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "data_publicacao": "Thu, 31 Dec 2026 06:00:01 GMT",
+      "coletado_em": "2026-12-31T06:55:06.883325+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8ed7a43474f4",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+      "resumo": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
+      "link": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 06:01:34 +0000",
+      "coletado_em": "2026-12-31T06:55:05.620419+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3892f21651fd",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+      "resumo": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 06:24:18 +0000",
+      "coletado_em": "2026-12-31T06:55:04.341480+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "15dac5958105",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Cuba is no Venezuela",
+      "resumo": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 06:28:33 +0000",
+      "coletado_em": "2026-12-31T06:55:02.983242+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "56e3354db7d4",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "I study war for a living. Here’s why I’m hopeful about 2027",
+      "resumo": "The world is at war. But that’s not the whole story.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 06:35:08 +0000",
+      "coletado_em": "2026-12-31T06:55:01.960104+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "a0e309349923",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Why is Palestine uniting football’s fiercest rivals?",
+      "resumo": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 06:44:51 +0000",
+      "coletado_em": "2026-12-31T06:55:00.693189+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "97432c7af53c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+      "resumo": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 06:48:30 +0000",
+      "coletado_em": "2026-12-31T06:54:59.467691+00:00",
+      "tags_macro": []
+    },
     {
       "id": "11bc835e233d",
       "categoria": "Geopolítica",
@@ -26,17 +125,6 @@
       "tags_macro": []
     },
     {
-      "id": "2559ae9680ae",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Google says the Gemini hack was material. It hasn’t said why",
-      "resumo": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "data_publicacao": "Wed, 30 Dec 2026 18:24:15 GMT",
-      "coletado_em": "2026-12-31T05:46:07.217533+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "8bc1b8f4e036",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -56,50 +144,6 @@
       "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
       "data_publicacao": "Thu, 31 Dec 2026 05:39:43 GMT",
       "coletado_em": "2026-12-31T05:46:04.378473+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6174a40d2257",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-      "resumo": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen&#039;s escalating conflict.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 04:28:35 +0000",
-      "coletado_em": "2026-12-31T05:46:02.893830+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "9b60c498cd2b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Antonio Guterres bids farewell as the UN Secretary-General",
-      "resumo": "Antonio Guterres bids farewell as the UN Secretary-General",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 04:54:22 +0000",
-      "coletado_em": "2026-12-31T05:46:01.485739+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "33d8ed31afc5",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Inside the US exit from UNESCO and the $757m left unpaid",
-      "resumo": "Washington&#039;s departure comes just three years after rejoining the UN agency in part to counter China&#039;s influence.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 05:07:34 +0000",
-      "coletado_em": "2026-12-31T05:46:00.072277+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "2d5de3561f88",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Brazilian footballer Diogenes dies in speedboat accident",
-      "resumo": "Brazilian goalkeeper Diogenes Vinicius has died after a speedboat accident, along with his mother and 11-month-old baby.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 05:17:32 +0000",
-      "coletado_em": "2026-12-31T05:45:58.881802+00:00",
       "tags_macro": []
     },
     {
@@ -133,28 +177,6 @@
       "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
       "data_publicacao": "Thu, 31 Dec 2026 03:26:20 GMT",
       "coletado_em": "2026-12-31T03:44:21.554388+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "15cff83e146d",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-      "resumo": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 03:03:33 +0000",
-      "coletado_em": "2026-12-31T03:44:14.968126+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e90eb1e413f5",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Israeli president condemns racist attacks against Arab minority",
-      "resumo": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 03:05:58 +0000",
-      "coletado_em": "2026-12-31T03:44:13.556443+00:00",
       "tags_macro": []
     },
     {
@@ -395,17 +417,6 @@
       ]
     },
     {
-      "id": "34718c3b7b28",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-      "resumo": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli war on Iran triggering the biggest energy price shock of the modern age , an AI-driven investment boom and resilience in consumer spending eased the impact. Continue reading...",
-      "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-      "data_publicacao": "Wed, 30 Dec 2026 06:00:13 GMT",
-      "coletado_em": "2026-12-30T06:54:07.510316+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "8c9e3d371096",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -473,17 +484,6 @@
       "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
       "data_publicacao": "Mon, 28 Dec 2026 04:50:07 -0500",
       "coletado_em": "2026-12-30T00:32:29.915854+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "47104b1127e9",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "resumo": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty. It was only...",
-      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "data_publicacao": "Sun, 27 Dec 2026 11:27:19 GMT",
-      "coletado_em": "2026-12-30T00:32:11.271951+00:00",
       "tags_macro": []
     },
     {
