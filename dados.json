@@ -1,8 +1,96 @@
 {
-  "atualizado_em": "2026-12-31T20:07:01.661259+00:00",
+  "atualizado_em": "2026-12-31T21:06:50.201284+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "dff180b3d971",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Trump says US working to get stranded Americans out of Cuba",
+      "resumo": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following the US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "data_publicacao": "Thu, 31 Dec 2026 20:27:00 GMT",
+      "coletado_em": "2026-12-31T21:06:49.489647+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "39dfd92c9b2a",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Kalshi held in contempt for violating Washington state gambling law injunction",
+      "resumo": "The case marks the first time a prediction markets operator has been sanctioned for violating an injunction to enforce state gambling laws",
+      "link": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
+      "data_publicacao": "Thu, 31 Dec 2026 20:36:46 GMT",
+      "coletado_em": "2026-12-31T21:06:48.039666+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e05efd9040b5",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "resumo": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 19:42:42 +0000",
+      "coletado_em": "2026-12-31T21:06:46.680337+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "bb92970fe3ff",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "resumo": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 19:53:38 +0000",
+      "coletado_em": "2026-12-31T21:06:45.559895+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d4fa9719aea3",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Cities across the world are welcoming 2027",
+      "resumo": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 20:14:31 +0000",
+      "coletado_em": "2026-12-31T21:06:44.177942+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "1fad17307f68",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Gurez avalanche in Kashmir region reported days after it struck",
+      "resumo": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 20:28:53 +0000",
+      "coletado_em": "2026-12-31T21:06:43.060163+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "65821bebde8e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "resumo": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 20:34:16 +0000",
+      "coletado_em": "2026-12-31T21:06:41.874198+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ee420f29ed2d",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "resumo": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 20:46:16 +0000",
+      "coletado_em": "2026-12-31T21:06:40.429702+00:00",
+      "tags_macro": []
+    },
     {
       "id": "e5b17fbf8874",
       "categoria": "Geopolítica",
@@ -12,83 +100,6 @@
       "link": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
       "data_publicacao": "Thu, 31 Dec 2026 19:05:04 GMT",
       "coletado_em": "2026-12-31T20:07:00.821117+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "500eac5ff299",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "FCC approves second US data centre project in space",
-      "resumo": "US regulator approves Starcloud&#039;s plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 19:05:20 +0000",
-      "coletado_em": "2026-12-31T20:06:59.277566+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d23758d601d7",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "resumo": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 19:18:22 +0000",
-      "coletado_em": "2026-12-31T20:06:57.805026+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "3d57a1bda03b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Could the war in Sudan spread beyond its borders?",
-      "resumo": "Tensions between Khartoum and Addis Ababa are surging.",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 19:24:50 +0000",
-      "coletado_em": "2026-12-31T20:06:56.511134+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "73e9af4fc142",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "resumo": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 19:25:01 +0000",
-      "coletado_em": "2026-12-31T20:06:55.295631+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "bb3557087135",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "resumo": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursd...",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "data_publicacao": "Thu, 31 Dec 2026 18:24:38 GMT",
-      "coletado_em": "2026-12-31T19:16:44.025021+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "b44f4a135004",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Cuba deploys military vehicle in Havana after US strike",
-      "resumo": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 18:16:35 +0000",
-      "coletado_em": "2026-12-31T19:16:40.036950+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "3f3e62a0603b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump signs law targeting Chinese vehicle technology over US security fears",
-      "resumo": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 18:20:35 +0000",
-      "coletado_em": "2026-12-31T19:16:38.881095+00:00",
       "tags_macro": []
     },
     {
@@ -191,19 +202,6 @@
       "data_publicacao": "Thu, 31 Dec 2026 06:13:35 -0500",
       "coletado_em": "2026-12-31T12:05:48.292416+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "344915eeafb3",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Wall Street's last test of 2026",
-      "resumo": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
-      "link": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
-      "data_publicacao": "Thu, 31 Dec 2026 11:22:00 GMT",
-      "coletado_em": "2026-12-31T12:05:45.482466+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
     },
     {
       "id": "d826204a4632",
