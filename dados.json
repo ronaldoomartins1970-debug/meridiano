@@ -1,8 +1,63 @@
 {
-  "atualizado_em": "2026-12-31T15:15:29.712929+00:00",
+  "atualizado_em": "2026-12-31T16:15:56.069638+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "6ec09ede5190",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "Burnham wants ‘growth in every postcode’. So spend less in London, say researchers",
+      "resumo": "Thinktank warns PM’s goal will fail as London receives four times more investment per person than West Midlands Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in London and channel more money into the rest of the country, a new report has found. Research from Demos estimated that the British Business Bank (BBB) and National W...",
+      "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+      "data_publicacao": "Thu, 31 Dec 2026 15:51:05 GMT",
+      "coletado_em": "2026-12-31T16:15:55.576893+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "302aaf4f458e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "US unemployment claims rise slightly as states recover from system breaches",
+      "resumo": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 15:36:57 +0000",
+      "coletado_em": "2026-12-31T16:15:53.805927+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "cd0c756d5454",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Palestinian-American detained by Israel on hunger strike, says family",
+      "resumo": "Hatem Mohtaseb&#039;s family have had no contact with him since Sunday and say they have been left in the dark.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 15:44:30 +0000",
+      "coletado_em": "2026-12-31T16:15:52.454071+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "66af1405aa9f",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "resumo": "Isabelle Defourny says the appointment contradicts the UN&#039;s mission, as Israel prepares to begin yearlong term.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 15:49:08 +0000",
+      "coletado_em": "2026-12-31T16:15:51.537210+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8234f450feeb",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Why has the US banned Chinese cars?",
+      "resumo": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 15:16:36 GMT",
+      "coletado_em": "2026-12-31T16:15:50.299901+00:00",
+      "tags_macro": []
+    },
     {
       "id": "8bc1b8f4e036",
       "categoria": "Geopolítica",
@@ -12,39 +67,6 @@
       "link": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
       "data_publicacao": "Thu, 31 Dec 2026 10:17:27 GMT",
       "coletado_em": "2026-12-31T14:26:20.586985+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "8e8f18949004",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-      "resumo": "Residents in Havana&#039;s Casablanca neighbourhood say they were terrified by Monday&#039;s US bombing campaign at a nearby site.",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 13:19:06 +0000",
-      "coletado_em": "2026-12-31T14:26:18.942991+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c5f7719ae44c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Protests rock Indian city over ‘AI-generated exam paper’",
-      "resumo": "Hundreds of aspiring teachers are protesting in India&#039;s Prayagraj over allegations of AI-generated question papers.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 13:28:29 +0000",
-      "coletado_em": "2026-12-31T14:26:17.751422+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "5fa6932d6977",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Dozens killed after avalanche buries village in Kashmir",
-      "resumo": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 13:28:38 +0000",
-      "coletado_em": "2026-12-31T14:26:16.780140+00:00",
       "tags_macro": []
     },
     {
@@ -333,17 +355,6 @@
       "tags_macro": []
     },
     {
-      "id": "372dd1287151",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "resumo": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 01:52:39 GMT",
-      "coletado_em": "2026-12-31T02:43:35.783791+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "5c0e1ff8ecf1",
       "categoria": "Economia",
       "fonte": "BBC Business",
@@ -422,17 +433,6 @@
       "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
       "data_publicacao": "Wed, 30 Dec 2026 07:19:32 -0500",
       "coletado_em": "2026-12-30T12:43:22.865868+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "382f2fa8c1e0",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "‘Used the resources and cooked the planet’: views on the UK’s postwar generation",
-      "resumo": "Polly Toynbee’s column on her generation’s good fortune and its legacy has provoked a wide range of responses To mark turning 80, the Guardian columnist Polly Toynbee highlighted how fortunate her generation has been . Born into Labour’s welfare state, the postwar generation benefited from a new free NHS, experienced plentiful jobs, affordable housing and a booming property market. However, Toynbee argues that her ge...",
-      "link": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
-      "data_publicacao": "Wed, 30 Dec 2026 12:10:13 GMT",
-      "coletado_em": "2026-12-30T12:43:22.066539+00:00",
       "tags_macro": []
     },
     {
