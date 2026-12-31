@@ -1,8 +1,63 @@
 {
-  "atualizado_em": "2026-12-31T19:16:44.742367+00:00",
+  "atualizado_em": "2026-12-31T20:07:01.661259+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "e5b17fbf8874",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+      "resumo": "Investors are bracing themselves for a rough start to the new year, until they get some clarity on a few fronts.",
+      "link": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+      "data_publicacao": "Thu, 31 Dec 2026 19:05:04 GMT",
+      "coletado_em": "2026-12-31T20:07:00.821117+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "500eac5ff299",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "FCC approves second US data centre project in space",
+      "resumo": "US regulator approves Starcloud&#039;s plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 19:05:20 +0000",
+      "coletado_em": "2026-12-31T20:06:59.277566+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d23758d601d7",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "resumo": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 19:18:22 +0000",
+      "coletado_em": "2026-12-31T20:06:57.805026+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3d57a1bda03b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Could the war in Sudan spread beyond its borders?",
+      "resumo": "Tensions between Khartoum and Addis Ababa are surging.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 19:24:50 +0000",
+      "coletado_em": "2026-12-31T20:06:56.511134+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "73e9af4fc142",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "resumo": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 19:25:01 +0000",
+      "coletado_em": "2026-12-31T20:06:55.295631+00:00",
+      "tags_macro": []
+    },
     {
       "id": "bb3557087135",
       "categoria": "Geopolítica",
@@ -12,28 +67,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
       "data_publicacao": "Thu, 31 Dec 2026 18:24:38 GMT",
       "coletado_em": "2026-12-31T19:16:44.025021+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e244795d0071",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-      "resumo": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 18:01:29 +0000",
-      "coletado_em": "2026-12-31T19:16:42.481533+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "92343f0d9ce5",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-      "resumo": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 18:13:52 +0000",
-      "coletado_em": "2026-12-31T19:16:41.141181+00:00",
       "tags_macro": []
     },
     {
@@ -81,17 +114,6 @@
       "tags_macro": []
     },
     {
-      "id": "3979c0a2a974",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Energy investing outlook for 2027: Four themes to watch",
-      "resumo": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
-      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-      "data_publicacao": "Thu, 31 Dec 2026 17:02:05 GMT",
-      "coletado_em": "2026-12-31T18:06:07.117469+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "13f3dd47cd55",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -100,30 +122,6 @@
       "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "data_publicacao": "Thu, 31 Dec 2026 18:04:39 GMT",
       "coletado_em": "2026-12-31T18:06:05.656620+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e322863cbd19",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "What’s next for the global economy in 2027?",
-      "resumo": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 17:00:00 +0000",
-      "coletado_em": "2026-12-31T17:15:20.372237+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
-    },
-    {
-      "id": "384fbc861c6e",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "2026 in review: Wars, elections and the year’s biggest stories",
-      "resumo": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 17:06:28 +0000",
-      "coletado_em": "2026-12-31T17:15:19.161313+00:00",
       "tags_macro": []
     },
     {
