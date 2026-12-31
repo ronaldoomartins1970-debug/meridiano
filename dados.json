@@ -1,8 +1,74 @@
 {
-  "atualizado_em": "2026-12-31T18:06:09.166899+00:00",
+  "atualizado_em": "2026-12-31T19:16:44.742367+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "bb3557087135",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "resumo": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursd...",
+      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "data_publicacao": "Thu, 31 Dec 2026 18:24:38 GMT",
+      "coletado_em": "2026-12-31T19:16:44.025021+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e244795d0071",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+      "resumo": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 18:01:29 +0000",
+      "coletado_em": "2026-12-31T19:16:42.481533+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "92343f0d9ce5",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "resumo": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 18:13:52 +0000",
+      "coletado_em": "2026-12-31T19:16:41.141181+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b44f4a135004",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Cuba deploys military vehicle in Havana after US strike",
+      "resumo": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 18:16:35 +0000",
+      "coletado_em": "2026-12-31T19:16:40.036950+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3f3e62a0603b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "resumo": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 18:20:35 +0000",
+      "coletado_em": "2026-12-31T19:16:38.881095+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8c5afaef2c5c",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "resumo": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 17:09:13 GMT",
+      "coletado_em": "2026-12-31T19:16:37.125203+00:00",
+      "tags_macro": []
+    },
     {
       "id": "85055fb1aa5f",
       "categoria": "Geopolítica",
@@ -34,50 +100,6 @@
       "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
       "data_publicacao": "Thu, 31 Dec 2026 18:04:39 GMT",
       "coletado_em": "2026-12-31T18:06:05.656620+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "2c0c168fdee3",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "resumo": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 16:05:31 +0000",
-      "coletado_em": "2026-12-31T17:15:24.901594+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d47b2fed2947",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-      "resumo": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 16:12:15 +0000",
-      "coletado_em": "2026-12-31T17:15:23.652525+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "38122aea0ece",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-      "resumo": "Experts say critics of Nicaragua&#039;s repressive government have come under attack while seeking safety abroad.",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 16:33:09 +0000",
-      "coletado_em": "2026-12-31T17:15:22.501205+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "181ea424bd3a",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-      "resumo": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 16:58:52 +0000",
-      "coletado_em": "2026-12-31T17:15:21.378017+00:00",
       "tags_macro": []
     },
     {
@@ -138,17 +160,6 @@
       "tags_macro": []
     },
     {
-      "id": "d449ededd78e",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-      "resumo": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who woul...",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-      "data_publicacao": "Thu, 31 Dec 2026 11:00:49 GMT",
-      "coletado_em": "2026-12-31T13:29:24.088120+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "0c493d56929c",
       "categoria": "Economia",
       "fonte": "BBC Business",
@@ -205,17 +216,6 @@
       "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
       "data_publicacao": "Thu, 31 Dec 2026 11:00:48 GMT",
       "coletado_em": "2026-12-31T11:12:08.249059+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "f15a8242df63",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "resumo": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
-      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 10:11:44 GMT",
-      "coletado_em": "2026-12-31T11:12:03.074769+00:00",
       "tags_macro": []
     },
     {
