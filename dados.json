@@ -1,8 +1,63 @@
 {
-  "atualizado_em": "2026-12-31T10:15:22.754329+00:00",
+  "atualizado_em": "2026-12-31T11:12:08.808408+00:00",
   "total": 52,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "d826204a4632",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "US housing market is in a slump – and next year might not be much better",
+      "resumo": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better. The housing market was looking up at the beginning of 2026. Mortgage rates were falling, asking rents were going down, and home sales were projected to grow. Continue reading...",
+      "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+      "data_publicacao": "Thu, 31 Dec 2026 11:00:48 GMT",
+      "coletado_em": "2026-12-31T11:12:08.249059+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e108533b59e2",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+      "resumo": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 10:37:01 +0000",
+      "coletado_em": "2026-12-31T11:12:06.757798+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ef9a43954d47",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Photos: New Year 2027 celebrations around the world",
+      "resumo": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+      "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 10:38:07 +0000",
+      "coletado_em": "2026-12-31T11:12:05.584347+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "97dbee57f39d",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "What happened to the year of peacemaking?",
+      "resumo": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
+      "link": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 11:01:45 +0000",
+      "coletado_em": "2026-12-31T11:12:04.448322+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "f15a8242df63",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "resumo": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 10:11:44 GMT",
+      "coletado_em": "2026-12-31T11:12:03.074769+00:00",
+      "tags_macro": []
+    },
     {
       "id": "dedf0c28dba7",
       "categoria": "Geopolítica",
@@ -12,39 +67,6 @@
       "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
       "data_publicacao": "Thu, 31 Dec 2026 04:56:52 -0500",
       "coletado_em": "2026-12-31T10:15:22.239144+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d649d33f188a",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-      "resumo": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 09:03:59 +0000",
-      "coletado_em": "2026-12-31T10:15:20.072518+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6ca7e2e0f05e",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Guatemala receives final US deportees as 73,000 return in 2026",
-      "resumo": "Guatemala receives final US deportees as 73,000 return in 2026",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 09:14:17 +0000",
-      "coletado_em": "2026-12-31T10:15:18.870528+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "457e8abdf00e",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-      "resumo": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 09:50:37 +0000",
-      "coletado_em": "2026-12-31T10:15:17.549945+00:00",
       "tags_macro": []
     },
     {
@@ -244,17 +266,6 @@
       "tags_macro": []
     },
     {
-      "id": "6ffe06b511cc",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "resumo": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 04:03:45 GMT",
-      "coletado_em": "2026-12-31T04:48:27.221240+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "2f6d8490d2d5",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -410,17 +421,6 @@
       "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
       "data_publicacao": "Wed, 30 Dec 2026 05:45:00 -0500",
       "coletado_em": "2026-12-30T11:36:26.924279+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "216ae4709dcc",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "Forget the corporate ladder: gen Zers are building careers through content creation",
-      "resumo": "As entry-level jobs become harder to find, young people are using their online followings to attract clients and bypass the traditional career path When Anushka Tyagi, 21, took a gap year after high school, she never got around to sending in her university applications. Instead, she started freelancing as a digital marketer, helping clients build a social media presence. After posting videos documenting her own caree...",
-      "link": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
-      "data_publicacao": "Wed, 30 Dec 2026 11:00:18 GMT",
-      "coletado_em": "2026-12-30T11:36:25.575170+00:00",
       "tags_macro": []
     },
     {
