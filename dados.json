@@ -1,8 +1,100 @@
 {
-  "atualizado_em": "2026-12-31T12:05:48.823062+00:00",
+  "atualizado_em": "2026-12-31T13:29:25.698285+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "1048451b438e",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "resumo": "A powerful storm is upending New Year's plans across California. And, Morning Edition hosts revisit the conversations that stayed with them in 2026.",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "data_publicacao": "Thu, 31 Dec 2026 07:23:21 -0500",
+      "coletado_em": "2026-12-31T13:29:25.284620+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d449ededd78e",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+      "resumo": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who woul...",
+      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+      "data_publicacao": "Thu, 31 Dec 2026 11:00:49 GMT",
+      "coletado_em": "2026-12-31T13:29:24.088120+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b7bf623b2b66",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "resumo": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "data_publicacao": "Thu, 31 Dec 2026 13:11:15 GMT",
+      "coletado_em": "2026-12-31T13:29:22.692269+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "2c4f9f6e2725",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "resumo": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 12:12:55 +0000",
+      "coletado_em": "2026-12-31T13:29:21.252035+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "0f8430749be6",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+      "resumo": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel&#039;s genocidal war on Gaza.",
+      "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 12:29:02 +0000",
+      "coletado_em": "2026-12-31T13:29:20.018117+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "fd8021905d06",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+      "resumo": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 12:59:41 +0000",
+      "coletado_em": "2026-12-31T13:29:18.890530+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "0c493d56929c",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "resumo": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 12:06:55 GMT",
+      "coletado_em": "2026-12-31T13:29:17.753159+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "5a0cc0706f82",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "resumo": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 12:33:17 GMT",
+      "coletado_em": "2026-12-31T13:29:16.502612+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
     {
       "id": "d0702f3ae8b7",
       "categoria": "Geopolítica",
@@ -12,17 +104,6 @@
       "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
       "data_publicacao": "Thu, 31 Dec 2026 06:13:35 -0500",
       "coletado_em": "2026-12-31T12:05:48.292416+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "528ee3b4eefd",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-      "resumo": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. The foreign minister, Abbas Araghchi, said Iranian forces were more prepared for war than at any t...",
-      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-      "data_publicacao": "Thu, 31 Dec 2026 11:43:09 GMT",
-      "coletado_em": "2026-12-31T12:05:47.134259+00:00",
       "tags_macro": []
     },
     {
@@ -37,17 +118,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "8528e928cbad",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
-      "resumo": "The Trump administration claims to be in talks with Cuba&#039;s leaders, but won&#039;t be drawn on who.",
-      "link": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 11:18:21 +0000",
-      "coletado_em": "2026-12-31T12:05:43.920842+00:00",
-      "tags_macro": []
     },
     {
       "id": "7c083ae10769",
@@ -85,17 +155,6 @@
       "tags_macro": []
     },
     {
-      "id": "64bd2fde525a",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "resumo": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 11:08:35 GMT",
-      "coletado_em": "2026-12-31T12:05:38.756989+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "d826204a4632",
       "categoria": "Economia",
       "fonte": "The Guardian Economics",
@@ -104,28 +163,6 @@
       "link": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
       "data_publicacao": "Thu, 31 Dec 2026 11:00:48 GMT",
       "coletado_em": "2026-12-31T11:12:08.249059+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "ef9a43954d47",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Photos: New Year 2027 celebrations around the world",
-      "resumo": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
-      "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 10:38:07 +0000",
-      "coletado_em": "2026-12-31T11:12:05.584347+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "97dbee57f39d",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "What happened to the year of peacemaking?",
-      "resumo": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
-      "link": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 11:01:45 +0000",
-      "coletado_em": "2026-12-31T11:12:04.448322+00:00",
       "tags_macro": []
     },
     {
@@ -254,17 +291,6 @@
       "tags_macro": []
     },
     {
-      "id": "8bc1b8f4e036",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "resumo": "Trump signed legislation Wednesday to ban Chinese cars through at least 2042 after U.S. lawmakers sounded the alarm on national security and job concerns.",
-      "link": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
-      "data_publicacao": "Thu, 31 Dec 2026 05:07:09 GMT",
-      "coletado_em": "2026-12-31T05:46:05.673775+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "0937d3257c8d",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -388,28 +414,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "182391b3423b",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-      "resumo": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 13:27:36 GMT",
-      "coletado_em": "2026-12-30T13:52:43.558531+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "52002065dc0e",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-      "resumo": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-      "data_publicacao": "Wed, 30 Dec 2026 07:02:58 -0500",
-      "coletado_em": "2026-12-30T12:43:23.846982+00:00",
-      "tags_macro": []
     },
     {
       "id": "d4aa35317203",
