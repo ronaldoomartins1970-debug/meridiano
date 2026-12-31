@@ -1,8 +1,30 @@
 {
-  "atualizado_em": "2026-12-31T03:44:24.118173+00:00",
+  "atualizado_em": "2026-12-31T04:48:29.675347+00:00",
   "total": 51,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "24ba0c8e390d",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Trump signs legislation to ban Chinese cars from US market",
+      "resumo": "The measure is one of the most significant motor industry actions by Washington in decades.",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 04:30:42 GMT",
+      "coletado_em": "2026-12-31T04:48:28.323085+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6ffe06b511cc",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "resumo": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 04:03:45 GMT",
+      "coletado_em": "2026-12-31T04:48:27.221240+00:00",
+      "tags_macro": []
+    },
     {
       "id": "f10a2bd8dffa",
       "categoria": "Geopolítica",
@@ -217,17 +239,6 @@
       "tags_macro": []
     },
     {
-      "id": "d7dd80a06b95",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "resumo": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 18:02:06 GMT",
-      "coletado_em": "2026-12-30T19:43:40.630259+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "80a53c2708cd",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -383,17 +394,6 @@
       "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
       "data_publicacao": "Wed, 30 Dec 2026 06:00:13 GMT",
       "coletado_em": "2026-12-30T06:54:07.510316+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "7f7cfea94ffd",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "The end of the world? Why some experts are worried - and others aren't",
-      "resumo": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 01:03:49 GMT",
-      "coletado_em": "2026-12-30T01:41:04.046139+00:00",
       "tags_macro": []
     },
     {
