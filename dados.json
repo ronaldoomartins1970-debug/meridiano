@@ -1,8 +1,89 @@
 {
-  "atualizado_em": "2026-12-31T16:15:56.069638+00:00",
+  "atualizado_em": "2026-12-31T17:15:26.768910+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "18ec1838910e",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "resumo": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "data_publicacao": "Thu, 31 Dec 2026 16:41:58 GMT",
+      "coletado_em": "2026-12-31T17:15:26.073594+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
+    {
+      "id": "2c0c168fdee3",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "resumo": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 16:05:31 +0000",
+      "coletado_em": "2026-12-31T17:15:24.901594+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d47b2fed2947",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+      "resumo": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 16:12:15 +0000",
+      "coletado_em": "2026-12-31T17:15:23.652525+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "38122aea0ece",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+      "resumo": "Experts say critics of Nicaragua&#039;s repressive government have come under attack while seeking safety abroad.",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 16:33:09 +0000",
+      "coletado_em": "2026-12-31T17:15:22.501205+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "181ea424bd3a",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "resumo": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 16:58:52 +0000",
+      "coletado_em": "2026-12-31T17:15:21.378017+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e322863cbd19",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "What’s next for the global economy in 2027?",
+      "resumo": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 17:00:00 +0000",
+      "coletado_em": "2026-12-31T17:15:20.372237+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
+    {
+      "id": "384fbc861c6e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "2026 in review: Wars, elections and the year’s biggest stories",
+      "resumo": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "data_publicacao": "Thu, 31 Dec 2026 17:06:28 +0000",
+      "coletado_em": "2026-12-31T17:15:19.161313+00:00",
+      "tags_macro": []
+    },
     {
       "id": "6ec09ede5190",
       "categoria": "Economia",
@@ -15,39 +96,6 @@
       "tags_macro": []
     },
     {
-      "id": "302aaf4f458e",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "US unemployment claims rise slightly as states recover from system breaches",
-      "resumo": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 15:36:57 +0000",
-      "coletado_em": "2026-12-31T16:15:53.805927+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "cd0c756d5454",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Palestinian-American detained by Israel on hunger strike, says family",
-      "resumo": "Hatem Mohtaseb&#039;s family have had no contact with him since Sunday and say they have been left in the dark.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 15:44:30 +0000",
-      "coletado_em": "2026-12-31T16:15:52.454071+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "66af1405aa9f",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "resumo": "Isabelle Defourny says the appointment contradicts the UN&#039;s mission, as Israel prepares to begin yearlong term.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 15:49:08 +0000",
-      "coletado_em": "2026-12-31T16:15:51.537210+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "8234f450feeb",
       "categoria": "Economia",
       "fonte": "BBC Business",
@@ -56,50 +104,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Thu, 31 Dec 2026 15:16:36 GMT",
       "coletado_em": "2026-12-31T16:15:50.299901+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "8bc1b8f4e036",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "resumo": "President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042 after U.S. lawmakers sounded the alarm on national security.",
-      "link": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
-      "data_publicacao": "Thu, 31 Dec 2026 10:17:27 GMT",
-      "coletado_em": "2026-12-31T14:26:20.586985+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c8408f166b40",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-      "resumo": "Trump, Rubio and Hegseth have all defended Monday&#039;s attack, but the vice president has stayed out of public view.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 13:42:20 +0000",
-      "coletado_em": "2026-12-31T14:26:15.530656+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "ac28d70d084b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "resumo": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 13:48:53 +0000",
-      "coletado_em": "2026-12-31T14:26:14.379457+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "044be78b7541",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
-      "resumo": "Revelations include that Epstein exploited sex offender registry loopholes.",
-      "link": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 13:55:28 +0000",
-      "coletado_em": "2026-12-31T14:26:13.085981+00:00",
       "tags_macro": []
     },
     {
