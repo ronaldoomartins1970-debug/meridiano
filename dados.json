@@ -1,8 +1,63 @@
 {
-  "atualizado_em": "2027-01-01T11:12:53.066900+00:00",
+  "atualizado_em": "2027-01-01T12:05:30.786318+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "bdb577d10fd2",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "resumo": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+      "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "data_publicacao": "Fri, 01 Jan 2027 06:50:49 -0500",
+      "coletado_em": "2027-01-01T12:05:30.367384+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6cb36745d1f0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+      "resumo": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+      "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 11:15:34 +0000",
+      "coletado_em": "2027-01-01T12:05:28.283187+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "73133a4ba974",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Who did New Year best? The world welcomes 2027",
+      "resumo": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 11:37:19 +0000",
+      "coletado_em": "2027-01-01T12:05:27.153016+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2fe16e543b11",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+      "resumo": "Latest such step by Beijing ends the Uighur language&#039;s equal status with Mandarin in Xinjiang.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 11:49:00 +0000",
+      "coletado_em": "2027-01-01T12:05:26.047569+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d8c799c10f4f",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+      "resumo": "Search and rescue teams continue looking for 13 missing residents, official says.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 11:50:58 +0000",
+      "coletado_em": "2027-01-01T12:05:24.860260+00:00",
+      "tags_macro": []
+    },
     {
       "id": "a06dcb734795",
       "categoria": "Geopolítica",
@@ -23,28 +78,6 @@
       "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
       "data_publicacao": "Fri, 01 Jan 2027 10:53:21 GMT",
       "coletado_em": "2027-01-01T11:12:50.775940+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "58e8e2e0bcd5",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "New Year protests erupt in Berlin over house evictions",
-      "resumo": "Protests erupted in Berlin, Germany on New Year&#039;s Eve over the eviction of people from a long-running squatter site.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 09:57:56 +0000",
-      "coletado_em": "2027-01-01T11:12:49.437122+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "3f08ceace85c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-      "resumo": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 10:31:00 +0000",
-      "coletado_em": "2027-01-01T11:12:48.118540+00:00",
       "tags_macro": []
     },
     {
@@ -92,17 +125,6 @@
       "tags_macro": []
     },
     {
-      "id": "fb362ec32a84",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Greetings from Iraq's central marshes, where water is returning after drought",
-      "resumo": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-      "data_publicacao": "Wed, 30 Dec 2026 12:31:40 -0500",
-      "coletado_em": "2027-01-01T10:17:19.264900+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "dedf0c28dba7",
       "categoria": "Geopolítica",
       "fonte": "NPR World",
@@ -111,28 +133,6 @@
       "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
       "data_publicacao": "Thu, 31 Dec 2026 04:56:52 -0500",
       "coletado_em": "2027-01-01T10:17:18.082278+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "383e4282dc14",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-      "resumo": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 09:41:06 +0000",
-      "coletado_em": "2027-01-01T10:17:16.169013+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "56be561457dc",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
-      "resumo": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
-      "link": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 08:43:39 +0000",
-      "coletado_em": "2027-01-01T09:17:41.333349+00:00",
       "tags_macro": []
     },
     {
