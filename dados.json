@@ -1,28 +1,39 @@
 {
-  "atualizado_em": "2027-01-01T09:17:48.205250+00:00",
+  "atualizado_em": "2027-01-01T10:17:19.666720+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "5afd6775c0a3",
+      "id": "fb362ec32a84",
       "categoria": "Geopolítica",
       "fonte": "NPR World",
-      "titulo": "Trump's Iran plans",
-      "resumo": "President Trump continues to contemplate big moves on the world stage after a tumultuous year.",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6097361/trumps-iran-plans",
-      "data_publicacao": "Fri, 01 Jan 2027 04:04:59 -0500",
-      "coletado_em": "2027-01-01T09:17:47.795999+00:00",
+      "titulo": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "resumo": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "data_publicacao": "Wed, 30 Dec 2026 12:31:40 -0500",
+      "coletado_em": "2027-01-01T10:17:19.264900+00:00",
       "tags_macro": []
     },
     {
-      "id": "e4609c92a406",
+      "id": "dedf0c28dba7",
       "categoria": "Geopolítica",
       "fonte": "NPR World",
-      "titulo": "Analyst discusses the way forward on Iran",
-      "resumo": "NPR's A Martinez speaks with Ali Vaez, director of the Iran Project at the International Crisis Group, about the potential implications if President Trump decides to resume airstrikes on Iran.",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6097382/analyst-discusses-the-way-forward-on-iran",
-      "data_publicacao": "Fri, 01 Jan 2027 04:05:40 -0500",
-      "coletado_em": "2027-01-01T09:17:46.728778+00:00",
+      "titulo": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "resumo": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "data_publicacao": "Thu, 31 Dec 2026 04:56:52 -0500",
+      "coletado_em": "2027-01-01T10:17:18.082278+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "383e4282dc14",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+      "resumo": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 09:41:06 +0000",
+      "coletado_em": "2027-01-01T10:17:16.169013+00:00",
       "tags_macro": []
     },
     {
@@ -113,17 +124,6 @@
       "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
       "data_publicacao": "Fri, 01 Jan 2027 05:01:01 GMT",
       "coletado_em": "2027-01-01T08:08:52.687806+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "bf375c7d59e0",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Eisenkot is carrying on Netanyahu’s settlement project",
-      "resumo": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
-      "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 07:10:41 +0000",
-      "coletado_em": "2027-01-01T08:08:46.655900+00:00",
       "tags_macro": []
     },
     {
