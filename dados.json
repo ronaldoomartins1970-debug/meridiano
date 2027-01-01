@@ -1,8 +1,41 @@
 {
-  "atualizado_em": "2027-01-01T19:38:28.799501+00:00",
+  "atualizado_em": "2027-01-01T20:29:43.706112+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "a40f5d7c78c0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "resumo": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 19:59:05 +0000",
+      "coletado_em": "2027-01-01T20:29:42.575103+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "66872f67c82c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Thousands take part in Dutch new year dive into sea",
+      "resumo": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 20:00:43 +0000",
+      "coletado_em": "2027-01-01T20:29:41.229663+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "058d1cb5be26",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "resumo": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 20:18:34 +0000",
+      "coletado_em": "2027-01-01T20:29:39.956221+00:00",
+      "tags_macro": []
+    },
     {
       "id": "10e4676516eb",
       "categoria": "Geopolítica",
@@ -67,39 +100,6 @@
       "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Fri, 01 Jan 2027 17:12:38 GMT",
       "coletado_em": "2027-01-01T19:38:20.865807+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "1f2898047b44",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "resumo": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 18:19:04 +0000",
-      "coletado_em": "2027-01-01T18:44:54.235153+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d9f67f39e10f",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "resumo": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 17:33:51 +0000",
-      "coletado_em": "2027-01-01T17:59:39.610644+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c3bce2893f04",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Cuba relying on China to develop drones, US intel assessment claims",
-      "resumo": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 17:42:13 +0000",
-      "coletado_em": "2027-01-01T17:59:38.295080+00:00",
       "tags_macro": []
     },
     {
