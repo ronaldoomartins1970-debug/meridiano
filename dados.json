@@ -1,8 +1,96 @@
 {
-  "atualizado_em": "2027-01-01T10:17:19.666720+00:00",
+  "atualizado_em": "2027-01-01T11:12:53.066900+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "a06dcb734795",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "resumo": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo has agreed to a one-month ceasefire with rebel groups in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the DRC’s government and the Front for the Refoundation of the Natio...",
+      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "data_publicacao": "Fri, 01 Jan 2027 10:45:20 GMT",
+      "coletado_em": "2027-01-01T11:12:52.415122+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "390334417361",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "China's BYD posts weakest sales growth in six years as competition intensifies",
+      "resumo": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
+      "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+      "data_publicacao": "Fri, 01 Jan 2027 10:53:21 GMT",
+      "coletado_em": "2027-01-01T11:12:50.775940+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "58e8e2e0bcd5",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "New Year protests erupt in Berlin over house evictions",
+      "resumo": "Protests erupted in Berlin, Germany on New Year&#039;s Eve over the eviction of people from a long-running squatter site.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 09:57:56 +0000",
+      "coletado_em": "2027-01-01T11:12:49.437122+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3f08ceace85c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "resumo": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 10:31:00 +0000",
+      "coletado_em": "2027-01-01T11:12:48.118540+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6f6dedceeb1c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+      "resumo": "Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 10:37:01 +0000",
+      "coletado_em": "2027-01-01T11:12:47.012308+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "46fc3eb2bbac",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Ukraine reports six civilians killed during new year truce with Russia",
+      "resumo": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 10:43:59 +0000",
+      "coletado_em": "2027-01-01T11:12:45.621825+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7d7192c04cf7",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "resumo": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 11:03:29 GMT",
+      "coletado_em": "2027-01-01T11:12:44.010304+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "56e08c773ae5",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "resumo": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 10:41:37 GMT",
+      "coletado_em": "2027-01-01T11:12:42.787937+00:00",
+      "tags_macro": []
+    },
     {
       "id": "fb362ec32a84",
       "categoria": "Geopolítica",
@@ -34,39 +122,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
       "data_publicacao": "Fri, 01 Jan 2027 09:41:06 +0000",
       "coletado_em": "2027-01-01T10:17:16.169013+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "a20d1c744f3b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iran to host foreign ministers of five nations for regional security talks",
-      "resumo": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 08:07:19 +0000",
-      "coletado_em": "2027-01-01T09:17:45.138951+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "4ad22bf24609",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "From Havana: Cuba on edge amid fears of another US attack",
-      "resumo": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 08:12:45 +0000",
-      "coletado_em": "2027-01-01T09:17:43.884311+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "4826bd4badbb",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Israeli attacks in Gaza kill 14, including two children",
-      "resumo": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 08:36:29 +0000",
-      "coletado_em": "2027-01-01T09:17:42.491878+00:00",
       "tags_macro": []
     },
     {
@@ -127,17 +182,6 @@
       "tags_macro": []
     },
     {
-      "id": "2b873ee39fcc",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-      "resumo": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
-      "link": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 07:19:03 +0000",
-      "coletado_em": "2027-01-01T08:08:45.366790+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "a96089fb1d85",
       "categoria": "Geopolítica",
       "fonte": "NPR World",
@@ -160,17 +204,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "ff9dff2248c5",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "resumo": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 02:52:11 GMT",
-      "coletado_em": "2027-01-01T03:48:16.586793+00:00",
-      "tags_macro": []
     },
     {
       "id": "54ea2cb8e737",
@@ -243,17 +276,6 @@
       "tags_macro": [
         "Comércio & Tarifas"
       ]
-    },
-    {
-      "id": "4108926d759b",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "'The toughest year for Cubans' - BBC reports from Havana",
-      "resumo": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 21:09:02 GMT",
-      "coletado_em": "2026-12-31T22:03:17.813501+00:00",
-      "tags_macro": []
     },
     {
       "id": "e5b17fbf8874",
@@ -403,17 +425,6 @@
       "tags_macro": []
     },
     {
-      "id": "0937d3257c8d",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "resumo": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-      "data_publicacao": "Thu, 31 Dec 2026 05:39:43 GMT",
-      "coletado_em": "2026-12-31T05:46:04.378473+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "24ba0c8e390d",
       "categoria": "Economia",
       "fonte": "BBC Business",
@@ -516,17 +527,6 @@
       "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
       "data_publicacao": "Mon, 28 Dec 2026 04:50:07 -0500",
       "coletado_em": "2026-12-30T00:32:29.915854+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "dd8fa40e2263",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "resumo": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola. Witnesses told Reuters the crush happened after thousands of people tried to pass through small entrances at the concert venue, a military stadium in the capital, Yaoundé, on Saturd...",
-      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-      "data_publicacao": "Sun, 27 Dec 2026 16:48:23 GMT",
-      "coletado_em": "2026-12-30T00:32:10.086185+00:00",
       "tags_macro": []
     },
     {
