@@ -1,8 +1,74 @@
 {
-  "atualizado_em": "2027-01-01T18:44:55.630456+00:00",
+  "atualizado_em": "2027-01-01T19:38:28.799501+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "10e4676516eb",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "What might happen if the global cost of living crisis continues?",
+      "resumo": "Governments grapple with domestic impact of international crises.",
+      "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 18:37:02 +0000",
+      "coletado_em": "2027-01-01T19:38:27.277639+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "958489acce08",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "resumo": "Maria Corina Machado is seeking to pressure the country&#039;s interim government to commit to a presidential vote.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 19:15:02 +0000",
+      "coletado_em": "2027-01-01T19:38:26.153505+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d7136c60fe45",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "resumo": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 19:23:44 +0000",
+      "coletado_em": "2027-01-01T19:38:24.900119+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c619545bf968",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "resumo": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 19:10:11 GMT",
+      "coletado_em": "2027-01-01T19:38:23.218934+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "4309484a08d5",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "resumo": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 18:18:02 GMT",
+      "coletado_em": "2027-01-01T19:38:22.009557+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ac5fd3dd368a",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Inside Havana shipyard targeted by US strikes",
+      "resumo": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 17:12:38 GMT",
+      "coletado_em": "2027-01-01T19:38:20.865807+00:00",
+      "tags_macro": []
+    },
     {
       "id": "1f2898047b44",
       "categoria": "Geopolítica",
@@ -12,28 +78,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
       "data_publicacao": "Fri, 01 Jan 2027 18:19:04 +0000",
       "coletado_em": "2027-01-01T18:44:54.235153+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c842ab1a7816",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "resumo": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 17:06:40 +0000",
-      "coletado_em": "2027-01-01T17:59:42.217751+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "cc6c574e0d71",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "New Year floods and landslides hit Indonesia",
-      "resumo": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 17:11:11 +0000",
-      "coletado_em": "2027-01-01T17:59:40.880447+00:00",
       "tags_macro": []
     },
     {
@@ -56,17 +100,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
       "data_publicacao": "Fri, 01 Jan 2027 17:42:13 +0000",
       "coletado_em": "2027-01-01T17:59:38.295080+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "856f21d5faa3",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Israeli tanks advance in southern Syria on first day of 2027",
-      "resumo": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 16:47:45 +0000",
-      "coletado_em": "2027-01-01T17:10:49.997556+00:00",
       "tags_macro": []
     },
     {
@@ -111,17 +144,6 @@
       "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
       "data_publicacao": "Fri, 01 Jan 2027 07:23:19 -0500",
       "coletado_em": "2027-01-01T13:28:48.457458+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "5cd66c44d718",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "In pictures: World rings in new year with spectacular celebrations",
-      "resumo": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 11:47:07 GMT",
-      "coletado_em": "2027-01-01T13:28:41.531176+00:00",
       "tags_macro": []
     },
     {
@@ -180,17 +202,6 @@
       "tags_macro": []
     },
     {
-      "id": "56e08c773ae5",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "resumo": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 10:41:37 GMT",
-      "coletado_em": "2027-01-01T11:12:42.787937+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "77488bf4b45b",
       "categoria": "Economia",
       "fonte": "BBC Business",
@@ -199,17 +210,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Fri, 01 Jan 2027 09:17:19 GMT",
       "coletado_em": "2027-01-01T09:17:39.988971+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e22110e6e640",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "resumo": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 06:13:43 GMT",
-      "coletado_em": "2027-01-01T09:17:38.851093+00:00",
       "tags_macro": []
     },
     {
