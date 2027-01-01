@@ -1,8 +1,87 @@
 {
-  "atualizado_em": "2027-01-01T23:00:40.671511+00:00",
+  "atualizado_em": "2027-01-01T23:58:58.976331+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "ec3782eb780e",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Avalanches kill dozens in the Indian Himalayas",
+      "resumo": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+      "data_publicacao": "Fri, 01 Jan 2027 18:13:48 -0500",
+      "coletado_em": "2027-01-01T23:58:58.567632+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "646071ea4c47",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "The U.S. and Israel have launched new strikes against Iran",
+      "resumo": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "data_publicacao": "Fri, 01 Jan 2027 18:48:46 -0500",
+      "coletado_em": "2027-01-01T23:58:57.210182+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7cc37ca96b20",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Trump says the U.S. has launched airstrikes against Iran",
+      "resumo": "Acesse a matéria original para leitura completa.",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "data_publicacao": "Fri, 01 Jan 2027 23:57:34 GMT",
+      "coletado_em": "2027-01-01T23:58:55.195285+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ba89c850ab3a",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+      "resumo": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 23:14:56 +0000",
+      "coletado_em": "2027-01-01T23:58:54.046339+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2acfe1ddaf74",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "resumo": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 23:32:57 +0000",
+      "coletado_em": "2027-01-01T23:58:52.886376+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "f04c4e942d24",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "resumo": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 23:37:25 +0000",
+      "coletado_em": "2027-01-01T23:58:51.577403+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "1c7abda30452",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump says US and Israel have resumed strikes on Iran",
+      "resumo": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 23:42:40 +0000",
+      "coletado_em": "2027-01-01T23:58:50.054849+00:00",
+      "tags_macro": []
+    },
     {
       "id": "5c8193bac26b",
       "categoria": "Geopolítica",
@@ -12,28 +91,6 @@
       "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
       "data_publicacao": "Fri, 01 Jan 2027 17:42:49 -0500",
       "coletado_em": "2027-01-01T23:00:40.257179+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d25f8b65e2b9",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "New year storm hits California",
-      "resumo": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 21:46:06 +0000",
-      "coletado_em": "2027-01-01T23:00:38.145809+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "020124c2e1bd",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Several injured after truck explodes in New York",
-      "resumo": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 21:49:52 +0000",
-      "coletado_em": "2027-01-01T23:00:36.727119+00:00",
       "tags_macro": []
     },
     {
@@ -70,17 +127,6 @@
       "tags_macro": []
     },
     {
-      "id": "aa3026fe8f5c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "French police investigate new year explosion that injured dozens",
-      "resumo": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 21:27:54 +0000",
-      "coletado_em": "2027-01-01T22:01:28.022403+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "3b2c39ab9003",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -89,17 +135,6 @@
       "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
       "data_publicacao": "Fri, 01 Jan 2027 21:01:48 GMT",
       "coletado_em": "2027-01-01T21:11:23.454938+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "5f62d86c1d88",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Goma residents cling to hope for 2027 amid persistent insecurity",
-      "resumo": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 20:41:10 +0000",
-      "coletado_em": "2027-01-01T21:11:22.001338+00:00",
       "tags_macro": []
     },
     {
@@ -235,19 +270,6 @@
       "tags_macro": []
     },
     {
-      "id": "3342dd5cfb85",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "resumo": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "data_publicacao": "Fri, 01 Jan 2027 08:05:30 GMT",
-      "coletado_em": "2027-01-01T08:08:53.970882+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
-    },
-    {
       "id": "c140bb7534f9",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -333,17 +355,6 @@
       "tags_macro": []
     },
     {
-      "id": "85055fb1aa5f",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "resumo": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "data_publicacao": "Thu, 31 Dec 2026 12:24:51 -0500",
-      "coletado_em": "2026-12-31T18:06:08.771722+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "6ec09ede5190",
       "categoria": "Economia",
       "fonte": "The Guardian Economics",
@@ -363,17 +374,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Thu, 31 Dec 2026 15:16:36 GMT",
       "coletado_em": "2026-12-31T16:15:50.299901+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "1048451b438e",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-      "resumo": "A powerful storm is upending New Year's plans across California. And, Morning Edition hosts revisit the conversations that stayed with them in 2026.",
-      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-      "data_publicacao": "Thu, 31 Dec 2026 07:23:21 -0500",
-      "coletado_em": "2026-12-31T13:29:25.284620+00:00",
       "tags_macro": []
     },
     {
