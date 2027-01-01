@@ -1,8 +1,65 @@
 {
-  "atualizado_em": "2026-12-31T23:58:49.572694+00:00",
+  "atualizado_em": "2027-01-01T00:57:27.615768+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "a6a9ee4f547e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+      "resumo": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+      "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 00:00:00 +0000",
+      "coletado_em": "2027-01-01T00:57:25.486495+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "10dde50b1d16",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Danes brave icy North Sea for New Year’s Eve swim",
+      "resumo": "Thousands gathered in Sondervig on Denmark&#039;s west coast for an annual New Year&#039;s Eve swim in the icy North Sea.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 00:06:57 +0000",
+      "coletado_em": "2027-01-01T00:57:24.182372+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3cdb02a6b627",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+      "resumo": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 00:16:17 +0000",
+      "coletado_em": "2027-01-01T00:57:22.904212+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "53d2ce03878c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "resumo": "Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 00:17:15 +0000",
+      "coletado_em": "2027-01-01T00:57:21.492791+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "4301d99f3e1c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Kenya aid cuts deepen refugee hunger",
+      "resumo": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 00:32:37 +0000",
+      "coletado_em": "2027-01-01T00:57:20.449948+00:00",
+      "tags_macro": []
+    },
     {
       "id": "c63a24d43810",
       "categoria": "Geopolítica",
@@ -25,17 +82,6 @@
       "link": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
       "data_publicacao": "Thu, 31 Dec 2026 23:47:54 GMT",
       "coletado_em": "2026-12-31T23:58:47.489646+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "fd19ab4bf226",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-      "resumo": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 23:45:46 +0000",
-      "coletado_em": "2026-12-31T23:58:46.154544+00:00",
       "tags_macro": []
     },
     {
@@ -89,17 +135,6 @@
       ]
     },
     {
-      "id": "0dbd275f7892",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-      "resumo": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 22:27:48 +0000",
-      "coletado_em": "2026-12-31T23:03:22.715450+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "56e08c773ae5",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -124,28 +159,6 @@
       "tags_macro": []
     },
     {
-      "id": "97096c896761",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Lula excludes former environment minister from new cabinet",
-      "resumo": "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 20:56:00 +0000",
-      "coletado_em": "2026-12-31T22:03:20.460968+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "1363bcc19d4d",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "resumo": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 21:17:56 +0000",
-      "coletado_em": "2026-12-31T22:03:19.562480+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "4108926d759b",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -154,17 +167,6 @@
       "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Thu, 31 Dec 2026 21:09:02 GMT",
       "coletado_em": "2026-12-31T22:03:17.813501+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "ee420f29ed2d",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "resumo": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 20:46:16 +0000",
-      "coletado_em": "2026-12-31T21:06:40.429702+00:00",
       "tags_macro": []
     },
     {
