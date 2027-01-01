@@ -1,39 +1,85 @@
 {
-  "atualizado_em": "2027-01-01T00:57:27.615768+00:00",
+  "atualizado_em": "2027-01-01T01:59:28.886420+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "a6a9ee4f547e",
+      "id": "54ea2cb8e737",
       "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-      "resumo": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
-      "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 00:00:00 +0000",
-      "coletado_em": "2027-01-01T00:57:25.486495+00:00",
+      "fonte": "The Guardian World",
+      "titulo": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "resumo": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to wit...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "data_publicacao": "Fri, 01 Jan 2027 01:02:27 GMT",
+      "coletado_em": "2027-01-01T01:59:28.200495+00:00",
       "tags_macro": []
     },
     {
-      "id": "10dde50b1d16",
+      "id": "b652fa4d1e9c",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
-      "titulo": "Danes brave icy North Sea for New Year’s Eve swim",
-      "resumo": "Thousands gathered in Sondervig on Denmark&#039;s west coast for an annual New Year&#039;s Eve swim in the icy North Sea.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 00:06:57 +0000",
-      "coletado_em": "2027-01-01T00:57:24.182372+00:00",
+      "titulo": "Betting on the Cuba strike: What we know",
+      "resumo": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 00:58:06 +0000",
+      "coletado_em": "2027-01-01T01:59:26.666584+00:00",
       "tags_macro": []
     },
     {
-      "id": "3cdb02a6b627",
+      "id": "6aa569670c7f",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
-      "titulo": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-      "resumo": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 00:16:17 +0000",
-      "coletado_em": "2027-01-01T00:57:22.904212+00:00",
+      "titulo": "European leaders address war, economic challenges in New Year messages",
+      "resumo": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 01:05:39 +0000",
+      "coletado_em": "2027-01-01T01:59:25.579358+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "73b09e019b1a",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Nigeria recalls UN ambassador over Cuba remarks",
+      "resumo": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 01:34:18 +0000",
+      "coletado_em": "2027-01-01T01:59:24.568287+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "547c70c350c3",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump announces 15 percent tariff on copper imports to US",
+      "resumo": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 01:41:26 +0000",
+      "coletado_em": "2027-01-01T01:59:23.231323+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "6be3ece948f5",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "resumo": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 01:08:55 GMT",
+      "coletado_em": "2027-01-01T01:59:21.676978+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "84bb17cc5bb2",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "At least 60 dead after avalanche buries Kashmir village",
+      "resumo": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 01:43:18 GMT",
+      "coletado_em": "2027-01-01T01:59:20.412235+00:00",
       "tags_macro": []
     },
     {
@@ -61,19 +107,6 @@
       "tags_macro": []
     },
     {
-      "id": "c63a24d43810",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-      "resumo": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a ...",
-      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "data_publicacao": "Thu, 31 Dec 2026 23:20:27 GMT",
-      "coletado_em": "2026-12-31T23:58:48.958899+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
-    },
-    {
       "id": "87886cb9d7b0",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -82,17 +115,6 @@
       "link": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
       "data_publicacao": "Thu, 31 Dec 2026 23:47:54 GMT",
       "coletado_em": "2026-12-31T23:58:47.489646+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "a2e66d176e7b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "resumo": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 23:47:25 +0000",
-      "coletado_em": "2026-12-31T23:58:44.935695+00:00",
       "tags_macro": []
     },
     {
@@ -236,19 +258,6 @@
       "tags_macro": []
     },
     {
-      "id": "5a0cc0706f82",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "resumo": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 12:33:17 GMT",
-      "coletado_em": "2026-12-31T13:29:16.502612+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
-    },
-    {
       "id": "d0702f3ae8b7",
       "categoria": "Geopolítica",
       "fonte": "NPR World",
@@ -314,17 +323,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Thu, 31 Dec 2026 08:58:57 GMT",
       "coletado_em": "2026-12-31T09:14:56.209479+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "f1ab0737d2bb",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Dozens feared dead after avalanche buries Kashmir village",
-      "resumo": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 09:06:05 GMT",
-      "coletado_em": "2026-12-31T09:14:53.959654+00:00",
       "tags_macro": []
     },
     {
