@@ -1,8 +1,19 @@
 {
-  "atualizado_em": "2027-01-01T17:59:43.944475+00:00",
+  "atualizado_em": "2027-01-01T18:44:55.630456+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "1f2898047b44",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "resumo": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 18:19:04 +0000",
+      "coletado_em": "2027-01-01T18:44:54.235153+00:00",
+      "tags_macro": []
+    },
     {
       "id": "c842ab1a7816",
       "categoria": "Geopolítica",
@@ -45,17 +56,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
       "data_publicacao": "Fri, 01 Jan 2027 17:42:13 +0000",
       "coletado_em": "2027-01-01T17:59:38.295080+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "dc883dbc07c3",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Chinese astronauts ring in 2027 from orbit",
-      "resumo": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 16:30:47 +0000",
-      "coletado_em": "2027-01-01T17:10:51.181521+00:00",
       "tags_macro": []
     },
     {
