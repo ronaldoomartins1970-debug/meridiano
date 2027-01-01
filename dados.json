@@ -1,8 +1,19 @@
 {
-  "atualizado_em": "2027-01-01T01:59:28.886420+00:00",
+  "atualizado_em": "2027-01-01T02:51:32.594252+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "d988e66630fa",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "resumo": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 02:18:25 +0000",
+      "coletado_em": "2027-01-01T02:51:31.621163+00:00",
+      "tags_macro": []
+    },
     {
       "id": "54ea2cb8e737",
       "categoria": "Geopolítica",
@@ -81,19 +92,6 @@
       "data_publicacao": "Fri, 01 Jan 2027 01:43:18 GMT",
       "coletado_em": "2027-01-01T01:59:20.412235+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "53d2ce03878c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "US raises tariffs on Canadian autos from 25 to 35 percent",
-      "resumo": "Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 00:17:15 +0000",
-      "coletado_em": "2027-01-01T00:57:21.492791+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
     },
     {
       "id": "4301d99f3e1c",
