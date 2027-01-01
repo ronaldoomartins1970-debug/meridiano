@@ -1,50 +1,96 @@
 {
-  "atualizado_em": "2027-01-01T06:57:09.763227+00:00",
+  "atualizado_em": "2027-01-01T08:08:55.044511+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "d037896e0430",
+      "id": "3342dd5cfb85",
       "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-      "resumo": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia&#039;s invasion.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 05:54:42 +0000",
-      "coletado_em": "2027-01-01T06:57:08.606107+00:00",
+      "fonte": "CNBC World",
+      "titulo": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "resumo": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "data_publicacao": "Fri, 01 Jan 2027 08:05:30 GMT",
+      "coletado_em": "2027-01-01T08:08:53.970882+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "c140bb7534f9",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "resumo": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+      "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "data_publicacao": "Fri, 01 Jan 2027 05:01:01 GMT",
+      "coletado_em": "2027-01-01T08:08:52.687806+00:00",
       "tags_macro": []
     },
     {
-      "id": "3c8ca7149d24",
+      "id": "d1d078dd98f9",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
-      "titulo": "Photos: World welcomes 2027 with fireworks, music and tradition",
-      "resumo": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks.",
-      "link": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 05:59:38 +0000",
-      "coletado_em": "2027-01-01T06:57:07.419022+00:00",
+      "titulo": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+      "resumo": "Ali al-Zaidi&#039;s efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 07:04:16 +0000",
+      "coletado_em": "2027-01-01T08:08:51.361782+00:00",
       "tags_macro": []
     },
     {
-      "id": "7e3b1ed82317",
+      "id": "4d7230904748",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
-      "titulo": "Putin hails war effort as Russians wish for peace",
-      "resumo": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 06:01:15 +0000",
-      "coletado_em": "2027-01-01T06:57:06.006236+00:00",
+      "titulo": "Latin America’s failure to stand together on Cuba emboldens Trump",
+      "resumo": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
+      "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 07:06:38 +0000",
+      "coletado_em": "2027-01-01T08:08:50.285256+00:00",
       "tags_macro": []
     },
     {
-      "id": "0251c9264ea7",
+      "id": "d48b56389c70",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
-      "titulo": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-      "resumo": "Gabriel, tipped a future superstar, is expected to join Real Madrid&#039;s reserve team, which plays in the third division.",
-      "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 06:02:08 +0000",
-      "coletado_em": "2027-01-01T06:57:04.733811+00:00",
+      "titulo": "Nigerian capital welcomes 2027 with first New Year fireworks",
+      "resumo": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 07:08:24 +0000",
+      "coletado_em": "2027-01-01T08:08:49.001129+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "19be2580ae98",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "resumo": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 07:10:27 +0000",
+      "coletado_em": "2027-01-01T08:08:47.624865+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "bf375c7d59e0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Eisenkot is carrying on Netanyahu’s settlement project",
+      "resumo": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+      "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 07:10:41 +0000",
+      "coletado_em": "2027-01-01T08:08:46.655900+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2b873ee39fcc",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+      "resumo": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+      "link": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 07:19:03 +0000",
+      "coletado_em": "2027-01-01T08:08:45.366790+00:00",
       "tags_macro": []
     },
     {
@@ -70,28 +116,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "2604795529f1",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
-      "resumo": "From the FIFA Women&#039;s World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
-      "link": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 05:00:35 +0000",
-      "coletado_em": "2027-01-01T05:50:52.906122+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "ad865a5be3f1",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "resumo": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 05:17:12 +0000",
-      "coletado_em": "2027-01-01T05:50:51.584203+00:00",
-      "tags_macro": []
     },
     {
       "id": "ff9dff2248c5",
@@ -135,17 +159,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Fri, 01 Jan 2027 01:43:18 GMT",
       "coletado_em": "2027-01-01T01:59:20.412235+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "87886cb9d7b0",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
-      "resumo": "The New Year's Eve vote allows Trump's proposal to move forward just before the new Democratic Congress is sworn in",
-      "link": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
-      "data_publicacao": "Thu, 31 Dec 2026 23:47:54 GMT",
-      "coletado_em": "2026-12-31T23:58:47.489646+00:00",
       "tags_macro": []
     },
     {
@@ -199,17 +212,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "fa7bb7ad7774",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-      "resumo": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
-      "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-      "data_publicacao": "Thu, 31 Dec 2026 21:18:51 GMT",
-      "coletado_em": "2026-12-31T22:03:21.587652+00:00",
-      "tags_macro": []
     },
     {
       "id": "4108926d759b",
