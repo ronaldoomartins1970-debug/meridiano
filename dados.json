@@ -1,8 +1,30 @@
 {
-  "atualizado_em": "2027-01-01T20:29:43.706112+00:00",
+  "atualizado_em": "2027-01-01T21:11:24.737523+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "3b2c39ab9003",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "resumo": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "data_publicacao": "Fri, 01 Jan 2027 21:01:48 GMT",
+      "coletado_em": "2027-01-01T21:11:23.454938+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "5f62d86c1d88",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "resumo": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 20:41:10 +0000",
+      "coletado_em": "2027-01-01T21:11:22.001338+00:00",
+      "tags_macro": []
+    },
     {
       "id": "a40f5d7c78c0",
       "categoria": "Geopolítica",
@@ -34,17 +56,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
       "data_publicacao": "Fri, 01 Jan 2027 20:18:34 +0000",
       "coletado_em": "2027-01-01T20:29:39.956221+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "10e4676516eb",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "What might happen if the global cost of living crisis continues?",
-      "resumo": "Governments grapple with domestic impact of international crises.",
-      "link": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 18:37:02 +0000",
-      "coletado_em": "2027-01-01T19:38:27.277639+00:00",
       "tags_macro": []
     },
     {
@@ -177,17 +188,6 @@
       "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
       "data_publicacao": "Fri, 01 Jan 2027 10:45:20 GMT",
       "coletado_em": "2027-01-01T11:12:52.415122+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "390334417361",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "China's BYD posts weakest sales growth in six years as competition intensifies",
-      "resumo": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
-      "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
-      "data_publicacao": "Fri, 01 Jan 2027 10:53:21 GMT",
-      "coletado_em": "2027-01-01T11:12:50.775940+00:00",
       "tags_macro": []
     },
     {
