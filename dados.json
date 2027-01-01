@@ -1,8 +1,76 @@
 {
-  "atualizado_em": "2027-01-01T14:23:36.461633+00:00",
+  "atualizado_em": "2027-01-01T15:17:03.180007+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "8ded69a9a1b0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "resumo": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada&#039;s struggling car plants.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 14:16:47 +0000",
+      "coletado_em": "2027-01-01T15:17:01.930213+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "af8a1a6fe7e6",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+      "resumo": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 14:35:31 +0000",
+      "coletado_em": "2027-01-01T15:17:00.803832+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7892e37403f8",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+      "resumo": "Lebanese army says two people were arrested in connection with Thursday&#039;s Hezbollah protests in Beirut.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 14:47:35 +0000",
+      "coletado_em": "2027-01-01T15:16:59.406370+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "4a902af48f72",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+      "resumo": "Doctors Without Borders President Isabelle Defourny has criticised Israel&#039;s appointment to UNICEF&#039;s executive board.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 14:51:36 +0000",
+      "coletado_em": "2027-01-01T15:16:58.237013+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c270b9bf726c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+      "resumo": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 14:57:25 +0000",
+      "coletado_em": "2027-01-01T15:16:57.157695+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ff88722adc41",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Tens of thousands rally in Istanbul in support of Palestine",
+      "resumo": "Fourth New Year&#039;s Day rally in Turkiye calls for end to Israel&#039;s genocidal war in Gaza.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 15:14:24 +0000",
+      "coletado_em": "2027-01-01T15:16:56.178371+00:00",
+      "tags_macro": []
+    },
     {
       "id": "cb3c6e94011e",
       "categoria": "Geopolítica",
@@ -12,74 +80,6 @@
       "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
       "data_publicacao": "Fri, 01 Jan 2027 13:24:26 GMT",
       "coletado_em": "2027-01-01T14:23:35.867573+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "46ab1b5bd36a",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iran to host meeting with five regional countries: Why it matters",
-      "resumo": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 13:20:02 +0000",
-      "coletado_em": "2027-01-01T14:23:34.017277+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "64676d319cc0",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "2026: Al Jazeera’s year in numbers",
-      "resumo": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 13:20:49 +0000",
-      "coletado_em": "2027-01-01T14:23:32.944582+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "bf79263a9178",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "The new year brings new wages, healthcare cuts and tariffs to the US",
-      "resumo": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-      "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 13:22:14 +0000",
-      "coletado_em": "2027-01-01T14:23:31.824985+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
-    },
-    {
-      "id": "569931020d18",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Pope Leo warns against ‘worship of power’ in New Year address",
-      "resumo": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 13:25:57 +0000",
-      "coletado_em": "2027-01-01T14:23:30.769938+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "094d1143e35c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
-      "resumo": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
-      "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 13:46:44 +0000",
-      "coletado_em": "2027-01-01T14:23:29.629917+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "05eacd942e2b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-      "resumo": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 13:54:17 +0000",
-      "coletado_em": "2027-01-01T14:23:28.365326+00:00",
       "tags_macro": []
     },
     {
