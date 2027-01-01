@@ -1,30 +1,61 @@
 {
-  "atualizado_em": "2027-01-01T15:17:03.180007+00:00",
-  "total": 53,
+  "atualizado_em": "2027-01-01T16:14:11.239565+00:00",
+  "total": 54,
   "fontes_ativas": 9,
   "noticias": [
     {
-      "id": "8ded69a9a1b0",
+      "id": "b4f25e1a5074",
       "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-      "resumo": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada&#039;s struggling car plants.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 14:16:47 +0000",
-      "coletado_em": "2027-01-01T15:17:01.930213+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
+      "fonte": "The Guardian World",
+      "titulo": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "resumo": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Kha...",
+      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "data_publicacao": "Fri, 01 Jan 2027 14:59:02 GMT",
+      "coletado_em": "2027-01-01T16:14:10.410200+00:00",
+      "tags_macro": []
     },
     {
-      "id": "af8a1a6fe7e6",
+      "id": "5cb123d48064",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "resumo": "The two countries, according to the assessment, are also relying on other partners like Russia for specialized components, training and technical support.",
+      "link": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+      "data_publicacao": "Fri, 01 Jan 2027 15:49:29 GMT",
+      "coletado_em": "2027-01-01T16:14:09.035924+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "9c06024d0489",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
-      "titulo": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-      "resumo": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 14:35:31 +0000",
-      "coletado_em": "2027-01-01T15:17:00.803832+00:00",
+      "titulo": "Cuba’s Castro makes first address since US attack",
+      "resumo": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba&#039;s political sphere.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 15:30:23 +0000",
+      "coletado_em": "2027-01-01T16:14:07.484967+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "c01b237b19ba",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Kashmiri man mourns 28 family members killed in avalanche",
+      "resumo": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 15:42:13 +0000",
+      "coletado_em": "2027-01-01T16:14:06.133817+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "38d4a679c899",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "resumo": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 15:21:46 GMT",
+      "coletado_em": "2027-01-01T16:14:04.407016+00:00",
       "tags_macro": []
     },
     {
@@ -69,17 +100,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
       "data_publicacao": "Fri, 01 Jan 2027 15:14:24 +0000",
       "coletado_em": "2027-01-01T15:16:56.178371+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "cb3c6e94011e",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-      "resumo": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana. The former president said in a new year message published by state media on Friday that a population “united by duty and principles” could move forward and make 2027...",
-      "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-      "data_publicacao": "Fri, 01 Jan 2027 13:24:26 GMT",
-      "coletado_em": "2027-01-01T14:23:35.867573+00:00",
       "tags_macro": []
     },
     {
@@ -366,19 +386,6 @@
       "data_publicacao": "Thu, 31 Dec 2026 11:00:48 GMT",
       "coletado_em": "2026-12-31T11:12:08.249059+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "246c16624d43",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "resumo": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "data_publicacao": "Thu, 31 Dec 2026 08:40:01 GMT",
-      "coletado_em": "2026-12-31T09:15:06.018547+00:00",
-      "tags_macro": [
-        "Energia & Petróleo"
-      ]
     },
     {
       "id": "ec9ea5d9113b",
