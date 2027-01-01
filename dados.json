@@ -1,8 +1,96 @@
 {
-  "atualizado_em": "2027-01-01T08:08:55.044511+00:00",
+  "atualizado_em": "2027-01-01T09:17:48.205250+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "5afd6775c0a3",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Trump's Iran plans",
+      "resumo": "President Trump continues to contemplate big moves on the world stage after a tumultuous year.",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097361/trumps-iran-plans",
+      "data_publicacao": "Fri, 01 Jan 2027 04:04:59 -0500",
+      "coletado_em": "2027-01-01T09:17:47.795999+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e4609c92a406",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Analyst discusses the way forward on Iran",
+      "resumo": "NPR's A Martinez speaks with Ali Vaez, director of the Iran Project at the International Crisis Group, about the potential implications if President Trump decides to resume airstrikes on Iran.",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097382/analyst-discusses-the-way-forward-on-iran",
+      "data_publicacao": "Fri, 01 Jan 2027 04:05:40 -0500",
+      "coletado_em": "2027-01-01T09:17:46.728778+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "a20d1c744f3b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iran to host foreign ministers of five nations for regional security talks",
+      "resumo": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 08:07:19 +0000",
+      "coletado_em": "2027-01-01T09:17:45.138951+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "4ad22bf24609",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "From Havana: Cuba on edge amid fears of another US attack",
+      "resumo": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 08:12:45 +0000",
+      "coletado_em": "2027-01-01T09:17:43.884311+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "4826bd4badbb",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Israeli attacks in Gaza kill 14, including two children",
+      "resumo": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 08:36:29 +0000",
+      "coletado_em": "2027-01-01T09:17:42.491878+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "56be561457dc",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+      "resumo": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
+      "link": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 08:43:39 +0000",
+      "coletado_em": "2027-01-01T09:17:41.333349+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "77488bf4b45b",
+      "categoria": "Economia",
+      "fonte": "BBC Business",
+      "titulo": "Energy bills rise for millions as new price cap kicks in",
+      "resumo": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 09:17:19 GMT",
+      "coletado_em": "2027-01-01T09:17:39.988971+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e22110e6e640",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "resumo": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 06:13:43 GMT",
+      "coletado_em": "2027-01-01T09:17:38.851093+00:00",
+      "tags_macro": []
+    },
     {
       "id": "3342dd5cfb85",
       "categoria": "Geopolítica",
@@ -25,50 +113,6 @@
       "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
       "data_publicacao": "Fri, 01 Jan 2027 05:01:01 GMT",
       "coletado_em": "2027-01-01T08:08:52.687806+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d1d078dd98f9",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-      "resumo": "Ali al-Zaidi&#039;s efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 07:04:16 +0000",
-      "coletado_em": "2027-01-01T08:08:51.361782+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "4d7230904748",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Latin America’s failure to stand together on Cuba emboldens Trump",
-      "resumo": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
-      "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 07:06:38 +0000",
-      "coletado_em": "2027-01-01T08:08:50.285256+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d48b56389c70",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Nigerian capital welcomes 2027 with first New Year fireworks",
-      "resumo": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 07:08:24 +0000",
-      "coletado_em": "2027-01-01T08:08:49.001129+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "19be2580ae98",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-      "resumo": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 07:10:27 +0000",
-      "coletado_em": "2027-01-01T08:08:47.624865+00:00",
       "tags_macro": []
     },
     {
@@ -201,19 +245,6 @@
       ]
     },
     {
-      "id": "56e08c773ae5",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Trump says US working to get stranded Americans out of Cuba",
-      "resumo": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 21:46:27 GMT",
-      "coletado_em": "2026-12-31T23:03:20.824376+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
       "id": "4108926d759b",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -313,17 +344,6 @@
       "tags_macro": []
     },
     {
-      "id": "dedf0c28dba7",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "resumo": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-      "data_publicacao": "Thu, 31 Dec 2026 04:56:52 -0500",
-      "coletado_em": "2026-12-31T10:15:22.239144+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "246c16624d43",
       "categoria": "Geopolítica",
       "fonte": "CNBC World",
@@ -345,17 +365,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Thu, 31 Dec 2026 08:11:04 GMT",
       "coletado_em": "2026-12-31T09:14:57.563033+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "bfd2d57c5eb1",
-      "categoria": "Economia",
-      "fonte": "BBC Business",
-      "titulo": "Household energy bills forecast to fall in spring - but by just 1%",
-      "resumo": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 08:58:57 GMT",
-      "coletado_em": "2026-12-31T09:14:56.209479+00:00",
       "tags_macro": []
     },
     {
@@ -449,17 +458,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "fb362ec32a84",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Greetings from Iraq's central marshes, where water is returning after drought",
-      "resumo": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-      "data_publicacao": "Wed, 30 Dec 2026 12:31:40 -0500",
-      "coletado_em": "2026-12-30T17:37:17.132665+00:00",
-      "tags_macro": []
     },
     {
       "id": "82d25de8e648",
