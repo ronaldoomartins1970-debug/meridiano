@@ -1,8 +1,41 @@
 {
-  "atualizado_em": "2027-01-01T02:51:32.594252+00:00",
-  "total": 54,
+  "atualizado_em": "2027-01-01T03:48:20.109270+00:00",
+  "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "9479c0ec532b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Gaza families live in dire conditions as world ushers in New Year",
+      "resumo": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 02:45:44 +0000",
+      "coletado_em": "2027-01-01T03:48:19.149656+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "f16c1206fbe2",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "resumo": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 02:47:11 +0000",
+      "coletado_em": "2027-01-01T03:48:18.092256+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ff9dff2248c5",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "resumo": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 02:52:11 GMT",
+      "coletado_em": "2027-01-01T03:48:16.586793+00:00",
+      "tags_macro": []
+    },
     {
       "id": "d988e66630fa",
       "categoria": "Geopolítica",
@@ -23,17 +56,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
       "data_publicacao": "Fri, 01 Jan 2027 01:02:27 GMT",
       "coletado_em": "2027-01-01T01:59:28.200495+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "b652fa4d1e9c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Betting on the Cuba strike: What we know",
-      "resumo": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 00:58:06 +0000",
-      "coletado_em": "2027-01-01T01:59:26.666584+00:00",
       "tags_macro": []
     },
     {
@@ -91,17 +113,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Fri, 01 Jan 2027 01:43:18 GMT",
       "coletado_em": "2027-01-01T01:59:20.412235+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "4301d99f3e1c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Kenya aid cuts deepen refugee hunger",
-      "resumo": "More than 625,000 refugees risk losing food assistance as funding runs short.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 00:32:37 +0000",
-      "coletado_em": "2027-01-01T00:57:20.449948+00:00",
       "tags_macro": []
     },
     {
@@ -392,17 +403,6 @@
       "tags_macro": []
     },
     {
-      "id": "5c0e1ff8ecf1",
-      "categoria": "Economia",
-      "fonte": "BBC Business",
-      "titulo": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "resumo": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Thu, 31 Dec 2026 00:07:05 GMT",
-      "coletado_em": "2026-12-31T01:32:04.144162+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "9858242a2611",
       "categoria": "Economia",
       "fonte": "The Guardian Economics",
@@ -425,17 +425,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "55aab9096a0e",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "resumo": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Wed, 30 Dec 2026 21:03:27 GMT",
-      "coletado_em": "2026-12-30T21:31:28.508085+00:00",
-      "tags_macro": []
     },
     {
       "id": "fb362ec32a84",
