@@ -1,8 +1,65 @@
 {
-  "atualizado_em": "2027-01-01T04:51:59.076181+00:00",
+  "atualizado_em": "2027-01-01T05:50:58.143248+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "a96089fb1d85",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "The year ahead: What the world can expect in 2027",
+      "resumo": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "data_publicacao": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "coletado_em": "2027-01-01T05:50:57.745160+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "018abdce000a",
+      "categoria": "Economia",
+      "fonte": "The Guardian Economics",
+      "titulo": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "resumo": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is th...",
+      "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "data_publicacao": "Fri, 01 Jan 2027 05:00:10 GMT",
+      "coletado_em": "2027-01-01T05:50:56.310055+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "0f848eb9f0a8",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+      "resumo": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 04:47:57 +0000",
+      "coletado_em": "2027-01-01T05:50:54.322897+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "2604795529f1",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+      "resumo": "From the FIFA Women&#039;s World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
+      "link": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 05:00:35 +0000",
+      "coletado_em": "2027-01-01T05:50:52.906122+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ad865a5be3f1",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+      "resumo": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 05:17:12 +0000",
+      "coletado_em": "2027-01-01T05:50:51.584203+00:00",
+      "tags_macro": []
+    },
     {
       "id": "9479c0ec532b",
       "categoria": "Geopolítica",
@@ -57,41 +114,6 @@
       "data_publicacao": "Fri, 01 Jan 2027 01:02:27 GMT",
       "coletado_em": "2027-01-01T01:59:28.200495+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "6aa569670c7f",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "European leaders address war, economic challenges in New Year messages",
-      "resumo": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 01:05:39 +0000",
-      "coletado_em": "2027-01-01T01:59:25.579358+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "73b09e019b1a",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Nigeria recalls UN ambassador over Cuba remarks",
-      "resumo": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 01:34:18 +0000",
-      "coletado_em": "2027-01-01T01:59:24.568287+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "547c70c350c3",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump announces 15 percent tariff on copper imports to US",
-      "resumo": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
-      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 01:41:26 +0000",
-      "coletado_em": "2027-01-01T01:59:23.231323+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
     },
     {
       "id": "6be3ece948f5",
@@ -438,19 +460,6 @@
       "tags_macro": []
     },
     {
-      "id": "a8a29dd93ca9",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-      "resumo": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-      "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-      "data_publicacao": "Wed, 30 Dec 2026 07:46:19 -0500",
-      "coletado_em": "2026-12-30T13:52:55.373659+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
-    },
-    {
       "id": "82d25de8e648",
       "categoria": "Economia",
       "fonte": "NPR Economy",
@@ -460,19 +469,6 @@
       "data_publicacao": "Wed, 30 Dec 2026 05:00:00 -0500",
       "coletado_em": "2026-12-30T10:40:27.895583+00:00",
       "tags_macro": []
-    },
-    {
-      "id": "607f381ed88d",
-      "categoria": "Economia",
-      "fonte": "The Guardian Economics",
-      "titulo": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
-      "resumo": "Average house price fell in December for fourth month running Here’s some early reaction to this morning’s house price data from Nationwide , showing prices fell slightly over the last year. Karen Noye, mortgage expert at wealth manager Quilter : “The housing market will be hoping for a fresh start in 2027 after a year in which affordability pressures and stubbornly high borrowing costs have kept buyers largely on th...",
-      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "data_publicacao": "Wed, 30 Dec 2026 07:47:27 GMT",
-      "coletado_em": "2026-12-30T07:59:04.437998+00:00",
-      "tags_macro": [
-        "Juros & Câmbio"
-      ]
     },
     {
       "id": "5a2d2e12113e",
