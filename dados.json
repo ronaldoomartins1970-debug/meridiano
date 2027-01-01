@@ -1,8 +1,87 @@
 {
-  "atualizado_em": "2027-01-01T13:28:48.860171+00:00",
+  "atualizado_em": "2027-01-01T14:23:36.461633+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "cb3c6e94011e",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+      "resumo": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana. The former president said in a new year message published by state media on Friday that a population “united by duty and principles” could move forward and make 2027...",
+      "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+      "data_publicacao": "Fri, 01 Jan 2027 13:24:26 GMT",
+      "coletado_em": "2027-01-01T14:23:35.867573+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "46ab1b5bd36a",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iran to host meeting with five regional countries: Why it matters",
+      "resumo": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 13:20:02 +0000",
+      "coletado_em": "2027-01-01T14:23:34.017277+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "64676d319cc0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "2026: Al Jazeera’s year in numbers",
+      "resumo": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 13:20:49 +0000",
+      "coletado_em": "2027-01-01T14:23:32.944582+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "bf79263a9178",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "The new year brings new wages, healthcare cuts and tariffs to the US",
+      "resumo": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 13:22:14 +0000",
+      "coletado_em": "2027-01-01T14:23:31.824985+00:00",
+      "tags_macro": [
+        "Comércio & Tarifas"
+      ]
+    },
+    {
+      "id": "569931020d18",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Pope Leo warns against ‘worship of power’ in New Year address",
+      "resumo": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 13:25:57 +0000",
+      "coletado_em": "2027-01-01T14:23:30.769938+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "094d1143e35c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+      "resumo": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 13:46:44 +0000",
+      "coletado_em": "2027-01-01T14:23:29.629917+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "05eacd942e2b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+      "resumo": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 13:54:17 +0000",
+      "coletado_em": "2027-01-01T14:23:28.365326+00:00",
+      "tags_macro": []
+    },
     {
       "id": "82eeddb423c4",
       "categoria": "Geopolítica",
@@ -12,50 +91,6 @@
       "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
       "data_publicacao": "Fri, 01 Jan 2027 07:23:19 -0500",
       "coletado_em": "2027-01-01T13:28:48.457458+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "14478ce833bf",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Ethiopia’s elusive quest for regional hegemony",
-      "resumo": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
-      "link": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 11:59:41 +0000",
-      "coletado_em": "2027-01-01T13:28:46.378577+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "0c60040fba71",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Indian-administered Kashmir mourns avalanche victims",
-      "resumo": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 12:01:22 +0000",
-      "coletado_em": "2027-01-01T13:28:45.222860+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "b817ae77c4d7",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-      "resumo": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 12:52:59 +0000",
-      "coletado_em": "2027-01-01T13:28:44.228228+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "eb31724b914e",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-      "resumo": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 12:54:02 +0000",
-      "coletado_em": "2027-01-01T13:28:43.136626+00:00",
       "tags_macro": []
     },
     {
@@ -89,28 +124,6 @@
       "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
       "data_publicacao": "Fri, 01 Jan 2027 06:50:49 -0500",
       "coletado_em": "2027-01-01T12:05:30.367384+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "2fe16e543b11",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-      "resumo": "Latest such step by Beijing ends the Uighur language&#039;s equal status with Mandarin in Xinjiang.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 11:49:00 +0000",
-      "coletado_em": "2027-01-01T12:05:26.047569+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "d8c799c10f4f",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-      "resumo": "Search and rescue teams continue looking for 13 missing residents, official says.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 11:50:58 +0000",
-      "coletado_em": "2027-01-01T12:05:24.860260+00:00",
       "tags_macro": []
     },
     {
@@ -226,17 +239,6 @@
       "tags_macro": [
         "Juros & Câmbio"
       ]
-    },
-    {
-      "id": "54ea2cb8e737",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-      "resumo": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to wit...",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-      "data_publicacao": "Fri, 01 Jan 2027 01:02:27 GMT",
-      "coletado_em": "2027-01-01T01:59:28.200495+00:00",
-      "tags_macro": []
     },
     {
       "id": "79c02075a56a",
