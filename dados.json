@@ -1,8 +1,85 @@
 {
-  "atualizado_em": "2027-01-01T12:05:30.786318+00:00",
+  "atualizado_em": "2027-01-01T13:28:48.860171+00:00",
   "total": 53,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "82eeddb423c4",
+      "categoria": "Geopolítica",
+      "fonte": "NPR World",
+      "titulo": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "resumo": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+      "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "data_publicacao": "Fri, 01 Jan 2027 07:23:19 -0500",
+      "coletado_em": "2027-01-01T13:28:48.457458+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "14478ce833bf",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Ethiopia’s elusive quest for regional hegemony",
+      "resumo": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
+      "link": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 11:59:41 +0000",
+      "coletado_em": "2027-01-01T13:28:46.378577+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "0c60040fba71",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Indian-administered Kashmir mourns avalanche victims",
+      "resumo": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 12:01:22 +0000",
+      "coletado_em": "2027-01-01T13:28:45.222860+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b817ae77c4d7",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "resumo": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 12:52:59 +0000",
+      "coletado_em": "2027-01-01T13:28:44.228228+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "eb31724b914e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+      "resumo": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 12:54:02 +0000",
+      "coletado_em": "2027-01-01T13:28:43.136626+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "5cd66c44d718",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "In pictures: World rings in new year with spectacular celebrations",
+      "resumo": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 11:47:07 GMT",
+      "coletado_em": "2027-01-01T13:28:41.531176+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "e9f64e7e1da5",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "resumo": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Fri, 01 Jan 2027 13:10:09 GMT",
+      "coletado_em": "2027-01-01T13:28:40.445327+00:00",
+      "tags_macro": []
+    },
     {
       "id": "bdb577d10fd2",
       "categoria": "Geopolítica",
@@ -12,28 +89,6 @@
       "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
       "data_publicacao": "Fri, 01 Jan 2027 06:50:49 -0500",
       "coletado_em": "2027-01-01T12:05:30.367384+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6cb36745d1f0",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-      "resumo": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
-      "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 11:15:34 +0000",
-      "coletado_em": "2027-01-01T12:05:28.283187+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "73133a4ba974",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Who did New Year best? The world welcomes 2027",
-      "resumo": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 11:37:19 +0000",
-      "coletado_em": "2027-01-01T12:05:27.153016+00:00",
       "tags_macro": []
     },
     {
@@ -81,28 +136,6 @@
       "tags_macro": []
     },
     {
-      "id": "6f6dedceeb1c",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-      "resumo": "Cuba has stressed that the US should respect Havana&#039;s sovereignty and international law.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 10:37:01 +0000",
-      "coletado_em": "2027-01-01T11:12:47.012308+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "46fc3eb2bbac",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Ukraine reports six civilians killed during new year truce with Russia",
-      "resumo": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 10:43:59 +0000",
-      "coletado_em": "2027-01-01T11:12:45.621825+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "7d7192c04cf7",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -122,17 +155,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Fri, 01 Jan 2027 10:41:37 GMT",
       "coletado_em": "2027-01-01T11:12:42.787937+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "dedf0c28dba7",
-      "categoria": "Geopolítica",
-      "fonte": "NPR World",
-      "titulo": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "resumo": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-      "data_publicacao": "Thu, 31 Dec 2026 04:56:52 -0500",
-      "coletado_em": "2027-01-01T10:17:18.082278+00:00",
       "tags_macro": []
     },
     {
@@ -214,28 +236,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
       "data_publicacao": "Fri, 01 Jan 2027 01:02:27 GMT",
       "coletado_em": "2027-01-01T01:59:28.200495+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6be3ece948f5",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "resumo": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 01:08:55 GMT",
-      "coletado_em": "2027-01-01T01:59:21.676978+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "84bb17cc5bb2",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "At least 60 dead after avalanche buries Kashmir village",
-      "resumo": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 01:43:18 GMT",
-      "coletado_em": "2027-01-01T01:59:20.412235+00:00",
       "tags_macro": []
     },
     {
