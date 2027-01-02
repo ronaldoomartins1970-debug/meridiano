@@ -1,8 +1,63 @@
 {
-  "atualizado_em": "2027-01-02T00:53:31.391188+00:00",
+  "atualizado_em": "2027-01-02T01:49:36.567748+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "f8a42d2f038a",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Explosions reported in Tel Aviv and Jerusalem",
+      "resumo": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 00:24:43 +0000",
+      "coletado_em": "2027-01-02T01:49:35.297940+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "3f8a6461ad58",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Uganda’s Mount Elgon families fight to keep their land",
+      "resumo": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 00:55:24 +0000",
+      "coletado_em": "2027-01-02T01:49:34.212340+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "1f07e743492c",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "California hit by flash floods on New Year’s Day",
+      "resumo": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 01:07:09 +0000",
+      "coletado_em": "2027-01-02T01:49:33.092329+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ff1f1f7d921e",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "resumo": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 01:29:08 +0000",
+      "coletado_em": "2027-01-02T01:49:32.018553+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "4556d658ae6d",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "resumo": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 01:30:16 +0000",
+      "coletado_em": "2027-01-02T01:49:30.812203+00:00",
+      "tags_macro": []
+    },
     {
       "id": "949a7a5f6dd8",
       "categoria": "Geopolítica",
@@ -48,52 +103,6 @@
       "tags_macro": []
     },
     {
-      "id": "ba89c850ab3a",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-      "resumo": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 23:14:56 +0000",
-      "coletado_em": "2027-01-01T23:58:54.046339+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "2acfe1ddaf74",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-      "resumo": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 23:32:57 +0000",
-      "coletado_em": "2027-01-01T23:58:52.886376+00:00",
-      "tags_macro": [
-        "Comércio & Tarifas"
-      ]
-    },
-    {
-      "id": "f04c4e942d24",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "resumo": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 23:37:25 +0000",
-      "coletado_em": "2027-01-01T23:58:51.577403+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "1c7abda30452",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump says US and Israel have resumed strikes on Iran",
-      "resumo": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 23:42:40 +0000",
-      "coletado_em": "2027-01-01T23:58:50.054849+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "5c8193bac26b",
       "categoria": "Geopolítica",
       "fonte": "NPR World",
@@ -102,17 +111,6 @@
       "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
       "data_publicacao": "Fri, 01 Jan 2027 17:42:49 -0500",
       "coletado_em": "2027-01-01T23:00:40.257179+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "26d3cd0ec9b8",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "UK migrant crossings fall to lowest level in six years in 2026",
-      "resumo": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 22:52:42 +0000",
-      "coletado_em": "2027-01-01T23:00:34.246130+00:00",
       "tags_macro": []
     },
     {
