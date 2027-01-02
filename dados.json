@@ -1,8 +1,19 @@
 {
-  "atualizado_em": "2027-01-01T23:58:58.976331+00:00",
+  "atualizado_em": "2027-01-02T00:53:31.391188+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "949a7a5f6dd8",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "resumo": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 00:00:00 +0000",
+      "coletado_em": "2027-01-02T00:53:29.976814+00:00",
+      "tags_macro": []
+    },
     {
       "id": "ec3782eb780e",
       "categoria": "Geopolítica",
@@ -91,17 +102,6 @@
       "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
       "data_publicacao": "Fri, 01 Jan 2027 17:42:49 -0500",
       "coletado_em": "2027-01-01T23:00:40.257179+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "c4b88826c528",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Did Iran supply Cuba with drones? What we know about US claims",
-      "resumo": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-      "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 22:32:50 +0000",
-      "coletado_em": "2027-01-01T23:00:35.430341+00:00",
       "tags_macro": []
     },
     {
