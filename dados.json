@@ -1,8 +1,41 @@
 {
-  "atualizado_em": "2027-01-02T11:00:10.011735+00:00",
+  "atualizado_em": "2027-01-02T11:32:05.229157+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "981b449f0ff5",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "resumo": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 10:43:57 +0000",
+      "coletado_em": "2027-01-02T11:32:04.112450+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "83b4704a6f13",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "America’s military supremacy is exposing the limits of its power",
+      "resumo": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 11:02:26 +0000",
+      "coletado_em": "2027-01-02T11:32:02.837962+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "b4682e2b62f0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "World reacts to renewed US-Israeli attacks on Iran",
+      "resumo": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 11:19:59 +0000",
+      "coletado_em": "2027-01-02T11:32:01.684101+00:00",
+      "tags_macro": []
+    },
     {
       "id": "2866931589bb",
       "categoria": "Geopolítica",
@@ -36,17 +69,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Sat, 02 Jan 2027 02:33:52 GMT",
       "coletado_em": "2027-01-02T11:00:05.828711+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "a0b38e6d1b3d",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Brighton vs Manchester United LIVE: Premier League",
-      "resumo": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-      "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 09:32:50 +0000",
-      "coletado_em": "2027-01-02T10:09:15.057554+00:00",
       "tags_macro": []
     },
     {
@@ -93,28 +115,6 @@
       "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "data_publicacao": "Sat, 02 Jan 2027 08:56:20 GMT",
       "coletado_em": "2027-01-02T09:29:53.233795+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "7eb2b4c46d60",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Photos: Iranians rally against new wave of US and Israeli strikes",
-      "resumo": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran&#039;s sovereignty with recent attacks.",
-      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 08:57:50 +0000",
-      "coletado_em": "2027-01-02T09:29:46.615168+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "32642ef6eaad",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iran pledges military response after new US-Israel attacks on key officials",
-      "resumo": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
-      "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 09:03:12 +0000",
-      "coletado_em": "2027-01-02T09:29:45.328479+00:00",
       "tags_macro": []
     },
     {
