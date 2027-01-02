@@ -1,8 +1,19 @@
 {
-  "atualizado_em": "2027-01-02T04:39:31.136391+00:00",
+  "atualizado_em": "2027-01-02T05:35:28.750028+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "3b504387ba1a",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "US and Israel attack Iran again: What we know so far",
+      "resumo": "Israel reportedly tried to kill Iran&#039;s supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 04:35:53 +0000",
+      "coletado_em": "2027-01-02T05:35:27.063189+00:00",
+      "tags_macro": []
+    },
     {
       "id": "d31de8d291fe",
       "categoria": "Geopolítica",
@@ -78,17 +89,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
       "data_publicacao": "Sat, 02 Jan 2027 02:06:00 +0000",
       "coletado_em": "2027-01-02T02:39:52.932894+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "4556d658ae6d",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "resumo": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 01:30:16 +0000",
-      "coletado_em": "2027-01-02T01:49:30.812203+00:00",
       "tags_macro": []
     },
     {
