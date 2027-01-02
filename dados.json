@@ -1,8 +1,19 @@
 {
-  "atualizado_em": "2027-01-02T01:49:36.567748+00:00",
+  "atualizado_em": "2027-01-02T02:39:54.046887+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "3e39a5c09853",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "resumo": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 02:06:00 +0000",
+      "coletado_em": "2027-01-02T02:39:52.932894+00:00",
+      "tags_macro": []
+    },
     {
       "id": "f8a42d2f038a",
       "categoria": "Geopolítica",
@@ -56,17 +67,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
       "data_publicacao": "Sat, 02 Jan 2027 01:30:16 +0000",
       "coletado_em": "2027-01-02T01:49:30.812203+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "949a7a5f6dd8",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-      "resumo": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
-      "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 00:00:00 +0000",
-      "coletado_em": "2027-01-02T00:53:29.976814+00:00",
       "tags_macro": []
     },
     {
