@@ -1,8 +1,76 @@
 {
-  "atualizado_em": "2027-01-02T07:45:47.201165+00:00",
+  "atualizado_em": "2027-01-02T08:37:05.843025+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "a55e8b9f4570",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Children among the dead as US-Israeli strikes hit Iranian homes",
+      "resumo": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 07:57:35 +0000",
+      "coletado_em": "2027-01-02T08:37:04.690821+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "d67f361247f1",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+      "resumo": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 08:01:11 +0000",
+      "coletado_em": "2027-01-02T08:37:03.672548+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "91d15a890b62",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+      "resumo": "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International.",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 08:03:20 +0000",
+      "coletado_em": "2027-01-02T08:37:02.567964+00:00",
+      "tags_macro": [
+        "Juros & Câmbio"
+      ]
+    },
+    {
+      "id": "9011aa95aa71",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+      "resumo": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+      "link": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 08:09:05 +0000",
+      "coletado_em": "2027-01-02T08:37:01.380146+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "cd6501eff0c0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "January transfer window 2027: Targets, clubs, dates and more",
+      "resumo": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 08:10:13 +0000",
+      "coletado_em": "2027-01-02T08:37:00.208631+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "7c91b5d5f512",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "resumo": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 08:13:06 +0000",
+      "coletado_em": "2027-01-02T08:36:59.048163+00:00",
+      "tags_macro": []
+    },
     {
       "id": "8f7a953ed874",
       "categoria": "Geopolítica",
@@ -15,39 +83,6 @@
       "tags_macro": []
     },
     {
-      "id": "3b4e6018f824",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Trump wants all of Latin America to do as he says",
-      "resumo": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
-      "link": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 06:55:13 +0000",
-      "coletado_em": "2027-01-02T07:45:44.732470+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "181eafc7569f",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-      "resumo": "China and Russia&#039;s reluctance to challenge Washington is giving Trump a free hand in Latin America.",
-      "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 07:00:06 +0000",
-      "coletado_em": "2027-01-02T07:45:43.707875+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "171ee6e49794",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
-      "resumo": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers&#039; win over Bucks.",
-      "link": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 07:13:47 +0000",
-      "coletado_em": "2027-01-02T07:45:42.576082+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "94cbe5ba2b44",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -56,39 +91,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Sat, 02 Jan 2027 06:53:12 GMT",
       "coletado_em": "2027-01-02T07:45:41.028865+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "67f7bad319c5",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Why did Trump attack Iran now?",
-      "resumo": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 05:47:36 +0000",
-      "coletado_em": "2027-01-02T06:40:54.677139+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "8e73fa41c87d",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-      "resumo": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
-      "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 05:59:33 +0000",
-      "coletado_em": "2027-01-02T06:40:53.217774+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "fa3b1b4d8a87",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-      "resumo": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-      "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 06:01:19 +0000",
-      "coletado_em": "2027-01-02T06:40:52.006452+00:00",
       "tags_macro": []
     },
     {
