@@ -1,8 +1,43 @@
 {
-  "atualizado_em": "2027-01-02T10:09:15.875337+00:00",
+  "atualizado_em": "2027-01-02T11:00:10.011735+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "2866931589bb",
+      "categoria": "Geopolítica",
+      "fonte": "CNBC World",
+      "titulo": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "resumo": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+      "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "data_publicacao": "Sat, 02 Jan 2027 10:28:23 GMT",
+      "coletado_em": "2027-01-02T11:00:08.916836+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
+    {
+      "id": "d1c363aa9846",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "As US, Israel resume strikes on Iran, what happens next?",
+      "resumo": "Trump says attacks are &#039;not over by a long shot&#039;, while Tehran warns Washington, Israel to face unprecedented strikes.",
+      "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 10:00:45 +0000",
+      "coletado_em": "2027-01-02T11:00:07.169372+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "baa33f46bf0c",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "resumo": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 02:33:52 GMT",
+      "coletado_em": "2027-01-02T11:00:05.828711+00:00",
+      "tags_macro": []
+    },
     {
       "id": "a0b38e6d1b3d",
       "categoria": "Geopolítica",
@@ -61,17 +96,6 @@
       "tags_macro": []
     },
     {
-      "id": "8c264414139b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
-      "resumo": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 08:48:47 +0000",
-      "coletado_em": "2027-01-02T09:29:47.861929+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "7eb2b4c46d60",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
@@ -91,17 +115,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
       "data_publicacao": "Sat, 02 Jan 2027 09:03:12 +0000",
       "coletado_em": "2027-01-02T09:29:45.328479+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "8f7a953ed874",
-      "categoria": "Geopolítica",
-      "fonte": "CNBC World",
-      "titulo": "Domain experts: How industry experience can help you land your dream AI job",
-      "resumo": "AI startups are hiring for industry know-how, not just engineering skills.",
-      "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
-      "data_publicacao": "Sat, 02 Jan 2027 05:01:01 GMT",
-      "coletado_em": "2027-01-02T07:45:46.224636+00:00",
       "tags_macro": []
     },
     {
@@ -212,17 +225,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Fri, 01 Jan 2027 18:18:02 GMT",
       "coletado_em": "2027-01-01T19:38:22.009557+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "38d4a679c899",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "resumo": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 15:21:46 GMT",
-      "coletado_em": "2027-01-01T16:14:04.407016+00:00",
       "tags_macro": []
     },
     {
