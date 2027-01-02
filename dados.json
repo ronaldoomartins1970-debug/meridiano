@@ -1,8 +1,74 @@
 {
-  "atualizado_em": "2027-01-02T05:35:28.750028+00:00",
+  "atualizado_em": "2027-01-02T06:40:57.312529+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "dcebfb823ef0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "resumo": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 05:37:43 +0000",
+      "coletado_em": "2027-01-02T06:40:56.098944+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "67f7bad319c5",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Why did Trump attack Iran now?",
+      "resumo": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 05:47:36 +0000",
+      "coletado_em": "2027-01-02T06:40:54.677139+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "8e73fa41c87d",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+      "resumo": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 05:59:33 +0000",
+      "coletado_em": "2027-01-02T06:40:53.217774+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "fa3b1b4d8a87",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "resumo": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 06:01:19 +0000",
+      "coletado_em": "2027-01-02T06:40:52.006452+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "ce8930b502e2",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "resumo": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 03:28:53 GMT",
+      "coletado_em": "2027-01-02T06:40:50.541588+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "4b00f80bd9ff",
+      "categoria": "Geopolítica",
+      "fonte": "BBC World",
+      "titulo": "What we know about US and Israel's latest strikes on Iran",
+      "resumo": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 06:21:36 GMT",
+      "coletado_em": "2027-01-02T06:40:49.428315+00:00",
+      "tags_macro": []
+    },
     {
       "id": "3b504387ba1a",
       "categoria": "Geopolítica",
@@ -26,17 +92,6 @@
       "tags_macro": []
     },
     {
-      "id": "c889539c4629",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
-      "resumo": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
-      "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 03:52:07 +0000",
-      "coletado_em": "2027-01-02T04:39:28.936317+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "93a41dc2988b",
       "categoria": "Geopolítica",
       "fonte": "Al Jazeera",
@@ -56,39 +111,6 @@
       "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
       "data_publicacao": "Sat, 02 Jan 2027 02:24:40 GMT",
       "coletado_em": "2027-01-02T03:39:22.716521+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "6967672a92a0",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-      "resumo": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
-      "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 02:43:38 +0000",
-      "coletado_em": "2027-01-02T03:39:20.957981+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "0c1eb6550c3b",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-      "resumo": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 02:47:19 +0000",
-      "coletado_em": "2027-01-02T03:39:19.580786+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "3e39a5c09853",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-      "resumo": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
-      "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 02:06:00 +0000",
-      "coletado_em": "2027-01-02T02:39:52.932894+00:00",
       "tags_macro": []
     },
     {
@@ -158,17 +180,6 @@
       "tags_macro": []
     },
     {
-      "id": "c619545bf968",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "resumo": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 19:10:11 GMT",
-      "coletado_em": "2027-01-01T19:38:23.218934+00:00",
-      "tags_macro": []
-    },
-    {
       "id": "4309484a08d5",
       "categoria": "Geopolítica",
       "fonte": "BBC World",
@@ -221,17 +232,6 @@
       "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
       "data_publicacao": "Fri, 01 Jan 2027 07:23:19 -0500",
       "coletado_em": "2027-01-01T13:28:48.457458+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "e9f64e7e1da5",
-      "categoria": "Geopolítica",
-      "fonte": "BBC World",
-      "titulo": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "resumo": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "data_publicacao": "Fri, 01 Jan 2027 13:10:09 GMT",
-      "coletado_em": "2027-01-01T13:28:40.445327+00:00",
       "tags_macro": []
     },
     {
