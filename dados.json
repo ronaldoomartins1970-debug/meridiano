@@ -1,8 +1,41 @@
 {
-  "atualizado_em": "2027-01-02T02:39:54.046887+00:00",
+  "atualizado_em": "2027-01-02T03:39:23.302213+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "90a626f9e895",
+      "categoria": "Geopolítica",
+      "fonte": "The Guardian World",
+      "titulo": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "resumo": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was ren...",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "data_publicacao": "Sat, 02 Jan 2027 02:24:40 GMT",
+      "coletado_em": "2027-01-02T03:39:22.716521+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "6967672a92a0",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "resumo": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 02:43:38 +0000",
+      "coletado_em": "2027-01-02T03:39:20.957981+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "0c1eb6550c3b",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "resumo": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 02:47:19 +0000",
+      "coletado_em": "2027-01-02T03:39:19.580786+00:00",
+      "tags_macro": []
+    },
     {
       "id": "3e39a5c09853",
       "categoria": "Geopolítica",
@@ -12,28 +45,6 @@
       "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
       "data_publicacao": "Sat, 02 Jan 2027 02:06:00 +0000",
       "coletado_em": "2027-01-02T02:39:52.932894+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "f8a42d2f038a",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Explosions reported in Tel Aviv and Jerusalem",
-      "resumo": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 00:24:43 +0000",
-      "coletado_em": "2027-01-02T01:49:35.297940+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "3f8a6461ad58",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Uganda’s Mount Elgon families fight to keep their land",
-      "resumo": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
-      "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 00:55:24 +0000",
-      "coletado_em": "2027-01-02T01:49:34.212340+00:00",
       "tags_macro": []
     },
     {
@@ -166,17 +177,6 @@
       "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "data_publicacao": "Fri, 01 Jan 2027 17:12:38 GMT",
       "coletado_em": "2027-01-01T19:38:20.865807+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "b4f25e1a5074",
-      "categoria": "Geopolítica",
-      "fonte": "The Guardian World",
-      "titulo": "London offers ‘message of togetherness’ as world welcomes in new year",
-      "resumo": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Kha...",
-      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-      "data_publicacao": "Fri, 01 Jan 2027 14:59:02 GMT",
-      "coletado_em": "2027-01-01T16:14:10.410200+00:00",
       "tags_macro": []
     },
     {
