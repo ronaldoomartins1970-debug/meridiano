@@ -1,8 +1,43 @@
 {
-  "atualizado_em": "2027-01-02T09:29:55.578128+00:00",
+  "atualizado_em": "2027-01-02T10:09:15.875337+00:00",
   "total": 54,
   "fontes_ativas": 9,
   "noticias": [
+    {
+      "id": "a0b38e6d1b3d",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Brighton vs Manchester United LIVE: Premier League",
+      "resumo": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+      "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 09:32:50 +0000",
+      "coletado_em": "2027-01-02T10:09:15.057554+00:00",
+      "tags_macro": []
+    },
+    {
+      "id": "fae420c1e1ff",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "resumo": "President Joseph Aoun urges people &#039;not to embroil Lebanon&#039; into other peoples&#039; wars as US and Israel attack Iran again.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 09:43:48 +0000",
+      "coletado_em": "2027-01-02T10:09:14.096799+00:00",
+      "tags_macro": [
+        "Energia & Petróleo"
+      ]
+    },
+    {
+      "id": "f97950a1ee98",
+      "categoria": "Geopolítica",
+      "fonte": "Al Jazeera",
+      "titulo": "Colombia’s president says strike on drug trafficking group kills 31",
+      "resumo": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "data_publicacao": "Sat, 02 Jan 2027 09:48:13 +0000",
+      "coletado_em": "2027-01-02T10:09:12.953507+00:00",
+      "tags_macro": []
+    },
     {
       "id": "2cf26150b451",
       "categoria": "Geopolítica",
@@ -23,41 +58,6 @@
       "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "data_publicacao": "Sat, 02 Jan 2027 08:56:20 GMT",
       "coletado_em": "2027-01-02T09:29:53.233795+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "925a78e7ba0a",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
-      "resumo": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 08:32:40 +0000",
-      "coletado_em": "2027-01-02T09:29:51.690566+00:00",
-      "tags_macro": [
-        "Risco Geopolítico"
-      ]
-    },
-    {
-      "id": "dc4866b1d932",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Iranians take to streets in show of defiance following US-Israel strikes",
-      "resumo": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 08:37:02 +0000",
-      "coletado_em": "2027-01-02T09:29:50.506007+00:00",
-      "tags_macro": []
-    },
-    {
-      "id": "10c479531f45",
-      "categoria": "Geopolítica",
-      "fonte": "Al Jazeera",
-      "titulo": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
-      "resumo": "Iran&#039;s IRGC says it has targeted US bases and a radar site in four Gulf countries.",
-      "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
-      "data_publicacao": "Sat, 02 Jan 2027 08:42:48 +0000",
-      "coletado_em": "2027-01-02T09:29:49.089253+00:00",
       "tags_macro": []
     },
     {
